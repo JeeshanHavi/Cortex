@@ -6,6 +6,8 @@
 ## Overview
 SPARC-AI is an advanced AI platform designed to combine **autonomous decision-making** with **versatile automation capabilities**. It runs on a **dual-based local neural network architecture** paired with a **large language model (LLM) from the Ollama library**, enabling both computational intelligence and natural language understanding. The system can **retain contextual information**, learn from interactions, perform complex multi-step tasks, and **expand its own capabilities autonomously**.
 
+Self programming model under development | Full source code release by March 2026
+
 ---
 
 ## Key Features
