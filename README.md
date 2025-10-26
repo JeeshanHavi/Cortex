@@ -6,9 +6,9 @@
 ## Overview
 SPARC-AI is an advanced AI platform designed to combine **autonomous decision-making** with **versatile automation capabilities**. It runs on a **dual-based local neural network architecture** paired with a **large language model (LLM) from the Ollama library**, enabling both computational intelligence and natural language understanding. The system can **retain contextual information**, learn from interactions, perform complex multi-step tasks, and **expand its own capabilities autonomously**.
 
-Self programming model under development | Full source code release by March 2026
+Self programming module under development | Full source code release by March 2026
 
----
+Self Programming Module (SPM) is an advanced component of SPARC AI that gives the AI model a form of self-awareness. It allows the AI to recognize patterns, generate new code and programs, and autonomously train itself on new datasets—mirroring the way humans learn from their environment and evolve over time. SPM essentially enables the AI to “think,” adapt, and grow independently, taking a major step toward human-like learning capabilities.
 
 ## Key Features
 
