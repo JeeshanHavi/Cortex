@@ -77,5 +77,4 @@ copies of the Software, subject to the following conditions:
 ---
 
 ## Contact
-*Jeeshan Havi / jeeshanhavi@proton.me / jeeshanhavi7036yt.c@gmail.com
-
+*Jeeshan Havi / jeeshanhavi@proton.me
