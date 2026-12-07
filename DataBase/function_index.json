@@ -1,0 +1,166 @@
+{
+  "Function.AppAuto.automated_email.send_email": {
+    "module": "Function.AppAuto.automated_email",
+    "function": "send_email",
+    "doc": "Send an email via Gmail SMTP.\n\nSet the CORTEX_EMAIL and CORTEX_EMAIL_PASSWORD environment variables\nto your Gmail address and an app password.",
+    "args": [
+      "receiver",
+      "subject",
+      "message"
+    ]
+  },
+  "Function.AppAuto.automated_email.email_info": {
+    "module": "Function.AppAuto.automated_email",
+    "function": "email_info",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "Function.AppAuto.music_auto._get_search": {
+    "module": "Function.AppAuto.music_auto",
+    "function": "_get_search",
+    "doc": "Import the YouTube search class lazily.\n\nPrefers pytubefix (maintained fork of the unmaintained pytube).",
+    "args": []
+  },
+  "Function.AppAuto.music_auto.play_music": {
+    "module": "Function.AppAuto.music_auto",
+    "function": "play_music",
+    "doc": "",
+    "args": [
+      "user"
+    ]
+  },
+  "Function.AppAuto.web_auto._build_url": {
+    "module": "Function.AppAuto.web_auto",
+    "function": "_build_url",
+    "doc": "Turn a site name or partial URL into a full https URL.",
+    "args": [
+      "site_name"
+    ]
+  },
+  "Function.AppAuto.web_auto.web_auto": {
+    "module": "Function.AppAuto.web_auto",
+    "function": "web_auto",
+    "doc": "",
+    "args": [
+      "user"
+    ]
+  },
+  "Function.GeneralAuto.alarm_auto.play_ringtone": {
+    "module": "Function.GeneralAuto.alarm_auto",
+    "function": "play_ringtone",
+    "doc": "",
+    "args": [
+      "ringtone_path"
+    ]
+  },
+  "Function.GeneralAuto.alarm_auto.set_alarm": {
+    "module": "Function.GeneralAuto.alarm_auto",
+    "function": "set_alarm",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "Function.GeneralAuto.alarm_auto.set_timer": {
+    "module": "Function.GeneralAuto.alarm_auto",
+    "function": "set_timer",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "Function.GeneralAuto.alarm_auto.main": {
+    "module": "Function.GeneralAuto.alarm_auto",
+    "function": "main",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "Function.GeneralAuto.date_time.get_datetime_info": {
+    "module": "Function.GeneralAuto.date_time",
+    "function": "get_datetime_info",
+    "doc": "",
+    "args": []
+  },
+  "Function.GeneralAuto.date_time.main": {
+    "module": "Function.GeneralAuto.date_time",
+    "function": "main",
+    "doc": "",
+    "args": [
+      "user"
+    ]
+  },
+  "Function.TaskAuto.image_generator._load_model": {
+    "module": "Function.TaskAuto.image_generator",
+    "function": "_load_model",
+    "doc": "Lazy-load the diffusion model (it's large; don't pay the cost at import).",
+    "args": []
+  },
+  "Function.TaskAuto.image_generator.generate_image": {
+    "module": "Function.TaskAuto.image_generator",
+    "function": "generate_image",
+    "doc": "",
+    "args": [
+      "prompt"
+    ]
+  },
+  "Function.TaskAuto.img_scarpper.get_images_from_google": {
+    "module": "Function.TaskAuto.img_scarpper",
+    "function": "get_images_from_google",
+    "doc": "",
+    "args": [
+      "wd",
+      "query",
+      "delay",
+      "max_images"
+    ]
+  },
+  "Function.TaskAuto.img_scarpper.download_image": {
+    "module": "Function.TaskAuto.img_scarpper",
+    "function": "download_image",
+    "doc": "",
+    "args": [
+      "download_path",
+      "url",
+      "file_name"
+    ]
+  },
+  "Function.TaskAuto.img_scarpper.main": {
+    "module": "Function.TaskAuto.img_scarpper",
+    "function": "main",
+    "doc": "",
+    "args": [
+      "query",
+      "max_images",
+      "download_dir"
+    ]
+  },
+  "Function.TaskAuto.media_control.media_control": {
+    "module": "Function.TaskAuto.media_control",
+    "function": "media_control",
+    "doc": "Simulates media control commands using keyboard shortcuts.\n\n:param command: str, the media control command (e.g., play, pause, volume up, etc.)\n:param value: int, the number of times to press the key (default is 1)",
+    "args": [
+      "command",
+      "value"
+    ]
+  },
+  "Function.TaskAuto.media_control.parse_command": {
+    "module": "Function.TaskAuto.media_control",
+    "function": "parse_command",
+    "doc": "Parses free-form user input into a known command and repeat count.\n\n:param user_input: str, the raw input from the user\n:return: tuple (command, value)",
+    "args": [
+      "user_input"
+    ]
+  },
+  "Function.TaskAuto.media_control.main": {
+    "module": "Function.TaskAuto.media_control",
+    "function": "main",
+    "doc": "",
+    "args": [
+      "user"
+    ]
+  }
+}

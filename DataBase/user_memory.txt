@@ -1,0 +1,2 @@
+User profile:
+- Preferences: voice=True, language=English, response_style=short, theme=dark

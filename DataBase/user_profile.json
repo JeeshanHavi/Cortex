@@ -1,0 +1,16 @@
+{
+  "name": "",
+  "email": "",
+  "phone": "",
+  "occupation": "",
+  "city": "",
+  "about": "",
+  "preferences": {
+    "voice": true,
+    "language": "English",
+    "response_style": "short",
+    "theme": "dark"
+  },
+  "contacts": [],
+  "custom_commands": []
+}
