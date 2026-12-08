@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cortex AI — Intro</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000000;
+      color: #ffffff;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Main centered lockup container */
+    .lockup {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      will-change: transform;
+    }
+
+    /* High-DPI Canvas for the exact pink flower logo */
+    #flowerCanvas {
+      width: 96px;
+      height: 96px;
+      display: block;
+      flex-shrink: 0;
+      will-change: transform, opacity;
+    }
+
+    /* Bold geometric sans-serif matching the reference ("Company") */
+    .brand-title {
+      display: flex;
+      align-items: center;
+      font-size: 58px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1;
+      color: #ffffff;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .brand-title .char {
+      display: inline-block;
+      opacity: 0;
+      will-change: opacity;
+    }
+
+    .brand-title .space {
+      width: 16px;
+      display: inline-block;
+    }
+
+    /* Subtle replay button */
+    .replay-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.08);
+      color: rgba(255, 255, 255, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .replay-btn:hover {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="lockup" id="lockup">
+    <canvas id="flowerCanvas"></canvas>
+    <div class="brand-title" id="brandTitle" aria-label="Cortex AI"></div>
+  </div>
+
+  <button class="replay-btn" id="replayBtn">Replay Intro</button>
+
+  <script>
+    const BRAND_TEXT = "Cortex AI";
+    const PINK = "#F06A93";
+
+    const lockupEl = document.getElementById("lockup");
+    const canvas = document.getElementById("flowerCanvas");
+    const ctx = canvas.getContext("2d");
+    const titleEl = document.getElementById("brandTitle");
+    const replayBtn = document.getElementById("replayBtn");
+
+    // Setup Retina / High-DPI canvas so curves are razor-sharp
+    const DISPLAY_SIZE = 96;
+    const DPR = Math.max(window.devicePixelRatio || 1, 2);
+    canvas.width = DISPLAY_SIZE * DPR;
+    canvas.height = DISPLAY_SIZE * DPR;
+
+    // Build per-letter spans
+    const charSpans = [];
+    function initText() {
+      titleEl.innerHTML = "";
+      charSpans.length = 0;
+      for (const ch of BRAND_TEXT) {
+        const span = document.createElement("span");
+        if (ch === " ") {
+          span.className = "space";
+          span.innerHTML = " ";
+        } else {
+          span.className = "char";
+          span.textContent = ch;
+        }
+        titleEl.appendChild(span);
+        charSpans.push(span);
+      }
+    }
+
+    // Easing helpers matching Jitter's smooth cubic curves
+    const clamp01 = (v) => Math.max(0, Math.min(1, v));
+    const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+    const easeInOutCubic = (t) =>
+      t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+    /**
+     * Draws one hollow crescent petal matching your exact pink flower logo.
+     * Normalized coordinates where flower outer radius = 1.0.
+     */
+    function drawSinglePetal(ctx) {
+      ctx.beginPath();
+      // Outer crescent blade (from center circle up to the sharp top-right tip)
+      ctx.moveTo(-0.04, -0.10);
+      ctx.bezierCurveTo(-0.18, -0.46, -0.05, -0.84, 0.24, -0.97);
+      ctx.bezierCurveTo(0.46, -0.74, 0.48, -0.40, 0.26, -0.12);
+      ctx.bezierCurveTo(0.16, -0.04, 0.04, -0.03, -0.04, -0.10);
+      ctx.closePath();
+
+      // Inner hollow teardrop cutout (wound counter-clockwise for even-odd hole)
+      ctx.moveTo(0.03, -0.18);
+      ctx.bezierCurveTo(0.14, -0.17, 0.23, -0.22, 0.29, -0.31);
+      ctx.bezierCurveTo(0.37, -0.47, 0.34, -0.66, 0.21, -0.78);
+      ctx.bezierCurveTo(0.05, -0.66, -0.02, -0.41, 0.03, -0.18);
+      ctx.closePath();
+
+      ctx.fillStyle = PINK;
+      ctx.fill("evenodd");
+    }
+
+    /**
+     * Renders the flower logo at unbindProgress (0 = tightly wound together, 1 = fully unbound 6-petal flower)
+     */
+    function renderFlower(unbindProgress) {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.save();
+      ctx.translate(w / 2, h / 2);
+
+      // Radius scale (leaves small breathing margin inside canvas)
+      const R = w * 0.46;
+      ctx.scale(R, R);
+
+      // Draw 6 petals unbinding from 0° overlap into their 60° pinwheel positions
+      const numPetals = 6;
+      for (let i = 0; i < numPetals; i++) {
+        // Staggered unbinding per petal so they peel apart sequentially
+        const stagger = i * 0.035;
+        const localT = clamp01((unbindProgress - stagger) / (1 - stagger * 0.8));
+        const eased = easeOutCubic(localT);
+
+        // Starts tucked tightly at a single bundled angle and fans out to i * 60°
+        const targetAngle = (i * 60 * Math.PI) / 180;
+        const startAngle = -0.35; // bundled initial angle
+        const currentAngle = startAngle + (targetAngle - startAngle) * eased;
+
+        // Slight radial expansion as petals unbind
+        const petalScale = 0.72 + 0.28 * eased;
+
+        ctx.save();
+        ctx.rotate(currentAngle);
+        ctx.scale(petalScale, petalScale);
+        drawSinglePetal(ctx);
+        ctx.restore();
+      }
+
+      // Draw central solid pink circle on top
+      ctx.beginPath();
+      ctx.arc(0, 0, 0.135, 0, Math.PI * 2);
+      ctx.fillStyle = PINK;
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    let animFrameId = null;
+    let startTime = null;
+
+    function playIntro() {
+      if (animFrameId) cancelAnimationFrame(animFrameId);
+      startTime = null;
+
+      // Measure text width once layout is ready so the logo starts dead-center on screen
+      const textWidth = titleEl.offsetWidth;
+      const gap = 24;
+      const initialCenterOffset = (textWidth + gap) / 2;
+
+      function tick(now) {
+        if (!startTime) startTime = now;
+        const t = (now - startTime) / 1000; // elapsed seconds
+
+        // 1. Logo Entrance (0.00s -> 0.30s): scales down from 2.35x -> 1.0x & fades 0.18 -> 1.0
+        const zoomT = easeOutCubic(clamp01(t / 0.30));
+        const logoScale = 2.35 - 1.35 * zoomT;
+        const logoOpacity = 0.18 + 0.82 * zoomT;
+
+        canvas.style.transform = `scale(${logoScale})`;
+        canvas.style.opacity = logoOpacity.toFixed(3);
+
+        // 2. Petal Unbinding (0.00s -> 0.46s): petals fan out and unbind into the 6-petal flower
+        const unbindT = clamp01(t / 0.46);
+        renderFlower(unbindT);
+
+        // 3. Horizontal Slide Left (0.50s -> 0.90s): logo glides left to make room for "Cortex AI"
+        const slideT = easeInOutCubic(clamp01((t - 0.50) / 0.40));
+        const currentOffsetX = initialCenterOffset * (1 - slideT);
+        lockupEl.style.transform = `translateX(${currentOffsetX}px)`;
+
+        // 4. Letter-by-letter opacity reveal (0.55s -> 0.95s) matching Scene.mp4
+        charSpans.forEach((span, idx) => {
+          const charStart = 0.55 + idx * 0.045;
+          const charT = clamp01((t - charStart) / 0.14);
+          span.style.opacity = charT.toFixed(3);
+        });
+
+        if (t < 2.65) {
+          animFrameId = requestAnimationFrame(tick);
+        }
+      }
+
+      animFrameId = requestAnimationFrame(tick);
+    }
+
+    initText();
+    // Wait a single frame so fonts & widths are measured accurately before starting
+    requestAnimationFrame(() => playIntro());
+
+    replayBtn.addEventListener("click", () => playIntro());
+  </script>
+</body>
+</html>

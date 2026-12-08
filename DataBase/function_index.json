@@ -1,6 +1,90 @@
 {
-  "Function.AppAuto.automated_email.send_email": {
-    "module": "Function.AppAuto.automated_email",
+  "tools.alarm_auto.play_ringtone": {
+    "module": "tools.alarm_auto",
+    "function": "play_ringtone",
+    "doc": "",
+    "args": [
+      "ringtone_path"
+    ]
+  },
+  "tools.alarm_auto._beep": {
+    "module": "tools.alarm_auto",
+    "function": "_beep",
+    "doc": "Fallback alarm: system beeps when no custom ringtone is set.",
+    "args": [
+      "times"
+    ]
+  },
+  "tools.alarm_auto._ring": {
+    "module": "tools.alarm_auto",
+    "function": "_ring",
+    "doc": "",
+    "args": [
+      "ringtone_path"
+    ]
+  },
+  "tools.alarm_auto._wait_for_alarm": {
+    "module": "tools.alarm_auto",
+    "function": "_wait_for_alarm",
+    "doc": "",
+    "args": [
+      "alarm_time",
+      "ringtone_path"
+    ]
+  },
+  "tools.alarm_auto._wait_for_timer": {
+    "module": "tools.alarm_auto",
+    "function": "_wait_for_timer",
+    "doc": "",
+    "args": [
+      "minutes",
+      "ringtone_path"
+    ]
+  },
+  "tools.alarm_auto.set_alarm": {
+    "module": "tools.alarm_auto",
+    "function": "set_alarm",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "tools.alarm_auto.set_timer": {
+    "module": "tools.alarm_auto",
+    "function": "set_timer",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "tools.alarm_auto.main": {
+    "module": "tools.alarm_auto",
+    "function": "main",
+    "doc": "",
+    "args": [
+      "ask"
+    ]
+  },
+  "tools.audio_level._poll": {
+    "module": "tools.audio_level",
+    "function": "_poll",
+    "doc": "",
+    "args": []
+  },
+  "tools.audio_level.start": {
+    "module": "tools.audio_level",
+    "function": "start",
+    "doc": "Start the polling thread (idempotent).",
+    "args": []
+  },
+  "tools.audio_level.current": {
+    "module": "tools.audio_level",
+    "function": "current",
+    "doc": "Latest smoothed peak level 0..1, or None if metering is unavailable.",
+    "args": []
+  },
+  "tools.automated_email.send_email": {
+    "module": "tools.automated_email",
     "function": "send_email",
     "doc": "Send an email via Gmail SMTP.\n\nSet the CORTEX_EMAIL and CORTEX_EMAIL_PASSWORD environment variables\nto your Gmail address and an app password.",
     "args": [
@@ -9,106 +93,313 @@
       "message"
     ]
   },
-  "Function.AppAuto.automated_email.email_info": {
-    "module": "Function.AppAuto.automated_email",
+  "tools.automated_email.resolve_recipient": {
+    "module": "tools.automated_email",
+    "function": "resolve_recipient",
+    "doc": "Resolve a spoken recipient name to an email address.\n\nOrder: saved profile contacts -> built-in list -> raw 'a@b.com' input.\nReturns (email_or_None, display_name).",
+    "args": [
+      "name"
+    ]
+  },
+  "tools.automated_email.email_info": {
+    "module": "tools.automated_email",
     "function": "email_info",
     "doc": "",
     "args": [
       "ask"
     ]
   },
-  "Function.AppAuto.music_auto._get_search": {
-    "module": "Function.AppAuto.music_auto",
-    "function": "_get_search",
-    "doc": "Import the YouTube search class lazily.\n\nPrefers pytubefix (maintained fork of the unmaintained pytube).",
+  "tools.cctv._monitor": {
+    "module": "tools.cctv",
+    "function": "_monitor",
+    "doc": "",
     "args": []
   },
-  "Function.AppAuto.music_auto.play_music": {
-    "module": "Function.AppAuto.music_auto",
+  "tools.cctv.snapshot": {
+    "module": "tools.cctv",
+    "function": "snapshot",
+    "doc": "",
+    "args": []
+  },
+  "tools.cctv.start": {
+    "module": "tools.cctv",
+    "function": "start",
+    "doc": "",
+    "args": [
+      "camera"
+    ]
+  },
+  "tools.cctv.stop": {
+    "module": "tools.cctv",
+    "function": "stop",
+    "doc": "",
+    "args": []
+  },
+  "tools.cctv.status": {
+    "module": "tools.cctv",
+    "function": "status",
+    "doc": "",
+    "args": []
+  },
+  "tools.cctv.events": {
+    "module": "tools.cctv",
+    "function": "events",
+    "doc": "",
+    "args": [
+      "limit"
+    ]
+  },
+  "tools.date_time.get_datetime_info": {
+    "module": "tools.date_time",
+    "function": "get_datetime_info",
+    "doc": "",
+    "args": []
+  },
+  "tools.date_time.main": {
+    "module": "tools.date_time",
+    "function": "main",
+    "doc": "",
+    "args": [
+      "user"
+    ]
+  },
+  "tools.desktop._pyautogui": {
+    "module": "tools.desktop",
+    "function": "_pyautogui",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop.mouse_move": {
+    "module": "tools.desktop",
+    "function": "mouse_move",
+    "doc": "",
+    "args": [
+      "x",
+      "y"
+    ]
+  },
+  "tools.desktop.mouse_click": {
+    "module": "tools.desktop",
+    "function": "mouse_click",
+    "doc": "",
+    "args": [
+      "button",
+      "clicks"
+    ]
+  },
+  "tools.desktop.mouse_position": {
+    "module": "tools.desktop",
+    "function": "mouse_position",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop.type_text": {
+    "module": "tools.desktop",
+    "function": "type_text",
+    "doc": "",
+    "args": [
+      "text",
+      "interval"
+    ]
+  },
+  "tools.desktop.press_key": {
+    "module": "tools.desktop",
+    "function": "press_key",
+    "doc": "",
+    "args": [
+      "key"
+    ]
+  },
+  "tools.desktop.hotkey": {
+    "module": "tools.desktop",
+    "function": "hotkey",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop.screenshot": {
+    "module": "tools.desktop",
+    "function": "screenshot",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop._clipboard_api": {
+    "module": "tools.desktop",
+    "function": "_clipboard_api",
+    "doc": "Win32 clipboard API with correct 64-bit handle types (ctypes\ntruncates pointers to c_int by default, which breaks handles).",
+    "args": []
+  },
+  "tools.desktop.get_clipboard": {
+    "module": "tools.desktop",
+    "function": "get_clipboard",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop.set_clipboard": {
+    "module": "tools.desktop",
+    "function": "set_clipboard",
+    "doc": "",
+    "args": [
+      "text"
+    ]
+  },
+  "tools.desktop.list_windows": {
+    "module": "tools.desktop",
+    "function": "list_windows",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop.open_app": {
+    "module": "tools.desktop",
+    "function": "open_app",
+    "doc": "Open an app, file, folder or URL via the shell.",
+    "args": [
+      "target"
+    ]
+  },
+  "tools.desktop.lock_pc": {
+    "module": "tools.desktop",
+    "function": "lock_pc",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop._shutdown": {
+    "module": "tools.desktop",
+    "function": "_shutdown",
+    "doc": "Run shutdown.exe; flag is 's' (shutdown) or 'r' (restart).",
+    "args": [
+      "flag",
+      "seconds"
+    ]
+  },
+  "tools.desktop.shutdown_pc": {
+    "module": "tools.desktop",
+    "function": "shutdown_pc",
+    "doc": "",
+    "args": [
+      "seconds"
+    ]
+  },
+  "tools.desktop.restart_pc": {
+    "module": "tools.desktop",
+    "function": "restart_pc",
+    "doc": "",
+    "args": [
+      "seconds"
+    ]
+  },
+  "tools.desktop.cancel_shutdown": {
+    "module": "tools.desktop",
+    "function": "cancel_shutdown",
+    "doc": "",
+    "args": []
+  },
+  "tools.desktop.volume_up": {
+    "module": "tools.desktop",
+    "function": "volume_up",
+    "doc": "",
+    "args": [
+      "steps"
+    ]
+  },
+  "tools.desktop.volume_down": {
+    "module": "tools.desktop",
+    "function": "volume_down",
+    "doc": "",
+    "args": [
+      "steps"
+    ]
+  },
+  "tools.desktop.run": {
+    "module": "tools.desktop",
+    "function": "run",
+    "doc": "Parse a free-form desktop command and execute it.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.generated.play_music.play_music": {
+    "module": "tools.generated.play_music",
     "function": "play_music",
     "doc": "",
     "args": [
       "user"
     ]
   },
-  "Function.AppAuto.web_auto._build_url": {
-    "module": "Function.AppAuto.web_auto",
-    "function": "_build_url",
-    "doc": "Turn a site name or partial URL into a full https URL.",
-    "args": [
-      "site_name"
-    ]
-  },
-  "Function.AppAuto.web_auto.web_auto": {
-    "module": "Function.AppAuto.web_auto",
-    "function": "web_auto",
+  "tools.generated.play_music.play_file": {
+    "module": "tools.generated.play_music",
+    "function": "play_file",
     "doc": "",
     "args": [
-      "user"
+      "filename"
     ]
   },
-  "Function.GeneralAuto.alarm_auto.play_ringtone": {
-    "module": "Function.GeneralAuto.alarm_auto",
-    "function": "play_ringtone",
-    "doc": "",
-    "args": [
-      "ringtone_path"
-    ]
-  },
-  "Function.GeneralAuto.alarm_auto.set_alarm": {
-    "module": "Function.GeneralAuto.alarm_auto",
-    "function": "set_alarm",
-    "doc": "",
-    "args": [
-      "ask"
-    ]
-  },
-  "Function.GeneralAuto.alarm_auto.set_timer": {
-    "module": "Function.GeneralAuto.alarm_auto",
-    "function": "set_timer",
-    "doc": "",
-    "args": [
-      "ask"
-    ]
-  },
-  "Function.GeneralAuto.alarm_auto.main": {
-    "module": "Function.GeneralAuto.alarm_auto",
-    "function": "main",
-    "doc": "",
-    "args": [
-      "ask"
-    ]
-  },
-  "Function.GeneralAuto.date_time.get_datetime_info": {
-    "module": "Function.GeneralAuto.date_time",
-    "function": "get_datetime_info",
-    "doc": "",
-    "args": []
-  },
-  "Function.GeneralAuto.date_time.main": {
-    "module": "Function.GeneralAuto.date_time",
-    "function": "main",
-    "doc": "",
-    "args": [
-      "user"
-    ]
-  },
-  "Function.TaskAuto.image_generator._load_model": {
-    "module": "Function.TaskAuto.image_generator",
+  "tools.image_generator._load_model": {
+    "module": "tools.image_generator",
     "function": "_load_model",
     "doc": "Lazy-load the diffusion model (it's large; don't pay the cost at import).",
     "args": []
   },
-  "Function.TaskAuto.image_generator.generate_image": {
-    "module": "Function.TaskAuto.image_generator",
+  "tools.image_generator.generate_image": {
+    "module": "tools.image_generator",
     "function": "generate_image",
     "doc": "",
     "args": [
       "prompt"
     ]
   },
-  "Function.TaskAuto.img_scarpper.get_images_from_google": {
-    "module": "Function.TaskAuto.img_scarpper",
+  "tools.image_search.looks_like_image_query": {
+    "module": "tools.image_search",
+    "function": "looks_like_image_query",
+    "doc": "Return the image-search topic, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.image_search._vqd": {
+    "module": "tools.image_search",
+    "function": "_vqd",
+    "doc": "",
+    "args": [
+      "query"
+    ]
+  },
+  "tools.image_search._commons": {
+    "module": "tools.image_search",
+    "function": "_commons",
+    "doc": "Wikimedia Commons search -> direct thumbnail URLs (reliable).",
+    "args": [
+      "query",
+      "count"
+    ]
+  },
+  "tools.image_search._ddg": {
+    "module": "tools.image_search",
+    "function": "_ddg",
+    "doc": "DuckDuckGo i.js image search (fallback \u2014 often bot-challenged).",
+    "args": [
+      "query",
+      "count"
+    ]
+  },
+  "tools.image_search.search": {
+    "module": "tools.image_search",
+    "function": "search",
+    "doc": "Return up to ``count`` direct image URLs for ``query``.",
+    "args": [
+      "query",
+      "count"
+    ]
+  },
+  "tools.image_search.answer": {
+    "module": "tools.image_search",
+    "function": "answer",
+    "doc": "Return a reply with [img] markers for an image query, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.img_scarpper.get_images_from_google": {
+    "module": "tools.img_scarpper",
     "function": "get_images_from_google",
     "doc": "",
     "args": [
@@ -118,8 +409,8 @@
       "max_images"
     ]
   },
-  "Function.TaskAuto.img_scarpper.download_image": {
-    "module": "Function.TaskAuto.img_scarpper",
+  "tools.img_scarpper.download_image": {
+    "module": "tools.img_scarpper",
     "function": "download_image",
     "doc": "",
     "args": [
@@ -128,8 +419,8 @@
       "file_name"
     ]
   },
-  "Function.TaskAuto.img_scarpper.main": {
-    "module": "Function.TaskAuto.img_scarpper",
+  "tools.img_scarpper.main": {
+    "module": "tools.img_scarpper",
     "function": "main",
     "doc": "",
     "args": [
@@ -138,8 +429,421 @@
       "download_dir"
     ]
   },
-  "Function.TaskAuto.media_control.media_control": {
-    "module": "Function.TaskAuto.media_control",
+  "tools.instant.detect": {
+    "module": "tools.instant",
+    "function": "detect",
+    "doc": "Return the instant-answer kind for ``user_input``, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.instant._get_json": {
+    "module": "tools.instant",
+    "function": "_get_json",
+    "doc": "",
+    "args": [
+      "url"
+    ]
+  },
+  "tools.instant._get_text": {
+    "module": "tools.instant",
+    "function": "_get_text",
+    "doc": "",
+    "args": [
+      "url"
+    ]
+  },
+  "tools.instant._time": {
+    "module": "tools.instant",
+    "function": "_time",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._date": {
+    "module": "tools.instant",
+    "function": "_date",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._weather": {
+    "module": "tools.instant",
+    "function": "_weather",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._joke": {
+    "module": "tools.instant",
+    "function": "_joke",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._news": {
+    "module": "tools.instant",
+    "function": "_news",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._currency": {
+    "module": "tools.instant",
+    "function": "_currency",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._translate": {
+    "module": "tools.instant",
+    "function": "_translate",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant._system": {
+    "module": "tools.instant",
+    "function": "_system",
+    "doc": "",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.instant.answer": {
+    "module": "tools.instant",
+    "function": "answer",
+    "doc": "Return an instant reply for ``user_input``, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.iot._load_json": {
+    "module": "tools.iot",
+    "function": "_load_json",
+    "doc": "",
+    "args": [
+      "path",
+      "default"
+    ]
+  },
+  "tools.iot._cached_json": {
+    "module": "tools.iot",
+    "function": "_cached_json",
+    "doc": "JSON file read cached by mtime \u2014 these are hit on every command.",
+    "args": [
+      "path",
+      "default"
+    ]
+  },
+  "tools.iot.load_settings": {
+    "module": "tools.iot",
+    "function": "load_settings",
+    "doc": "",
+    "args": []
+  },
+  "tools.iot.save_settings": {
+    "module": "tools.iot",
+    "function": "save_settings",
+    "doc": "",
+    "args": [
+      "data"
+    ]
+  },
+  "tools.iot.load_devices": {
+    "module": "tools.iot",
+    "function": "load_devices",
+    "doc": "",
+    "args": []
+  },
+  "tools.iot._ha_request": {
+    "module": "tools.iot",
+    "function": "_ha_request",
+    "doc": "",
+    "args": [
+      "method",
+      "path",
+      "token",
+      "payload"
+    ]
+  },
+  "tools.iot._ha_configured": {
+    "module": "tools.iot",
+    "function": "_ha_configured",
+    "doc": "",
+    "args": []
+  },
+  "tools.iot._find_entity": {
+    "module": "tools.iot",
+    "function": "_find_entity",
+    "doc": "Search HA states for an entity whose id/attributes mention ``name``.",
+    "args": [
+      "name"
+    ]
+  },
+  "tools.iot._ha_call": {
+    "module": "tools.iot",
+    "function": "_ha_call",
+    "doc": "",
+    "args": [
+      "name",
+      "turn_on"
+    ]
+  },
+  "tools.iot._device_call": {
+    "module": "tools.iot",
+    "function": "_device_call",
+    "doc": "",
+    "args": [
+      "name",
+      "turn_on"
+    ]
+  },
+  "tools.iot.control": {
+    "module": "tools.iot",
+    "function": "control",
+    "doc": "Turn a smart device on/off by name (HA first, then webhooks).",
+    "args": [
+      "name",
+      "turn_on"
+    ]
+  },
+  "tools.iot.status": {
+    "module": "tools.iot",
+    "function": "status",
+    "doc": "",
+    "args": []
+  },
+  "tools.iot._find_state": {
+    "module": "tools.iot",
+    "function": "_find_state",
+    "doc": "Best-matching HA entity as a full state dict, or None.",
+    "args": [
+      "name"
+    ]
+  },
+  "tools.iot._svc": {
+    "module": "tools.iot",
+    "function": "_svc",
+    "doc": "",
+    "args": [
+      "domain",
+      "service",
+      "entity_id",
+      "data"
+    ]
+  },
+  "tools.iot._clean_name": {
+    "module": "tools.iot",
+    "function": "_clean_name",
+    "doc": "",
+    "args": [
+      "name"
+    ]
+  },
+  "tools.iot._ha_act": {
+    "module": "tools.iot",
+    "function": "_ha_act",
+    "doc": "Perform ``action`` on an HA entity; return reply or None.",
+    "args": [
+      "st",
+      "action",
+      "value"
+    ]
+  },
+  "tools.iot._query_state": {
+    "module": "tools.iot",
+    "function": "_query_state",
+    "doc": "",
+    "args": [
+      "name",
+      "expected"
+    ]
+  },
+  "tools.iot.act": {
+    "module": "tools.iot",
+    "function": "act",
+    "doc": "Extended smart-home command. Returns a reply only when it actually\nhandles a real device \u2014 otherwise None so other handlers can try.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.iot.domain_is": {
+    "module": "tools.iot",
+    "function": "domain_is",
+    "doc": "",
+    "args": [
+      "st",
+      "domain"
+    ]
+  },
+  "tools.iot.save_devices": {
+    "module": "tools.iot",
+    "function": "save_devices",
+    "doc": "",
+    "args": [
+      "devices"
+    ]
+  },
+  "tools.iot.add_device": {
+    "module": "tools.iot",
+    "function": "add_device",
+    "doc": "Add or update a named device. Returns the device dict.",
+    "args": [
+      "name",
+      "dtype"
+    ]
+  },
+  "tools.iot.remove_device": {
+    "module": "tools.iot",
+    "function": "remove_device",
+    "doc": "",
+    "args": [
+      "name"
+    ]
+  },
+  "tools.iot._local_ip": {
+    "module": "tools.iot",
+    "function": "_local_ip",
+    "doc": "",
+    "args": []
+  },
+  "tools.iot.scan_network": {
+    "module": "tools.iot",
+    "function": "scan_network",
+    "doc": "Probe the local /24 for common IoT ports.\n\nReturns [{ip, ports:{port:guess}, guess}] \u2014 'guess' is the most\nlikely device type label. Runs threaded; ~15-30s for a full subnet.",
+    "args": [
+      "timeout",
+      "progress"
+    ]
+  },
+  "tools.iot.device_icon": {
+    "module": "tools.iot",
+    "function": "device_icon",
+    "doc": "",
+    "args": [
+      "dev"
+    ]
+  },
+  "tools.iot.device_kind": {
+    "module": "tools.iot",
+    "function": "device_kind",
+    "doc": "",
+    "args": [
+      "dev"
+    ]
+  },
+  "tools.iot_brands._kasa": {
+    "module": "tools.iot_brands",
+    "function": "_kasa",
+    "doc": "",
+    "args": [
+      "ip",
+      "turn_on"
+    ]
+  },
+  "tools.iot_brands._tuya": {
+    "module": "tools.iot_brands",
+    "function": "_tuya",
+    "doc": "",
+    "args": [
+      "ip",
+      "key",
+      "dev_id",
+      "turn_on"
+    ]
+  },
+  "tools.iot_brands._hue": {
+    "module": "tools.iot_brands",
+    "function": "_hue",
+    "doc": "",
+    "args": [
+      "bridge_ip",
+      "light_id",
+      "turn_on"
+    ]
+  },
+  "tools.iot_brands._yeelight": {
+    "module": "tools.iot_brands",
+    "function": "_yeelight",
+    "doc": "",
+    "args": [
+      "ip",
+      "turn_on"
+    ]
+  },
+  "tools.iot_brands.control": {
+    "module": "tools.iot_brands",
+    "function": "control",
+    "doc": "Control a registered device via its local brand protocol.\n\n``dev`` is a device dict from iot.load_devices(). Returns a reply\nstring, or None if the device isn't a brand-local device.",
+    "args": [
+      "dev",
+      "turn_on"
+    ]
+  },
+  "tools.iot_brands.discover": {
+    "module": "tools.iot_brands",
+    "function": "discover",
+    "doc": "Find Kasa devices on the LAN (python-kasa discovery).",
+    "args": []
+  },
+  "tools.math_solver.looks_like_math": {
+    "module": "tools.math_solver",
+    "function": "looks_like_math",
+    "doc": "Cheap check: does this query look like a math problem?",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.math_solver._normalize": {
+    "module": "tools.math_solver",
+    "function": "_normalize",
+    "doc": "Translate natural-language math into a Python expression.",
+    "args": [
+      "expr"
+    ]
+  },
+  "tools.math_solver._ev": {
+    "module": "tools.math_solver",
+    "function": "_ev",
+    "doc": "",
+    "args": [
+      "node"
+    ]
+  },
+  "tools.math_solver._series_sum": {
+    "module": "tools.math_solver",
+    "function": "_series_sum",
+    "doc": "'add numbers up to 1000' -> 500500; 'sum from 1 to 100' -> 5050.",
+    "args": [
+      "q"
+    ]
+  },
+  "tools.math_solver._fmt": {
+    "module": "tools.math_solver",
+    "function": "_fmt",
+    "doc": "",
+    "args": [
+      "value"
+    ]
+  },
+  "tools.math_solver.try_solve": {
+    "module": "tools.math_solver",
+    "function": "try_solve",
+    "doc": "Return 'query = result' for a math query, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.media_control.media_control": {
+    "module": "tools.media_control",
     "function": "media_control",
     "doc": "Simulates media control commands using keyboard shortcuts.\n\n:param command: str, the media control command (e.g., play, pause, volume up, etc.)\n:param value: int, the number of times to press the key (default is 1)",
     "args": [
@@ -147,20 +851,654 @@
       "value"
     ]
   },
-  "Function.TaskAuto.media_control.parse_command": {
-    "module": "Function.TaskAuto.media_control",
+  "tools.media_control.parse_command": {
+    "module": "tools.media_control",
     "function": "parse_command",
     "doc": "Parses free-form user input into a known command and repeat count.\n\n:param user_input: str, the raw input from the user\n:return: tuple (command, value)",
     "args": [
       "user_input"
     ]
   },
-  "Function.TaskAuto.media_control.main": {
-    "module": "Function.TaskAuto.media_control",
+  "tools.media_control.main": {
+    "module": "tools.media_control",
     "function": "main",
     "doc": "",
     "args": [
       "user"
+    ]
+  },
+  "tools.music_auto._query_tokens": {
+    "module": "tools.music_auto",
+    "function": "_query_tokens",
+    "doc": "",
+    "args": [
+      "query"
+    ]
+  },
+  "tools.music_auto._name_tokens": {
+    "module": "tools.music_auto",
+    "function": "_name_tokens",
+    "doc": "",
+    "args": [
+      "stem"
+    ]
+  },
+  "tools.music_auto._find_local": {
+    "module": "tools.music_auto",
+    "function": "_find_local",
+    "doc": "Best-matching audio file under ``folder``, or None.\n\nScore = number of significant query tokens present in the filename.\n'alan walker faded' matches 'Alan Walker - Faded.mp3' perfectly.",
+    "args": [
+      "query",
+      "folder"
+    ]
+  },
+  "tools.music_auto._play_file": {
+    "module": "tools.music_auto",
+    "function": "_play_file",
+    "doc": "",
+    "args": [
+      "path"
+    ]
+  },
+  "tools.music_auto._glob_first": {
+    "module": "tools.music_auto",
+    "function": "_glob_first",
+    "doc": "",
+    "args": [
+      "patterns"
+    ]
+  },
+  "tools.music_auto._uwp_installed": {
+    "module": "tools.music_auto",
+    "function": "_uwp_installed",
+    "doc": "Check for a UWP app (e.g. Apple Music) via Get-AppxPackage.",
+    "args": [
+      "name_fragment"
+    ]
+  },
+  "tools.music_auto.app_status": {
+    "module": "tools.music_auto",
+    "function": "app_status",
+    "doc": "Return {'installed': bool, 'logged_in': bool|None, 'name': str}.\n\n'logged_in' is a best-effort heuristic based on the app's data folder\nexisting \u2014 None means we can't tell.",
+    "args": [
+      "platform_key"
+    ]
+  },
+  "tools.music_auto.platform_hint": {
+    "module": "tools.music_auto",
+    "function": "platform_hint",
+    "doc": "Human-readable requirement for platforms needing a desktop app.",
+    "args": [
+      "platform_key"
+    ]
+  },
+  "tools.music_auto._launch_app_search": {
+    "module": "tools.music_auto",
+    "function": "_launch_app_search",
+    "doc": "Try to open the search inside the desktop app via its URI scheme.",
+    "args": [
+      "platform_key",
+      "query"
+    ]
+  },
+  "tools.music_auto._resolve_watch_url": {
+    "module": "tools.music_auto",
+    "function": "_resolve_watch_url",
+    "doc": "Resolve the top search result to a watch URL \u2014 metadata only,\nnothing is downloaded. Returns None if yt-dlp can't help.",
+    "args": [
+      "query",
+      "platform_key"
+    ]
+  },
+  "tools.music_auto._mark_external": {
+    "module": "tools.music_auto",
+    "function": "_mark_external",
+    "doc": "",
+    "args": [
+      "query",
+      "label"
+    ]
+  },
+  "tools.music_auto._ipv4_only": {
+    "module": "tools.music_auto",
+    "function": "_ipv4_only",
+    "doc": "Context manager forcing IPv4 \u2014 this machine's IPv6 route is dead\nand DNS returns AAAA records first, which makes connections hang.",
+    "args": []
+  },
+  "tools.music_auto._get_player": {
+    "module": "tools.music_auto",
+    "function": "_get_player",
+    "doc": "Lazily create the persistent mpv player (audio-only, no window).",
+    "args": []
+  },
+  "tools.music_auto._search_watches": {
+    "module": "tools.music_auto",
+    "function": "_search_watches",
+    "doc": "Search the platform and return up to ``count`` watch/page URLs.\n\nMetadata only \u2014 nothing is downloaded. Each entry is\n``(watch_url, title)``.",
+    "args": [
+      "query",
+      "platform_key",
+      "count"
+    ]
+  },
+  "tools.music_auto._stream_for_watch": {
+    "module": "tools.music_auto",
+    "function": "_stream_for_watch",
+    "doc": "Resolve a watch/page URL to a direct audio stream URL.",
+    "args": [
+      "watch_url"
+    ]
+  },
+  "tools.music_auto._resolve_stream": {
+    "module": "tools.music_auto",
+    "function": "_resolve_stream",
+    "doc": "Top search result -> direct stream URL (kept for compatibility).",
+    "args": [
+      "query",
+      "platform_key"
+    ]
+  },
+  "tools.music_auto._video_id": {
+    "module": "tools.music_auto",
+    "function": "_video_id",
+    "doc": "Extract a YouTube video id from a watch/youtu.be/shorts URL.",
+    "args": [
+      "url"
+    ]
+  },
+  "tools.music_auto._fetch_related": {
+    "module": "tools.music_auto",
+    "function": "_fetch_related",
+    "doc": "YouTube's auto-generated 'Mix' for a video \u2014 effectively endless\nup-next suggestions straight from YouTube itself.",
+    "args": [
+      "video_id",
+      "count"
+    ]
+  },
+  "tools.music_auto._play_queue_entry": {
+    "module": "tools.music_auto",
+    "function": "_play_queue_entry",
+    "doc": "Resolve and play the queue entry at _QUEUE_POS. Returns title.",
+    "args": []
+  },
+  "tools.music_auto._extend_queue": {
+    "module": "tools.music_auto",
+    "function": "_extend_queue",
+    "doc": "Top up the queue so 'next' effectively never ends.\n\nYouTube platforms pull the auto-generated Mix for the current video \u2014\nvaried, YouTube-sourced suggestions like the real up-next feed. Other\nplatforms fall back to fresh search results for the same query.",
+    "args": []
+  },
+  "tools.music_auto._refill_worker": {
+    "module": "tools.music_auto",
+    "function": "_refill_worker",
+    "doc": "",
+    "args": []
+  },
+  "tools.music_auto._maybe_refill": {
+    "module": "tools.music_auto",
+    "function": "_maybe_refill",
+    "doc": "Kick off a background queue refill when fewer than 8 tracks remain.\n\nRuns on a daemon thread \u2014 yt-dlp searches take seconds and must never\nblock the UI or playback thread.",
+    "args": []
+  },
+  "tools.music_auto._play_stream": {
+    "module": "tools.music_auto",
+    "function": "_play_stream",
+    "doc": "Search, queue the top results, and play the first one.",
+    "args": [
+      "query",
+      "platform_key"
+    ]
+  },
+  "tools.music_auto.now_playing": {
+    "module": "tools.music_auto",
+    "function": "now_playing",
+    "doc": "Return playback state for the UI mini player, or None.",
+    "args": []
+  },
+  "tools.music_auto.up_next": {
+    "module": "tools.music_auto",
+    "function": "up_next",
+    "doc": "Queued tracks after the current one \u2014 (title, thumb) pairs.",
+    "args": [
+      "limit"
+    ]
+  },
+  "tools.music_auto.play_queue_item": {
+    "module": "tools.music_auto",
+    "function": "play_queue_item",
+    "doc": "Play the queue entry at absolute ``index`` (0-based).",
+    "args": [
+      "index"
+    ]
+  },
+  "tools.music_auto._external_note": {
+    "module": "tools.music_auto",
+    "function": "_external_note",
+    "doc": "Message for transport controls when playback is external.",
+    "args": []
+  },
+  "tools.music_auto.pause_music": {
+    "module": "tools.music_auto",
+    "function": "pause_music",
+    "doc": "Pause whatever the background player is playing.",
+    "args": []
+  },
+  "tools.music_auto.resume_music": {
+    "module": "tools.music_auto",
+    "function": "resume_music",
+    "doc": "",
+    "args": []
+  },
+  "tools.music_auto.stop_music": {
+    "module": "tools.music_auto",
+    "function": "stop_music",
+    "doc": "Stop playback entirely.",
+    "args": []
+  },
+  "tools.music_auto.next_track": {
+    "module": "tools.music_auto",
+    "function": "next_track",
+    "doc": "Skip to the next queued search result.",
+    "args": []
+  },
+  "tools.music_auto.prev_track": {
+    "module": "tools.music_auto",
+    "function": "prev_track",
+    "doc": "Go back to the previous queued track.",
+    "args": []
+  },
+  "tools.music_auto.seek_to": {
+    "module": "tools.music_auto",
+    "function": "seek_to",
+    "doc": "Jump to an absolute position (seconds) in the current track.",
+    "args": [
+      "seconds"
+    ]
+  },
+  "tools.music_auto.seek": {
+    "module": "tools.music_auto",
+    "function": "seek",
+    "doc": "Jump forward (positive) or back (negative) by ``seconds``.",
+    "args": [
+      "seconds"
+    ]
+  },
+  "tools.music_auto._play_platform": {
+    "module": "tools.music_auto",
+    "function": "_play_platform",
+    "doc": "",
+    "args": [
+      "query",
+      "platform_key"
+    ]
+  },
+  "tools.music_auto.play_music": {
+    "module": "tools.music_auto",
+    "function": "play_music",
+    "doc": "Play ``query`` \u2014 local library first if configured, else platform.",
+    "args": [
+      "query"
+    ]
+  },
+  "tools.security._load_state": {
+    "module": "tools.security",
+    "function": "_load_state",
+    "doc": "",
+    "args": []
+  },
+  "tools.security._save_state": {
+    "module": "tools.security",
+    "function": "_save_state",
+    "doc": "",
+    "args": [
+      "state"
+    ]
+  },
+  "tools.security.is_armed": {
+    "module": "tools.security",
+    "function": "is_armed",
+    "doc": "",
+    "args": []
+  },
+  "tools.security._alarm": {
+    "module": "tools.security",
+    "function": "_alarm",
+    "doc": "Sound the alarm for ALARM_SECONDS (Windows beep loop).",
+    "args": []
+  },
+  "tools.security._on_motion": {
+    "module": "tools.security",
+    "function": "_on_motion",
+    "doc": "Motion callback while armed: snapshot + alarm + spoken alert.",
+    "args": [
+      "frame",
+      "ts"
+    ]
+  },
+  "tools.security.arm": {
+    "module": "tools.security",
+    "function": "arm",
+    "doc": "Start the motion monitor and mark the system armed.",
+    "args": [
+      "camera",
+      "speak_confirmation"
+    ]
+  },
+  "tools.security.disarm": {
+    "module": "tools.security",
+    "function": "disarm",
+    "doc": "Stop the monitor and mark the system disarmed.",
+    "args": []
+  },
+  "tools.security.status": {
+    "module": "tools.security",
+    "function": "status",
+    "doc": "",
+    "args": []
+  },
+  "tools.security.monitor_active": {
+    "module": "tools.security",
+    "function": "monitor_active",
+    "doc": "",
+    "args": []
+  },
+  "tools.vision_id._model": {
+    "module": "tools.vision_id",
+    "function": "_model",
+    "doc": "Lazily load YOLOv8n; returns model or None.",
+    "args": []
+  },
+  "tools.vision_id._yolo_detect": {
+    "module": "tools.vision_id",
+    "function": "_yolo_detect",
+    "doc": "Return list of (label, confidence) or None on failure.",
+    "args": [
+      "image_bytes"
+    ]
+  },
+  "tools.vision_id._gemini_describe": {
+    "module": "tools.vision_id",
+    "function": "_gemini_describe",
+    "doc": "Scene description via Gemini OpenAI-compatible endpoint (curl).",
+    "args": [
+      "image_bytes"
+    ]
+  },
+  "tools.vision_id.identify": {
+    "module": "tools.vision_id",
+    "function": "identify",
+    "doc": "Return an object/scene description, or None if unavailable.",
+    "args": [
+      "image_bytes"
+    ]
+  },
+  "tools.web_answer._search_query": {
+    "module": "tools.web_answer",
+    "function": "_search_query",
+    "doc": "Return the query to search for, or None if this isn't a web answer.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.web_answer._search": {
+    "module": "tools.web_answer",
+    "function": "_search",
+    "doc": "Return [(title, snippet, url)] from DuckDuckGo Lite.",
+    "args": [
+      "query",
+      "limit"
+    ]
+  },
+  "tools.web_answer._fetch_page": {
+    "module": "tools.web_answer",
+    "function": "_fetch_page",
+    "doc": "Fetch a page's HTML (capped) for structured-data extraction.",
+    "args": [
+      "url",
+      "limit"
+    ]
+  },
+  "tools.web_answer._fetch_many": {
+    "module": "tools.web_answer",
+    "function": "_fetch_many",
+    "doc": "Fetch several pages concurrently -> [(url, html)].\n\nBounded by ``budget`` seconds total \u2014 slow/drip-feeding pages are\nabandoned so a bad site can't stall the answer.",
+    "args": [
+      "urls",
+      "workers",
+      "budget"
+    ]
+  },
+  "tools.web_answer._ld_json_blocks": {
+    "module": "tools.web_answer",
+    "function": "_ld_json_blocks",
+    "doc": "Yield parsed JSON-LD objects from a page.",
+    "args": [
+      "page"
+    ]
+  },
+  "tools.web_answer._recipe_from_page": {
+    "module": "tools.web_answer",
+    "function": "_recipe_from_page",
+    "doc": "Extract a schema.org Recipe from page JSON-LD, or None.",
+    "args": [
+      "page"
+    ]
+  },
+  "tools.web_answer._page_image": {
+    "module": "tools.web_answer",
+    "function": "_page_image",
+    "doc": "og:image / twitter:image URL from a page's HTML, or \"\".",
+    "args": [
+      "page"
+    ]
+  },
+  "tools.web_answer._collect_images": {
+    "module": "tools.web_answer",
+    "function": "_collect_images",
+    "doc": "Up to ``limit`` unique og:image URLs across fetched pages.",
+    "args": [
+      "pages",
+      "limit"
+    ]
+  },
+  "tools.web_answer._with_images": {
+    "module": "tools.web_answer",
+    "function": "_with_images",
+    "doc": "",
+    "args": [
+      "reply",
+      "images"
+    ]
+  },
+  "tools.web_answer._recipe_answer": {
+    "module": "tools.web_answer",
+    "function": "_recipe_answer",
+    "doc": "Try to pull a real recipe from the top results' pages (parallel).",
+    "args": [
+      "query",
+      "results"
+    ]
+  },
+  "tools.web_answer._text_from_html": {
+    "module": "tools.web_answer",
+    "function": "_text_from_html",
+    "doc": "Main article text from raw HTML via trafilatura (naive fallback).",
+    "args": [
+      "page"
+    ]
+  },
+  "tools.web_answer._sentences": {
+    "module": "tools.web_answer",
+    "function": "_sentences",
+    "doc": "",
+    "args": [
+      "text"
+    ]
+  },
+  "tools.web_answer._deep_answer": {
+    "module": "tools.web_answer",
+    "function": "_deep_answer",
+    "doc": "Fetch the top result pages (parallel) and summarize the best one.",
+    "args": [
+      "query",
+      "results",
+      "terms"
+    ]
+  },
+  "tools.web_answer._terms": {
+    "module": "tools.web_answer",
+    "function": "_terms",
+    "doc": "",
+    "args": [
+      "query"
+    ]
+  },
+  "tools.web_answer._score": {
+    "module": "tools.web_answer",
+    "function": "_score",
+    "doc": "",
+    "args": [
+      "result",
+      "terms"
+    ]
+  },
+  "tools.web_answer._trim": {
+    "module": "tools.web_answer",
+    "function": "_trim",
+    "doc": "",
+    "args": [
+      "text",
+      "limit"
+    ]
+  },
+  "tools.web_answer.answer": {
+    "module": "tools.web_answer",
+    "function": "answer",
+    "doc": "Answer ``user_input`` from web search, or None to fall through.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.web_answer.try_answer": {
+    "module": "tools.web_answer",
+    "function": "try_answer",
+    "doc": "Pipeline hook: web answer for general questions, else None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.web_auto._build_url": {
+    "module": "tools.web_auto",
+    "function": "_build_url",
+    "doc": "Turn a site name or partial URL into a full https URL.\n\nBare names (\"twitter\", \"netflix\") are resolved through a web search\nfor the official site \u2014 many real sites don't live on .com.",
+    "args": [
+      "site_name"
+    ]
+  },
+  "tools.web_auto.web_auto": {
+    "module": "tools.web_auto",
+    "function": "web_auto",
+    "doc": "",
+    "args": [
+      "user"
+    ]
+  },
+  "tools.wiki_answer.looks_like_wiki": {
+    "module": "tools.wiki_answer",
+    "function": "looks_like_wiki",
+    "doc": "Return the topic to look up, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.wiki_answer.looks_like_topic": {
+    "module": "tools.wiki_answer",
+    "function": "looks_like_topic",
+    "doc": "Return the topic for a bare noun-phrase query, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.wiki_answer._get_json": {
+    "module": "tools.wiki_answer",
+    "function": "_get_json",
+    "doc": "",
+    "args": [
+      "url"
+    ]
+  },
+  "tools.wiki_answer._norm": {
+    "module": "tools.wiki_answer",
+    "function": "_norm",
+    "doc": "",
+    "args": [
+      "s"
+    ]
+  },
+  "tools.wiki_answer._query_page": {
+    "module": "tools.wiki_answer",
+    "function": "_query_page",
+    "doc": "One API call: exact-title page with intro extract + thumbnail.\n\n``titles=`` matches the title exactly (redirects are followed), so\n'pangolin' lands on the Pangolin article \u2014 not a disambiguation page\nor an unrelated lead image like the loose REST summary did.",
+    "args": [
+      "title"
+    ]
+  },
+  "tools.wiki_answer._fields": {
+    "module": "tools.wiki_answer",
+    "function": "_fields",
+    "doc": "",
+    "args": [
+      "page"
+    ]
+  },
+  "tools.wiki_answer._is_dab": {
+    "module": "tools.wiki_answer",
+    "function": "_is_dab",
+    "doc": "",
+    "args": [
+      "page",
+      "extract"
+    ]
+  },
+  "tools.wiki_answer._opensearch_candidates": {
+    "module": "tools.wiki_answer",
+    "function": "_opensearch_candidates",
+    "doc": "",
+    "args": [
+      "topic",
+      "limit"
+    ]
+  },
+  "tools.wiki_answer._answer_topic": {
+    "module": "tools.wiki_answer",
+    "function": "_answer_topic",
+    "doc": "Look up ``topic`` on Wikipedia; return the formatted reply or None.\n\n``strict`` requires the resolved page to be a close match for the\ntopic (used for bare-topic queries so unrelated pages never hijack\nchat). Lead-in queries (\"what is X\") are trusted more loosely.",
+    "args": [
+      "topic",
+      "strict"
+    ]
+  },
+  "tools.wiki_answer.answer": {
+    "module": "tools.wiki_answer",
+    "function": "answer",
+    "doc": "Return a Wikipedia summary for a 'what is X'-style query, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.wiki_answer.answer_topic": {
+    "module": "tools.wiki_answer",
+    "function": "answer_topic",
+    "doc": "Return a Wikipedia summary for a bare topic query, or None.",
+    "args": [
+      "user_input"
+    ]
+  },
+  "tools.wiki_answer.try_answer": {
+    "module": "tools.wiki_answer",
+    "function": "try_answer",
+    "doc": "",
+    "args": [
+      "user_input"
     ]
   }
 }

@@ -1,16 +1,19 @@
 {
-  "name": "",
-  "email": "",
-  "phone": "",
-  "occupation": "",
-  "city": "",
-  "about": "",
+  "name": "Jeeshan Havi",
+  "email": "jeeshanhavi@proton.me",
+  "phone": "8391830054",
+  "occupation": "Student",
+  "city": "Kota",
+  "about": "I am your creator\n",
+  "music_folder": "",
+  "music_platform": "youtube",
+  "music_source": "internet_first",
+  "contacts": [],
   "preferences": {
     "voice": true,
     "language": "English",
     "response_style": "short",
     "theme": "dark"
   },
-  "contacts": [],
   "custom_commands": []
 }

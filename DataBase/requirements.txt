@@ -1,1 +1,22 @@
-speechreconition pyttsx3 numpy pandas matplotlib torch pyaudio pip install scikit-learn ollama langchain langchainollama opencv-python keyboard webbrowser pywhatkit pyautogui nltk portaudio torch torchvision transformers
+# Cortex runtime dependencies
+flet>=1.0
+pyttsx3
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-learn
+nltk
+speechrecognition
+pyaudio
+pyautogui
+requests
+pillow
+selenium
+# Heavy / optional (install only if you use the feature):
+# torch torchvision torchaudio diffusers transformers   # image generation + intent model
+# mediapipe                                             # hand/pose tracking
+# ultralytics deep-sort-realtime tensorflow matplotlib # object tracking
+# pytubefix                                             # music search
+# langchain is no longer required — brain/llm.py uses plain HTTP
+yt-dlp>=2025.1.0

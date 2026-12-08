@@ -1,1 +1,11 @@
-{}
+{
+  "play_music": {
+    "module": "tools.generated.play_music",
+    "function": "play_music",
+    "patterns": [
+      "play",
+      "music"
+    ],
+    "description": "Play a song from a user-provided title"
+  }
+}

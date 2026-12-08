@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0a0e14">
+<title>Cortex</title>
+<style>
+  :root {
+    --bg: #0a0e14;
+    --panel: #11161f;
+    --panel2: #171e2b;
+    --border: rgba(255,255,255,.08);
+    --text: #e9edf5;
+    --muted: #7d8598;
+    --acc1: #4f8cff;
+    --acc2: #8b5cf6;
+    --grad: linear-gradient(135deg, var(--acc1), var(--acc2));
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Inter, sans-serif;
+    color: var(--text); height: 100dvh;
+    display: flex; flex-direction: column;
+    background:
+      radial-gradient(1100px 550px at 85% -10%, rgba(79,140,255,.14), transparent 60%),
+      radial-gradient(900px 500px at -15% 110%, rgba(139,92,246,.12), transparent 60%),
+      radial-gradient(700px 400px at 50% 50%, rgba(34,211,238,.05), transparent 70%),
+      var(--bg);
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(79,140,255,.35); }
+
+  /* ---------- header ---------- */
+  header {
+    padding: 13px 18px;
+    background: rgba(17,22,31,.95);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 12px; flex-shrink: 0;
+  }
+  header .dot {
+    width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0;
+    background: #34d399;
+    box-shadow: 0 0 10px #34d399, 0 0 20px rgba(52,211,153,.5);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(.8); opacity: .6; }
+  }
+  header h1 {
+    font-size: 17px; font-weight: 700; letter-spacing: .2px;
+    background: var(--grad); -webkit-background-clip: text;
+    background-clip: text; color: transparent;
+  }
+  header small { color: var(--muted); font-size: 11px; display: block; margin-top: 1px; }
+
+  /* ---------- PIN gate ---------- */
+  #gate {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  .gatecard {
+    width: 100%; max-width: 340px; text-align: center;
+    background: rgba(23,30,43,.66);
+    border: 1px solid var(--border); border-radius: 24px;
+    padding: 38px 28px 32px;
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 20px 60px rgba(0,0,0,.45),
+                inset 0 1px 0 rgba(255,255,255,.05);
+    animation: rise .5s cubic-bezier(.2,.9,.3,1.2);
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px) scale(.97); }
+    to   { opacity: 1; transform: none; }
+  }
+  .logo {
+    width: 66px; height: 66px; margin: 0 auto 16px;
+    border-radius: 20px; display: flex; align-items: center;
+    justify-content: center; font-size: 30px; color: #fff;
+    background: var(--grad); background-size: 180% 180%;
+    animation: shimmer 5s ease infinite;
+    box-shadow: 0 8px 28px rgba(79,140,255,.4);
+  }
+  @keyframes shimmer {
+    0%,100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  .gatecard h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+  .gatecard > p { color: var(--muted); font-size: 13px; margin-bottom: 22px; }
+  #pin {
+    width: 100%; padding: 14px; font-size: 22px; text-align: center;
+    letter-spacing: 10px; border-radius: 14px;
+    border: 1px solid var(--border); outline: none;
+    background: rgba(10,14,20,.7); color: var(--text);
+    transition: border-color .2s, box-shadow .2s;
+  }
+  #pin:focus {
+    border-color: var(--acc1);
+    box-shadow: 0 0 0 4px rgba(79,140,255,.15);
+  }
+  #pinBtn {
+    width: 100%; margin-top: 12px; padding: 14px;
+    font-size: 15px; font-weight: 700; letter-spacing: .3px;
+    border: 0; border-radius: 14px; color: #fff; cursor: pointer;
+    background: var(--grad);
+    box-shadow: 0 6px 20px rgba(79,140,255,.35);
+    transition: transform .12s, box-shadow .2s;
+  }
+  #pinBtn:hover { box-shadow: 0 8px 26px rgba(139,92,246,.45); }
+  #pinBtn:active { transform: scale(.97); }
+  #pinErr { color: #f87171; font-size: 13px; min-height: 20px; margin-top: 10px; }
+
+  /* ---------- chat ---------- */
+  #app {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
+    height: 100%;
+  }
+  #msgs {
+    flex: 1; min-height: 0; overflow-y: auto; padding: 16px 12px;
+    display: flex; flex-direction: column; gap: 10px;
+    -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+    scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.15) transparent;
+  }
+  #msgs::-webkit-scrollbar { width: 5px; }
+  #msgs::-webkit-scrollbar-thumb { background: rgba(255,255,255,.14); border-radius: 4px; }
+
+  .row { display: flex; animation: pop .22s cubic-bezier(.2,.9,.3,1.25); }
+  @keyframes pop {
+    from { opacity: 0; transform: translateY(8px) scale(.97); }
+    to   { opacity: 1; transform: none; }
+  }
+  .row.user { justify-content: flex-end; }
+  .bubble {
+    max-width: 82%; padding: 11px 15px; border-radius: 18px;
+    font-size: 15px; line-height: 1.55; word-wrap: break-word;
+    cursor: pointer; transition: opacity .15s, transform .1s;
+  }
+  .bubble:active { opacity: .6; transform: scale(.985); }
+  .row.user .bubble {
+    color: #fff; border-bottom-right-radius: 5px;
+    background: linear-gradient(135deg, #3b82f6, #7c3aed);
+    box-shadow: 0 4px 16px rgba(80,100,220,.3);
+  }
+  .row.bot .bubble {
+    background: var(--panel2); border: 1px solid var(--border);
+    border-bottom-left-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.25);
+  }
+  .bubble code {
+    background: rgba(0,0,0,.35); border: 1px solid var(--border);
+    border-radius: 6px; padding: 1px 6px;
+    font-size: 13px; font-family: Consolas, "Courier New", monospace;
+  }
+  .bubble pre.code {
+    background: rgba(0,0,0,.4); border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 12px; margin: 8px 0;
+    overflow-x: auto; font-size: 13px; line-height: 1.45;
+    font-family: Consolas, "Courier New", monospace; white-space: pre;
+  }
+  .bubble ul.lst { margin: 6px 0 6px 2px; padding-left: 20px; }
+  .bubble ul.lst li { margin: 3px 0; }
+  .bubble ul.lst li::marker { color: var(--acc1); }
+  .bubble b { color: #fbbf24; font-weight: 600; }
+  .bubble a.plink {
+    color: #7db4ff; text-decoration: none;
+    border-bottom: 1px solid rgba(125,180,255,.4);
+  }
+  .imgrow {
+    display: flex; gap: 8px; overflow-x: auto; margin: 8px 0 2px;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding-bottom: 2px;
+  }
+  .imgrow::-webkit-scrollbar { display: none; }
+  .bubble img.pimg {
+    height: 120px; width: auto; max-width: 210px; object-fit: cover;
+    border-radius: 12px; cursor: pointer; scroll-snap-align: start;
+    flex-shrink: 0; border: 1px solid var(--border);
+    box-shadow: 0 4px 14px rgba(0,0,0,.35);
+    transition: transform .15s;
+  }
+  .bubble img.pimg:hover { transform: scale(1.03); }
+  .bubble iframe.yt {
+    display: block; width: 100%; max-width: 320px; aspect-ratio: 16/9;
+    border: 0; border-radius: 12px; margin: 8px 0;
+    background: #000;
+  }
+  .sys {
+    align-self: center; color: var(--muted); font-size: 12px;
+    padding: 4px 12px; background: rgba(255,255,255,.04);
+    border-radius: 20px; border: 1px solid var(--border);
+  }
+
+  #typing { display: none; }
+  #typing .bubble {
+    color: var(--muted); font-style: italic; cursor: default;
+    background: var(--panel2); border: 1px solid var(--border);
+    border-bottom-left-radius: 5px;
+  }
+  .dots::after { content: ''; animation: dots 1.2s steps(4) infinite; }
+  @keyframes dots {
+    0%{content:''} 25%{content:'.'} 50%{content:'..'} 75%{content:'...'}
+  }
+
+  /* ---------- input ---------- */
+  #form {
+    display: flex; gap: 10px; align-items: flex-end;
+    padding: 10px 12px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(17,22,31,.95);
+    border-top: 1px solid var(--border); flex-shrink: 0;
+  }
+  #input {
+    flex: 1; padding: 13px 18px; font-size: 16px; line-height: 1.35;
+    border-radius: 24px; border: 1px solid var(--border);
+    background: rgba(10,14,20,.75); color: var(--text);
+    outline: none; resize: none; max-height: 130px;
+    font-family: inherit;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  #input:focus {
+    border-color: var(--acc1);
+    box-shadow: 0 0 0 4px rgba(79,140,255,.13);
+  }
+  #send, #cam {
+    width: 48px; height: 48px; flex-shrink: 0; font-size: 17px;
+    border: 0; border-radius: 50%; color: #fff; cursor: pointer;
+    background: var(--grad);
+    box-shadow: 0 5px 18px rgba(90,110,230,.4);
+    display: flex; align-items: center; justify-content: center;
+    transition: transform .12s, box-shadow .2s;
+  }
+  #cam {
+    background: var(--panel2); border: 1px solid var(--border);
+    box-shadow: none; font-size: 19px;
+  }
+  #send:hover, #cam:hover { box-shadow: 0 7px 24px rgba(139,92,246,.5); }
+  #send:active, #cam:active { transform: scale(.9); }
+
+  /* ---------- animated gradients ---------- */
+  #pinBtn, #send, #cam {
+    background-size: 200% 200%;
+    animation: gradmove 6s ease infinite;
+  }
+  header h1 {
+    background-size: 220% 220%;
+    animation: gradmove 9s ease infinite;
+  }
+  @keyframes gradmove {
+    0%,100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  #typing .bubble { animation: thinkpulse 1.6s ease-in-out infinite; }
+  @keyframes thinkpulse {
+    0%,100% { opacity: .55; }
+    50% { opacity: 1; }
+  }
+  /* rotating gradient border on the PIN card */
+  .gatecard { position: relative; }
+  .gatecard::before {
+    content: ''; position: absolute; inset: -1px; border-radius: 25px;
+    padding: 1.5px; pointer-events: none;
+    background: conic-gradient(from var(--a, 0deg),
+      transparent 0 65%, var(--acc1) 78%, var(--acc2) 88%, transparent 100%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box,
+                  linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: spinborder 4.5s linear infinite;
+  }
+  @property --a {
+    syntax: '<angle>'; initial-value: 0deg; inherits: false;
+  }
+  @keyframes spinborder { to { --a: 360deg; } }
+
+  /* ---------- camera preview ---------- */
+  #camview {
+    position: fixed; inset: 0; z-index: 50;
+    background: rgba(0,0,0,.92);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 16px;
+    padding: 20px;
+  }
+  #camvideo {
+    width: 100%; max-width: 480px; max-height: 65dvh;
+    border-radius: 16px; background: #000;
+    transform: scaleX(-1); /* mirror like a phone camera app */
+  }
+  .cambar { display: flex; gap: 14px; align-items: center; }
+  .cambtn {
+    padding: 13px 26px; font-size: 15px; font-weight: 600;
+    border: 0; border-radius: 30px; cursor: pointer; color: #fff;
+  }
+  #campic { background: var(--grad); }
+  #camclose { background: rgba(255,255,255,.15); }
+  #camcap {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    bottom: calc(78px + env(safe-area-inset-bottom));
+    max-width: 88%; padding: 9px 16px;
+    background: rgba(0,0,0,.74); color: #fff; font-size: 13px;
+    border-radius: 20px; text-align: center; line-height: 1.45;
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  }
+  #camcap:empty { display: none; }
+  #camrec {
+    position: absolute; top: 18px; left: 50%; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 7px;
+    font-size: 12px; font-weight: 600; color: #fff;
+    background: rgba(0,0,0,.55); padding: 6px 14px; border-radius: 20px;
+  }
+  #camrec i {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #ff4d5e; animation: blink 1.2s infinite;
+  }
+  @keyframes blink { 50% { opacity: .25; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important;
+      transition-duration: .01ms !important; }
+  }
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <div class="gatecard">
+    <div class="logo">◆</div>
+    <h2>Cortex</h2>
+    <p>Enter the PIN to start chatting with Cortex.</p>
+    <input id="pin" type="password" inputmode="numeric" maxlength="6"
+           placeholder="••••••" autocomplete="off">
+    <button id="pinBtn">Connect</button>
+    <div id="pinErr"></div>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <span class="dot"></span>
+    <div>
+      <h1>Cortex</h1>
+      <small>personal AI assistant · tap a message to copy</small>
+    </div>
+  </header>
+  <div id="msgs">
+    <div class="row bot" id="typing" style="display:none">
+      <div class="bubble dots">Cortex is thinking</div>
+    </div>
+  </div>
+  <form id="form">
+    <button id="cam" type="button" aria-label="Camera">📷</button>
+    <input id="input" type="text" placeholder="Message Cortex…"
+           autocomplete="off" enterkeyhint="send">
+    <button id="send" type="submit" aria-label="Send">➤</button>
+  </form>
+</div>
+
+<div id="camview" hidden>
+  <div id="camrec"><i></i>LIVE</div>
+  <video id="camvideo" autoplay playsinline muted></video>
+  <div id="camcap"></div>
+  <div class="cambar">
+    <button id="camclose" class="cambtn" type="button">✕ Close</button>
+    <button id="campic" class="cambtn" type="button">📷 Snapshot</button>
+  </div>
+</div>
+
+<script>
+const msgs = document.getElementById('msgs');
+const form = document.getElementById('form');
+const input = document.getElementById('input');
+const gate = document.getElementById('gate');
+const app = document.getElementById('app');
+const pinInp = document.getElementById('pin');
+const pinErr = document.getElementById('pinErr');
+let token = localStorage.getItem('cortex_pin') || '';
+let pending = 0;
+
+/* ---------- helpers ---------- */
+
+function esc(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+          .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+// inline marks on ALREADY-escaped text
+function inl(h) {
+  return h
+    .replace(/`([^`\n]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/\*([^*\n]+)\*/g, '<i>$1</i>');
+}
+
+// markdown-lite for plain text segments (already escaped)
+function md(t) {
+  if (!t) return '';
+  let h = esc(t);
+  h = h.replace(/```([\s\S]*?)```/g,
+      (m, c) => '<pre class="code">' + c.replace(/^\n+|\n+$/g, '') + '</pre>');
+  // bullet / numbered lists -> <ul>
+  h = h.replace(/((?:^[ \t]*(?:[-*•]|\d+\.)[ \t]+[^\n]*(?:\n|$))+)/gm,
+    block => '<ul class="lst">' +
+      [...block.matchAll(/^[ \t]*(?:[-*•]|\d+\.)[ \t]+(.*)$/gm)]
+        .map(x => '<li>' + inl(x[1]) + '</li>').join('') + '</ul>');
+  h = h.replace(/\n{2,}/g, '<br><br>').replace(/\n/g, '<br>');
+  return inl(h);
+}
+
+const TOKEN = /\[img\](\S+)|\[link\]([^|\n]+)\|(\S+)|\[yt\](\S+)/g;
+
+function render(text) {
+  let out = '', last = 0, imgs = [];
+  const flush = () => {
+    if (imgs.length) {
+      out += '<div class="imgrow">' + imgs.map(u =>
+        `<img class="pimg" src="${esc(u)}" loading="lazy" ` +
+        `decoding="async" onclick="window.open(this.src,'_blank')">`
+      ).join('') + '</div>';
+      imgs = [];
+    }
+  };
+  TOKEN.lastIndex = 0;
+  let m;
+  while ((m = TOKEN.exec(text))) {
+    const seg = text.slice(last, m.index);
+    if (m[1]) {                       // [img]url
+      if (seg.trim()) { flush(); out += md(seg); }
+      imgs.push(m[1]);
+    } else if (m[4]) {                // [yt]id -> embedded player
+      flush();
+      out += md(seg) +
+        `<iframe class="yt" src="https://www.youtube.com/embed/${esc(m[4])}` +
+        `?rel=0" allow="accelerometer; autoplay; encrypted-media; ` +
+        `picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+    } else {                          // [link]label|url
+      flush();
+      out += md(seg) +
+        `<a class="plink" href="${esc(m[3])}" target="_blank" ` +
+        `rel="noopener">${esc(m[2])}</a>`;
+    }
+    last = TOKEN.lastIndex;
+  }
+  flush();
+  out += md(text.slice(last));
+  return out;
+}
+
+/* ---------- chat DOM ---------- */
+
+function scrollDown() { msgs.scrollTop = msgs.scrollHeight; }
+
+function setTyping() {
+  document.getElementById('typing').style.display =
+    pending > 0 ? 'flex' : 'none';
+}
+
+function addRow(cls, inner, raw) {
+  // Only auto-scroll if already near the bottom — don't yank the view
+  // away while the user is reading older messages. Own messages always
+  // scroll (the sender is necessarily at the bottom).
+  const nearBottom = msgs.scrollHeight - msgs.scrollTop -
+                     msgs.clientHeight < 140;
+  const row = document.createElement('div');
+  row.className = 'row ' + cls;
+  const b = document.createElement('div');
+  b.className = 'bubble';
+  b.innerHTML = inner;
+  if (raw != null) b.dataset.raw = raw;
+  row.appendChild(b);
+  msgs.appendChild(row);
+  // keep the DOM bounded so long chats stay fast on phones
+  while (msgs.querySelectorAll('.row:not(#typing),.sys').length > 150) {
+    msgs.querySelector('.row:not(#typing),.sys').remove();
+  }
+  if (cls === 'user' || nearBottom) scrollDown();
+  return b;
+}
+
+function sysMsg(t) {
+  const nearBottom = msgs.scrollHeight - msgs.scrollTop -
+                     msgs.clientHeight < 140;
+  const d = document.createElement('div');
+  d.className = 'sys';
+  d.textContent = t;
+  msgs.appendChild(d);
+  if (nearBottom) scrollDown();
+}
+
+// tap any bubble -> copy its raw text
+msgs.addEventListener('click', e => {
+  const b = e.target.closest('.bubble');
+  if (!b || b.closest('#typing') || b.dataset.raw == null) return;
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(b.dataset.raw).then(() => {
+      b.style.opacity = '.55';
+      setTimeout(() => b.style.opacity = '', 500);
+    });
+  }
+});
+
+// auto-growing input
+input.addEventListener('input', () => {
+  input.style.height = 'auto';
+  input.style.height = Math.min(input.scrollHeight, 130) + 'px';
+});
+// don't send while an IME is composing (CJK keyboards etc.)
+input.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && e.isComposing) e.preventDefault();
+});
+
+/* ---------- send ---------- */
+
+async function send() {
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = '';
+  input.style.height = 'auto';
+  addRow('user', md(text), text);
+  pending++;
+  setTyping();
+  scrollDown();
+  try {
+    const res = await fetch('/api/chat', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({token, message: text})
+    });
+    if (res.status === 403) {
+      localStorage.removeItem('cortex_pin');
+      location.reload();
+      return;
+    }
+    const data = await res.json();
+    if (!data.superseded) {
+      addRow('bot', render(data.reply || '(no reply)'),
+             data.reply || '');
+    }
+  } catch (e) {
+    sysMsg('Connection lost — is the server still running?');
+  } finally {
+    pending--;
+    setTyping();
+    // Keep the keyboard open like a normal chat app — the user
+    // dismisses it with the back button when they want to.
+    input.focus();
+  }
+}
+
+form.addEventListener('submit', e => { e.preventDefault(); send(); });
+
+/* ---------- PIN gate ---------- */
+
+document.getElementById('pinBtn').addEventListener('click', () => {
+  token = pinInp.value.trim();
+  if (!token) return;
+  fetch('/api/chat', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({token, message: 'hi'})
+  }).then(res => {
+    if (res.status === 403) {
+      pinErr.textContent = 'Wrong PIN — try again.';
+      pinInp.select();
+    } else {
+      localStorage.setItem('cortex_pin', token);
+      pinInp.blur();
+      gate.hidden = true;
+      app.hidden = false;
+      sysMsg('Connected to Cortex. Say hi!');
+      if (!isTouch) setTimeout(() => input.focus(), 300);
+    }
+  }).catch(() => {
+    pinErr.textContent = 'Cannot reach server.';
+  });
+});
+pinInp.addEventListener('keydown', e => {
+  if (e.key === 'Enter') document.getElementById('pinBtn').click();
+});
+
+if (token) {
+  gate.hidden = true;
+  app.hidden = false;
+  sysMsg('Connected to Cortex. Say hi!');
+  if (!isTouch) setTimeout(() => input.focus(), 300);
+}
+
+/* ---------- mobile keyboard handling ---------- */
+// iOS Safari doesn't resize the layout viewport for the keyboard, so
+// pin body height to the visual viewport on resize only — listening to
+// 'scroll' here would fight the user's own scrolling.
+const isTouch = matchMedia('(pointer: coarse)').matches;
+// Send button must never steal focus — that dismisses the keyboard.
+document.getElementById('send')
+  .addEventListener('pointerdown', e => e.preventDefault());
+if (window.visualViewport) {
+  const vv = window.visualViewport;
+  let vvTick = false;
+  vv.addEventListener('resize', () => {
+    if (vvTick) return;
+    vvTick = true;
+    requestAnimationFrame(() => {
+      vvTick = false;
+      // only pin height at 100% zoom — pinch-zoom changes scale/height
+      // and must not collapse the layout
+      if (vv.scale === 1) {
+        document.body.style.height = vv.height + 'px';
+        const nearBottom = msgs.scrollHeight - msgs.scrollTop -
+                           msgs.clientHeight < 140;
+        if (nearBottom) scrollDown();
+      }
+    });
+  });
+  if (vv.scale === 1) document.body.style.height = vv.height + 'px';
+}
+window.addEventListener('resize', () => {
+  if (!window.visualViewport) scrollDown();
+});
+
+/* ---------- camera → identify ---------- */
+const camBtn = document.getElementById('cam');
+const camview = document.getElementById('camview');
+const camvideo = document.getElementById('camvideo');
+const camcap = document.getElementById('camcap');
+const campic = document.getElementById('campic');
+const camclose = document.getElementById('camclose');
+let camStream = null;
+let camTimer = null, camBusy = false, lastCap = '';
+
+function grabFrame() {
+  if (!camvideo.videoWidth) return null;
+  const scale = Math.min(1, 640 / camvideo.videoWidth);
+  const c = document.createElement('canvas');
+  c.width = Math.round(camvideo.videoWidth * scale);
+  c.height = Math.round(camvideo.videoHeight * scale);
+  const ctx = c.getContext('2d');
+  ctx.translate(c.width, 0);          // match the mirrored preview
+  ctx.scale(-1, 1);
+  ctx.drawImage(camvideo, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.6).split(',')[1];
+}
+
+async function sendFrame() {
+  if (camBusy || !camStream) return;
+  const b64 = grabFrame();
+  if (!b64) return;
+  camBusy = true;
+  try {
+    const r = await fetch('/api/identify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: TOKEN, image: b64 })
+    });
+    const d = await r.json();
+    const txt = d.reply || d.error || '';
+    if (txt && txt !== lastCap) {
+      lastCap = txt;
+      camcap.textContent = txt;
+    }
+  } catch (e) { /* keep last caption on transient errors */ }
+  finally { camBusy = false; }
+}
+
+async function openCam() {
+  try {
+    camStream = await navigator.mediaDevices.getUserMedia(
+      { video: { facingMode: { ideal: 'environment' } }, audio: false });
+    camvideo.srcObject = camStream;
+    camview.hidden = false;
+    camcap.textContent = 'Starting live vision…';
+    lastCap = '';
+    sendFrame();
+    camTimer = setInterval(sendFrame, 2600);
+  } catch (e) {
+    sysMsg('Camera unavailable — allow camera permission and try again.');
+  }
+}
+function closeCam() {
+  camview.hidden = true;
+  if (camTimer) { clearInterval(camTimer); camTimer = null; }
+  camBusy = false;
+  if (lastCap) addRow('bot', md(lastCap), lastCap);
+  lastCap = '';
+  camcap.textContent = '';
+  if (camStream) {
+    camStream.getTracks().forEach(t => t.stop());
+    camStream = null;
+  }
+}
+camBtn.addEventListener('click', openCam);
+camclose.addEventListener('click', closeCam);
+
+campic.addEventListener('click', async () => {
+  const b64 = grabFrame();
+  if (!b64) return;
+  lastCap = '';
+  closeCam();
+  pending++; setTyping();
+  try {
+    const r = await fetch('/api/identify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: TOKEN, image: b64 })
+    });
+    const d = await r.json();
+    if (d.reply) addRow('bot', md(d.reply), d.reply);
+    else sysMsg(d.error || 'Could not identify that.');
+  } catch (e) {
+    sysMsg('Could not reach Cortex.');
+  } finally { pending--; setTyping(); }
+});
+</script>
+</body>
+</html>

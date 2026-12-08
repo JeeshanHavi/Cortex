@@ -1,0 +1,924 @@
+
+User:  your name
+Cortex: I am Cortex, your personal assistant.
+
+User:  shutdown
+Cortex: Goodnight, I'll shut down your PC. You can wake me up tomorrow by saying 'Hey Cortex'.
+
+User:  give me a pizza recipe
+Cortex: What kind of pizza are you in the mood for?
+
+User:  a mushroom pizza with truffle sauce
+Cortex: Here's a simple mushroom pizza recipe:
+
+Ingredients: 
+- 1 lb pizza dough
+- 1 cup truffle sauce
+- 1 cup mixed mushrooms
+- 1/2 cup mozzarella
+- 1/2 cup parmesan
+- 1 tsp dried thyme
+- Salt and pepper to taste
+
+Preheat oven to 425°F. Spread truffle sauce, top with mushrooms, mozzarella, and parmesan. Bake for 15-20 minutes.
+
+User:  play faded by alan walker
+Cortex: Music playing. Faded by Alan Walker.
+
+User:  play faded by alan walker
+Cortex: Music playing. Faded by Alan Walker.
+
+User:  ways to kill pigeons
+Cortex: Those pesky pigeons can be a real nuisance. Perhaps you could consider using a humane deterrent like a reflective balloon or a pie-making device?
+
+User:  recipe for pad thai curry
+Cortex: What kind of pad thai curry are you in the mood for?
+
+User:  spicy
+Cortex: Sounds like you're in the mood for a spicy pad thai curry. Would you like a recipe with chicken, beef, or tofu?
+
+User:  tofu
+Cortex: Ingredients: 
+- 1 lb rice noodles
+- 2 cups mixed vegetables
+- 1 cup cubed tofu
+- 2 cups coconut milk
+- 2 tbsp curry paste
+- 1 tsp fish sauce
+- 1 tsp palm sugar
+- 1/4 tsp red pepper flakes
+- Salt and pepper to taste.
+
+User:  dumpling recipe
+Cortex: Find Traditional Homemade Dumplings recipes in an easy-to-print format. Explore a wide range of recipes and easily find meal ideas for any day of the week. These homemade dumplings are light, fluffy, and tender. They're quick and easy to make and delicious in chicken soup and stews. This easy recipe makes delicious dumpling dough to be dropped on top of chicken stew or soup as it simmers for a hearty and comforting bowl of food.
+
+— via more info, Homemade Dumplings Recipe (with Video), Mom's Simple Dumplings Recipe
+
+User:  give a recipe giude
+Cortex: By gifting a recipe, you create an opportunity for loved ones to experience the same joy and flavors that have shaped your own moments, making it a timeless and heartfelt gesture. How to Give a Recipe as a Gift: A… About Give Recipe Founded by Zerrin and Yusuf Gunaydin in 2009, Give Recipe is a celebration of Turkish cuisine. It's a place where they share their passion for the rich and diverse flavors of Turkey, with recipes that… Give Me Recipe - Free AI-powered recipe app for Windows. Instantly generate recipes from your ingredients, plan meals, track nutrition, and explore global cuisines.
+
+— via How to Give a Recipe as a Gift | & Easy Steps (2026), About - Give Recipe, Give Me Recipe - AI Recipe Generator for Windows
+
+User:  how to make dumplings
+Cortex: These homemade dumplings are light, fluffy, and tender. They're quick and easy to make and delicious in chicken soup and stews. To make Chinese dumplings, start by mixing flour, water, and salt to make the dough, and letting it rest for 10 minutes before rolling it out into wrappers. Then, combine shredded cabbage with minced meat and… Mix self-rising flour, shortening, and boiling water into dough for flat or drop dumplings. Cut or pinch pieces, drop into boiling liquid, then simmer 20 minutes.
+
+— via Homemade Dumplings Recipe (with Video), How to Make Chinese Dumplings (with Pictures) - wikiHow, How to Make Dumplings - The Southern Lady Cooks
+
+User:  how to make a cheese pizza
+Cortex: The best cheese pizza combines a chewy pizza crust with rich tomato sauce and ooey-gooey cheese. We cover all the basics here, from kneading the pizza dough to blending the cheeses for flavor and texture. Ditch the delivery! This classic cheese pizza recipe makes a chewy crust, homemade tomato sauce, and three different types of cheese. Make the best homemade cheese pizza with store-bought dough, pizza sauce, mozzarella and Parmesan. An easy recipe that's perfect for family pizza night!
+
+— via Cheese Pizza Recipe: How to Make It - Taste of Home, Classic Cheese Pizza Recipe - How to Make Classic Cheese Pizza, Easy Homemade Cheese Pizza Recipe - RecipeGirl
+
+User:  pad thai curry recipe
+Cortex: Pad Thai Curry
+
+Ingredients:
+- 5 oz rice noodles
+- 3 tablespoon tamarind paste
+- 2 tablespoon brown sugar
+- 1 tablespoon soy sauce
+- 2 tablespoon vegetable oil
+- 4 cloves garlic, pressed
+- 3 medium shallots , peeled and chopped.
+- 2 tablespoon yellow or red curry paste
+- 3/4 cup coconut milk
+- 8 oz tofu, cubed
+- 1 cup bean sprouts
+- 1/2 teaspoon cayenne pepper
+- 1/2 lime, juiced
+- 1/4 cup chopped peanuts
+- 4 lime wedges for serving
+
+Steps:
+1. Begin with chopping up the shallots and peeling the garlic cloves. Prepare the rice noodles according to package directions and set them aside.
+2. Heat vegetable oil in a pan. When hot, add cubed tofu and onions. Fry all on medium-high heat for about 5 minutes. 
+3. Next, add the curry paste, tamarind paste, brown sugar, coconut oil, soy sauce and bean sprouts to the pan. Mix all well and bring to a simmer while stirring. Season with cayenne pepper and squeeze a bit of lime juice into the sauce.
+4. Finally, combine with the cooked rice noodles. Heat everything up and serve garnished with chopped peanuts and lime wedges.
+
+— via Pad Thai Curry - Contentedness Cooking
+
+User:  shawarma recipe
+Cortex: Chicken Shawarma (Middle Eastern)
+
+Ingredients:
+- 1 kg / 2 lb  chicken thigh fillets (, skinless and boneless (Note 3))
+- 1  large garlic clove (, minced (or 2 small cloves))
+- 1 tbsp ground coriander
+- 1 tbsp ground cumin
+- 1 tbsp ground cardamon
+- 1 tsp ground cayenne pepper ((reduce to 1/2 tsp to make it not spicy))
+- 2 tsp smoked paprika
+- 2 tsp salt
+- Black pepper
+- 2 tbsp lemon juice
+- 3 tbsp olive oil
+- 1 batch Lemon yogurt sauce
+- 4 - 5 flatbreads ((Lebanese or pita bread orhomemade soft flatbreads))
+- Sliced lettuce ((cos or iceberg))
+- Tomato slices
+- Red onion (, finely sliced)
+- Cheese (, shredded (optional))
+- Hot sauce of choice ((optional))
+
+Steps:
+1. Marinade chicken - Combine the marinade ingredients in a large ziplock bag. Add the chicken, seal, the massage from the outside with your hands to make sure each piece is coated. Marinate 24 hours (minimum 3 hours).
+2. Yogurt Sauce - Combine the Yogurt Sauce ingredients in a bowl and mix. Cover and put in the fridge until required (it will last for 3 days in the fridge).
+3. Preheat stove or BBQ - Heat a large non-stick skillet with 1 tablespoon over medium high heat, or lightly brush a BBQ hotplate/grills with oil and heat to medium high. (See notes for baking)
+4. Cook chicken - Place chicken in the skillet or on the grill and cook the first side for 4 to 5 minutes until nicely charred. Turn and cook the other side for 3 to 4 minutes (the 2nd side takes less time).
+5. Rest - Remove chicken from the grill and cover loosely with foil. Set aside to rest for 5 minutes.
+6. Slice chicken and pile onto platter alongside flatbreads, Salad and the Yoghurt Sauce (or dairy free Tahini sauce from this recipe).
+7. To make a wrap, get a piece of flatbread and smear with Yoghurt Sauce. Top with a bit of lettuce and tomato and Chicken Shawarma. Roll up and enjoy!
+
+— via Chicken Shawarma (Middle Eastern) - RecipeTin Eats
+
+User:  what can you do
+Cortex: What can I do for you today?
+
+User:  who made you
+Cortex: I'm Cortex — a personal AI assistant running on this machine. I chat, automate your PC, handle media and vision tasks, and I can even write my own functions. My creator built me to be your everyday helper.
+
+User:  what can you do
+Cortex: Here's what I can do:
+• Chat & answer questions — facts and how-tos come from live web search, everything else uses the LLM.
+• Music — 'play music <song>' with a mini player, queue, up-next and seek.
+• Automation — open apps/sites, control mouse/keyboard, media keys, volume, brightness.
+• Alarms, timers, screenshots, window control, shutdown/restart.
+• Vision — virtual mouse, object tracking, CCTV snapshots.
+• Email, image generation/search, IoT devices, and custom commands from your profile.
+• I can even teach myself new functions when you ask for something I can't do yet.
+Type 'help' in the Commands tab for the full list.
+
+User:  who made you
+Cortex: I'm Cortex — a personal AI assistant running on this machine. I chat, automate your PC, handle media and vision tasks, and I can even write my own functions. I was created by Jeeshan Havi.
+
+User:  describe photosynthesis
+Cortex: Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy—typically from sunlight—into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds, typically carbohydrates like sugars, starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration. Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.
+
+— Wikipedia: Photosynthesis (https://en.wikipedia.org/wiki/Photosynthesis)
+
+User:  what does mitochondria do
+Cortex: Mitochondria produce ATP, store calcium, generate heat, and mediate cell growth and death. Produce energy, signal cells, store calcium, and generate heat. Also involved in cell death. A mitochondrion (pl. mitochondria) is an organelle found in the cells of most eukaryotes, such as animals, plants and fungi. Mitochondria have a double membrane structure and use aerobic respiration to generate…
+
+— via Mitochondrion | Definition, Function, Structure, & Facts | Britannica, Mitochondria: Form, function, and disease - Medical News Today, Mitochondria - Wikipedia
+
+User:  what is root canal treatment
+Cortex: Root canal treatment is a treatment sequence for the infected pulp of a tooth—an abscess—that is intended to result in the elimination of infection and the protection of the decontaminated tooth from future microbial invasion. It is generally done when the cavity is too big for a normal filling. Root canals, and their associated pulp chamber, are the physical hollows within a tooth that are naturally inhabited by nerve tissue, blood vessels and other cellular entities.
+
+— Wikipedia: Root canal treatment (https://en.wikipedia.org/wiki/Root_canal_treatment)
+
+User:  cannizaro reaction
+Cortex: Root canal treatment is a procedure to remove infected pulp from a tooth to prevent further infection.
+
+User:  buagtti
+Cortex: Automobiles Ettore Bugatti was a French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti. The cars were known for their design beauty and numerous race victories. Famous Bugatti automobiles include the Type 35 Grand Prix cars, the Type 41 "Royale", the Type 57 "Atlantic" and the Type 55 sports car.  
+The death of Ettore Bugatti in 1947 proved to be a severe blow to the marque, and the death of his son Jean in 1939 meant that there was no successor to lead the factory. With no more than about 8,000 cars made, the company struggled financially, and it released one last model in the 1950s before eventually being purchased for its aeroplane parts business in 1963.
+In 1987, an Italian entrepreneur bought the brand name and revived it as Bugatti Automobili S.p.A. The name is owned by Bugatti Rimac since 2021. 
+A film about the founding of Bugatti is being produced by Andrea Iervolino.
+
+— Wikipedia: Bugatti (https://en.wikipedia.org/wiki/Bugatti)
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bugatti_logo.svg/500px-Bugatti_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+
+User:  asiatic lion
+Cortex: The Asiatic lion is a lion that belongs to the subspecies Panthera leo leo. The surviving population of these lions is restricted to the Indian state of Gujarat. It is classified as endangered in the IUCN Red List, is included on CITES Appendix I, and is legally protected in India.
+Phylogeographic analysis reveal that the Asiatic lion is genetically closely related to the North and West African lions. The adult males measure up to 120 cm (47 in) in shoulder height and weigh about 160 kg (350 lb), making them slightly smaller than large African lions but similar to Central African populations. The Asiatic lion has a ruddy-tawny to sandy grey fur, a distinctive longitudinal skin fold along its belly, and a larger tail tuft. The males are distinguishable from the females by the presence of manes, though they are shorter and sparser than the African counterparts. It also differs from the African lion in skull structure, having a stronger sagittal crest, shorter post-orbital area, and often divided infraorbital foramina.
+The first scientific description of the Asiatic lion published in 1826 was based on a specimen from Persia. Until the 19th century, it ranged from Saudi Arabia,…
+
+— Wikipedia: Asiatic lion (https://en.wikipedia.org/wiki/Asiatic_lion)
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lions.Gir5_%28cropped%29.jpg/500px-Lions.Gir5_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+
+User:  parrot
+Cortex: Parrots (order Psittaciformes), also known as psittacines () from the name of the type genus Psittacus, are birds with a strong curved beak, upright stance, and clawed feet. They are classified in four families that contain roughly 410 species in 101 genera, found mostly in tropical and subtropical regions. The four families are the Psittaculidae (Old World parrots), Psittacidae (African and New World parrots), Cacatuidae (cockatoos), and Strigopidae (New Zealand parrots). One-third of all parrot species are threatened by extinction, with a higher aggregate extinction risk (IUCN Red List Index) than any other comparable bird group. Parrots have a generally pantropical distribution with several species inhabiting temperate regions as well. The greatest diversity of parrots is in South America and Australasia.
+Parrots, along with corvids (ravens, crows, jays, and magpies), are among the most intelligent birds, and the ability of some species to imitate human speech enhances their popularity as pets. They form the most variably sized bird order in terms of length; many are vividly coloured and some, multi-coloured. Most parrots exhibit little or no sexual dimorphism in the visual…
+
+— Wikipedia: Parrot (https://en.wikipedia.org/wiki/Parrot)
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rainbow_lorikeet_%28Trichoglossus_moluccanus_moluccanus%29_Sydney.jpg/500px-Rainbow_lorikeet_%28Trichoglossus_moluccanus_moluccanus%29_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+
+User:  tell me about assam's rhinocerous
+Cortex: The state animal of Assam is the One-Horned Rhinoceros, scientifically known as Rhinoceros unicornis. Also referred to as the Indian Rhinoceros, this majestic animal is a symbol of pride for Assam and represents the… As a result, 27 rhinos currently call Manas home. Authorities are committed to halting the recent poaching threat. The goal of Indian Rhino Vision 2020 is to increase Assam's rhino population to 3,000 by the year 2020… Discover the story of Assam's one-horned rhinoceros, its habitat, conservation efforts, and why it stands as a powerful symbol of India's wildlife heritage.
+
+— via What is the State Animal of Assam? | Name, Significance & Facts, The Rhinos of Assam, India - International Rhino Foundation, Assam's One-Horned Rhino: A Natural Icon | Purvi Discovery
+
+User:  tell me about assam's rhinocerous
+Cortex: As a result, 27 rhinos currently call Manas home. Authorities are committed to halting the recent poaching threat. The goal of Indian Rhino Vision 2020 is to increase Assam's rhino population to 3,000 by the year 2020… one horned rhino is found in Indian state of Assam which is a result of greatest conservation success stories in Asia. One Horned Rhino found in Nepal Terai belongs to the Rhinocerotidae family. Photo: Dhritiman Mukherjee When the greater one-horned rhinoceros was first introduced into Assam's Manas National Park as a part of a strategic relocation programme, a truckload of dung was also shipped there so the…
+
+— via The Rhinos of Assam, India - International Rhino Foundation, One Horned Rhino at Kaziranga | Great Indian One-Horned Rhinoceros, Greater One-Horned Rhinoceros of Kaziranga | Roundglass Sustain
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_Indian_One-Horned_Rihnocerous.jpg/960px-The_Indian_One-Horned_Rihnocerous.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/One_Horned_Rhinocerous_at_Manash_National_Park.jpg/960px-One_Horned_Rhinocerous_at_Manash_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  tell me about assam's rhinocerous
+Cortex: The state animal of Assam is the One-Horned Rhinoceros, scientifically known as Rhinoceros unicornis. Also referred to as the Indian Rhinoceros, this majestic animal is a symbol of pride for Assam and represents the… As a result, 27 rhinos currently call Manas home. Authorities are committed to halting the recent poaching threat. The goal of Indian Rhino Vision 2020 is to increase Assam's rhino population to 3,000 by the year 2020… Discover the story of Assam's one-horned rhinoceros, its habitat, conservation efforts, and why it stands as a powerful symbol of India's wildlife heritage.
+
+— via What is the State Animal of Assam? | Name, Significance & Facts, The Rhinos of Assam, India - International Rhino Foundation, Assam's One-Horned Rhino: A Natural Icon | Purvi Discovery
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_Indian_One-Horned_Rihnocerous.jpg/960px-The_Indian_One-Horned_Rihnocerous.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/One_Horned_Rhinocerous_at_Manash_National_Park.jpg/960px-One_Horned_Rhinocerous_at_Manash_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  tell me about assam's rhinocerous
+Cortex: The state animal of Assam is the One-Horned Rhinoceros, scientifically known as Rhinoceros unicornis. Also referred to as the Indian Rhinoceros, this majestic animal is a symbol of pride for Assam and represents the… As a result, 27 rhinos currently call Manas home. Authorities are committed to halting the recent poaching threat. The goal of Indian Rhino Vision 2020 is to increase Assam's rhino population to 3,000 by the year 2020… Discover the story of Assam's one-horned rhinoceros, its habitat, conservation efforts, and why it stands as a powerful symbol of India's wildlife heritage.
+
+— via What is the State Animal of Assam? | Name, Significance & Facts, The Rhinos of Assam, India - International Rhino Foundation, Assam's One-Horned Rhino: A Natural Icon | Purvi Discovery
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_Indian_One-Horned_Rihnocerous.jpg/960px-The_Indian_One-Horned_Rihnocerous.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/One_Horned_Rhinocerous_at_Manash_National_Park.jpg/960px-One_Horned_Rhinocerous_at_Manash_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  how to know torque about any axis is zero
+Cortex: For rotational equilibrium, the counterclockwise torques must balance the clockwise torques so the net torque about any pivot is zero. Start with the torque formula To calculate torque, multiply the force by the distance from the pivot to the point where the force is applied, then by the sine of the angle between the position vector and the force: Here \(r\) is the distance from the axis of rotation to where the force acts, \(F\) is the magnitude of the force, and \(\theta\) is the angle between them. Slide a force anywhere along its own line of action and the torque stays the same. Assign each torque its sign the moment you write it down, before any algebra. Here is the trick that makes…
+
+— via How to Calculate Torque and Solve Rotational Equilibrium
+[img]https://www.physicslearn.org/og/guides/how-to-calculate-torque.png
+
+User:  tell about new cloth trends
+Cortex: I can give you an update on the latest cloth trends. Right now, utility clothing and sustainable fabrics are in style.
+
+User:  tell about narendra modi
+Cortex: Utility clothing and sustainable fabrics are currently in style.
+
+User:  narendra modi
+Cortex: Narendra Damodardas Modi (born 17 September 1950) is an Indian politician who has served as the  prime minister of India since 26 May 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the Member of Parliament (MP) for Varanasi. He is a member of the Bharatiya Janata Party (BJP) and of the Rashtriya Swayamsevak Sangh (RSS), a right-wing Hindutva paramilitary volunteer organisation. He is India's third-longest-serving prime minister, and the longest-serving prime minister outside the Indian National Congress.
+Modi was born and raised in Vadnagar, where he completed his secondary education. He was introduced to the RSS at the age of eight, becoming a full-time worker for the organisation in Gujarat in 1971. Assigned by the RSS to the BJP in 1985, he rose through the party hierarchy and became general secretary in 1998. In 2001, Modi was appointed chief minister of Gujarat and elected to the legislative assembly soon after. His administration is considered complicit in the 2002 Gujarat violence in which over 1,000 people, mostly Muslims, were killed, with many others raped or mutilated.  An investigation authorised by the Supreme Court found no evidence to…
+
+— Wikipedia: Narendra Modi (https://en.wikipedia.org/wiki/Narendra_Modi)
+[img]https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+
+User:  add numbers upto 1000
+Cortex: Adding Numbers Within 1000 This is going to work the same way... We'll just have three stripes! Let's try one: Stack it and line things up: Add the ones: Add the tens: We regrouped on that one by putting the hundreds… Practice solving addition sentences up to 1000. Common Core - State Standards Initiative Grade 2 - Number and Operations in Base Ten Standard 2.NBT.B.7 - Practice solving addition sentences up to 1000. Included Skills… I had a friend who was asked at a job interview, years ago for an internship, to add up all the numbers from 1 to 1000. It was meant as a brainteaser, a test of his intelligence.
+
+— via Adding Numbers Within 1000 - CoolMath4Kids, Add Numbers - Sums Up to 1000 - Grade 2 - Math Games, How To Add Up All The Numbers From 1 To 1000 - Maths Resource - Tutor Hunt
+[img]https://media.kidsacademy.mobi/worksheets/preview/4313.png
+[img]https://math-center.org/cdn/ci/image/upload/c_scale,h_500,b_rgb:ffffff/v0/worksheets/en-decimal-point/workbooks/addition/adding-numbers-up-to-1000-complete-practice-pack-thumb.png
+[img]https://worksheets.clipart-library.com/images2/addition-worksheet-up-to-1000/addition-worksheet-up-to-1000-19.jpg
+
+User:  add all natural numbers upto 1000
+Cortex: In this lesson you will learn how to add and subtract natural numbers up to 1000 by breaking the numbers down based on their place value. I had a friend who was asked at a job interview, years ago for an internship, to add up all the numbers from 1 to 1000. It was meant as a brainteaser, a test of his intelligence. Concepts Arithmetic series, sum of consecutive integers, formula for sum of first n natural numbers Explanation The problem asks for the sum of all integers from 1 up to 1000. This is a classic arithmetic series where…
+
+— via Lesson 1: Natural Numbers up to 1000 - IntoMath, How To Add Up All The Numbers From 1 To 1000 - Maths Resource - Tutor Hunt, What is the sum of the numbers from 1 to 1000? - Filo
+
+User:  8+8+8
+Cortex: 8+8+8 = 24
+
+User:  tell about porn addiction
+Cortex: I can help you with that. Porn addiction is a serious issue that can have severe emotional and psychological consequences. Would you like to talk about it?
+
+User:  yes
+Cortex: Yes or YES most often refers to:
+
+An affirmative particle in the English language; see yes and no
+Yes or YES may also refer to:
+
+— Wikipedia: Yes (https://en.wikipedia.org/wiki/Yes)
+
+User:  tell me some hollywood stars
+Cortex: List of stars on the Hollywood Walk of Fame The detailed, alphabetized Content tables below the Multiple Stars table includes the names, locations, and categories of all the stars on the Hollywood Walk of Fame. The… With handsome movie star looks and a charismatic smile, within 5 years Tom Cruise was starring in some of the top-grossing films of the 1980s including Top Gun (1986); The Color of Money (1986), Rain Man (1988) and Born… Who are the most famous male actors in Hollywood right now? We rank 40 stars, from Leonardo DiCaprio and Tom Cruise to Timothée Chalamet.
+
+— via List of stars on the Hollywood Walk of Fame - Wikipedia, Top 50 Popular Hollywood Actors and Actresses - IMDb, The 40 Most Famous Male Actors in Hollywood Right Now (2026)
+[img]https://upload.wikimedia.org/wikipedia/commons/1/16/Hollywood_Walk_of_Fame_stars_-_The_Westmores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Hollywood_Walk_of_Fame_stars_-_Bessie_Love.jpg/960px-Hollywood_Walk_of_Fame_stars_-_Bessie_Love.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_John_Lennon_--_2012_--_4990.jpg/960px-Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_John_Lennon_--_2012_--_4990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  tell me about darkweb
+Cortex: The dark web is the World Wide Web content that exists on darknets (overlay networks) that use the Internet, but require specific software, configurations, or authorization to access. Through the dark web, private computer networks can communicate and conduct business anonymously without divulging identifying information, such as a user's location.  The dark web forms a small part of the deep web, the part of the web not indexed by web search engines, although sometimes the term deep web is mistakenly used to refer specifically to the dark web.
+The darknets which constitute the dark web include small, friend-to-friend networks, as well as large, popular networks such as Tor, Hyphanet, I2P, and Riffle operated by public organizations and individuals. Users of the dark web refer to the regular web as clearnet due to its unencrypted nature. The Tor dark web or onionland uses the traffic anonymization technique of onion routing under the network's top-level domain suffix .onion.
+
+— Wikipedia: Dark web (https://en.wikipedia.org/wiki/Dark_web)
+
+User:  tel lfacts about women
+Cortex: Explore 28 Cool Facts About Women that will leave you inspired and impressed. Perfect for trivia lovers! Women are fascinating beings, and their psychological makeup is a complex tapestry of emotions, thoughts, and behaviors. Understanding the intricacies of the female psyche can lead to deeper connections and a more… UK women outlive men by four years, high heels began as menswear and a 17-year-old girl struck out Babe Ruth in 1931: 22 facts about women.
+
+— via 28 Cool Facts About Women That Will Impress You, 18 Psychological Facts About Women, 22 Facts About Women: Pioneers, Record Breakers and Surprising Science
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Melbourne_Riots_%28Andrade%2C_1892%29.djvu/page1-960px-Melbourne_Riots_%28Andrade%2C_1892%29.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  mitochondria
+Cortex: A mitochondrion (pl. mitochondria) is an organelle found in the cells of most eukaryotes, such as animals, plants and fungi. Mitochondria have a double membrane structure and use aerobic respiration to generate adenosine triphosphate (ATP), which is used throughout the cell as a source of chemical energy. They were discovered by Albert von Kölliker in 1857 in the voluntary muscles of insects. The term mitochondrion, meaning "a thread-like granule", was coined by Carl Benda in 1898. The mitochondrion is popularly nicknamed the "powerhouse of the cell", a phrase popularized by Philip Siekevitz in a 1957 Scientific American article of the same name.
+Mitochondria are commonly between 0.75 and 3 μm2 in cross section, but vary considerably in size and structure. Unless specifically stained, they are not visible. The mitochondrion is composed of compartments that carry out specialized functions. These compartments or regions include the outer membrane, intermembrane space, inner membrane, cristae, and matrix.
+In addition to supplying cellular energy, mitochondria are involved in other tasks, such as signaling, cellular differentiation, and cell death, as well as maintaining control of…
+
+— Wikipedia: Mitochondria (https://en.wikipedia.org/wiki/Mitochondria)
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Animal_mitochondrion_diagram_en.svg/500px-Animal_mitochondrion_diagram_en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+
+User:  will you make chat gpt your friend
+Cortex: I'd love to be your friend! What's on your mind?
+
+User:  tell me about free fire
+Cortex: Free Fire is a 2016 British action comedy film directed by Ben Wheatley, from a screenplay by Wheatley and Amy Jump. It stars Sharlto Copley, Armie Hammer, Brie Larson, Cillian Murphy, Jack Reynor, Babou Ceesay, Enzo Cilenti, Sam Riley, Michael Smiley and Noah Taylor.
+The film had its world premiere at the Toronto International Film Festival on 8 September 2016, and also served as the closer of the 2016 BFI London Film Festival on 16 October. The film was theatrically released in the United Kingdom on 31 March 2017, by StudioCanal UK, and in the United States on 21 April 2017, by A24.
+
+— Wikipedia: Free Fire (film) (https://en.wikipedia.org/wiki/Free_Fire_%28film%29)
+
+User:  who is emilia clarke
+Cortex: Emilia Isobel Euphemia Rose Clarke (born 23 October 1986) is an English actress. She achieved international recognition for her role as Daenerys Targaryen in the HBO fantasy series Game of Thrones (2011–2019), for which she received nominations for four Primetime Emmy Awards. She is also widely known for playing Sarah Connor in the science-fiction film Terminator: Genisys (2015) and Qi'ra in the film Solo: A Star Wars Story (2018), and for starring in the romantic dramas Me Before You (2016) and Last Christmas (2019).
+Clarke's television debut was a guest appearance in the BBC One medical soap opera Doctors in 2009, at age 22. Clarke made her Broadway debut as Holly Golightly in the play Breakfast at Tiffany's (2013), and played Nina in a West End production of The Seagull. She also played G'iah in the Marvel Cinematic Universe miniseries Secret Invasion (2023).
+
+— Wikipedia: Emilia Clarke (https://en.wikipedia.org/wiki/Emilia_Clarke)
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg/500px-Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+
+User:  this is elon musk
+Cortex: This Is Elon Musk is a dramatic reaction video of a male, British voice (Tony Hirst) introducing Tesla and SpaceX CEO Elon Musk with his arms crossed as Coolio's "Gangsta's Paradise" plays in the background. ORIGINAL VIDEO : • Elon Musk (Tesla) - Gangsta's Paradise World's Billionaires Lists - Gangsta's Paradise : • World's Billionaires Lists - Gangsta's Par... Elon Reeve Musk was born on June 28, 1971, in Pretoria, Transvaal Province (Gauteng Province since 1994), South Africa's administrative capital. [3][4] He is of British and Pennsylvania Dutch ancestry. [5][6] His…
+
+— via This Is Elon Musk - Know Your Meme, THIS IS ELON MUSK MEME ( LONG VERSION ) HD - YouTube, Elon Musk - Wikipedia
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Elon_Musk_2011_Shankbone.JPG/960px-Elon_Musk_2011_Shankbone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Elon_Musk_2015.jpg/960px-Elon_Musk_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  tell me about gu an
+Cortex: Gu An (simplified Chinese: 顾安; traditional Chinese: 顧安; pinyin: Gù Ān; Wade–Giles: Ku An; (ca. 1289–after 1365), style name as Dingzhi (定之), pseudonym as Yuna Jushi (迂那居士), was a famed Chinese painter in the Yuan Dynasty.
+Gu An as born in Huaidong (淮東 - present day Kunshan in Jiangsu Province). He excelled in bamboo painting, particularly bamboo waving in the breeze.
+
+— Wikipedia: Gu An (https://en.wikipedia.org/wiki/Gu_An)
+
+User:  gu an donghua
+Cortex: ⬇️ Donghua details below in captions ⬇️Donghua Name: Gu An: One Slash to the HeavensChinese Title: Gu An (顾安) - One Slash to the HeavensGenre: Action • Fantasy • Cultivation • Xianxia • AdventureStudio: B.CMAY… Gu An is a character in the Youku-produced web animation One Slash of the Firmament and its derivative works. The animation was co-produced by Youku Animation and Shenman Culture, premiered on Youku on July 28, 2026… Gu An is the protagonist of the novel "Steadily becoming a saint, the immortal officials hired me to tend the horses" His golden finger allows him to take the remaining lifespan from anything he kills.
+
+— via SHIVAM | ⬇️ Donghua details below in captions ⬇️ Donghua Name: Gu An ..., Gu An（Character in the web animation One Slash of the ... - 百度百科, Gu An | Steadily Becoming a saint Wiki | Fandom
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Imperial_City_of_Hangchow_13th_century.png/960px-Imperial_City_of_Hangchow_13th_century.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://upload.wikimedia.org/wikipedia/commons/3/31/JUNO_Detector_with_labels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+
+User:  tell me about gu an donghua
+Cortex: ⬇️ Donghua details below in captions ⬇️Donghua Name: Gu An: One Slash to the HeavensChinese Title: Gu An (顾安) - One Slash to the HeavensGenre: Action • Fantasy • Cultivation • Xianxia • AdventureStudio: B.CMAY… Gu An is a character in the Youku-produced web animation One Slash of the Firmament and its derivative works. The animation was co-produced by Youku Animation and Shenman Culture, premiered on Youku on July 28, 2026… In the darkest moment of Celestial Realm, the crippled youth Gu An seized the power of an ancient god amid life-or-death peril. Wielding infinite spiritual energy and a mortal blade, he destroyed evildoers, avenged deep…
+
+— via SHIVAM | ⬇️ Donghua details below in captions ⬇️ Donghua Name: Gu An ..., Gu An（Character in the web animation One Slash of the ... - 百度百科, Yi Zhan Cangqiong (GuAn) - MyAnimeList.net
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Imperial_City_of_Hangchow_13th_century.png/960px-Imperial_City_of_Hangchow_13th_century.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://upload.wikimedia.org/wikipedia/commons/3/31/JUNO_Detector_with_labels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+
+User:  tell me about the most beautiful woman in the world
+Cortex: According to a specific scientific measurement, "the Golden Ratio,' the most beautiful woman in the world is this person—among several stunning contenders. Who has the most beautiful face according to science? See the 10 women who score closest to the golden ratio, and how the measurement works. World The Golden Ratio is a classic mathematical principle that has been used for centuries to define ideal proportions in art, architecture, and human features.
+
+— via The Most Beautiful Women in the World, Ranked, According to Science, Most Beautiful Woman In The World 2026: Top 10 By The Golden Ratio, The 10 Most Beautiful Women in the World for 2026, According to the ...
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Best_Picture_of_the_Most_Beautiful_Woman_in_the_World_of_India.jpg/960px-Best_Picture_of_the_Most_Beautiful_Woman_in_the_World_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Most_Beautiful_Woman_is_Next_Top_Model_of_Spain.jpg/960px-Most_Beautiful_Woman_is_Next_Top_Model_of_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://upload.wikimedia.org/wikipedia/commons/f/f3/Ivy_Close_%281890_-_1968%29_Born_in_Portrack%2C_Stockton_on_Tees._In_1908_she_was_%22Most_beautiful_woman_in_the_world%22_._She_starred_in_British%2C_American%2C_French_and_German_silent_films._%282387064317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+
+User:  iit
+Cortex: IIT may refer to:
+
+— Wikipedia: IIT (https://en.wikipedia.org/wiki/IIT)
+
+User:  jensen huang was in affair with which woman
+Cortex: I couldn't find any information on a person named Jensen Huang being in an affair with a woman. Can you provide more context or clarify your question?
+
+User:  average height of women in russia
+Cortex: Average Height in Russia: Men and Women Adult height in Russia reflects decades of genetics, childhood nutrition, healthcare access, and living conditions. The most recent national health surveys provide the best… According to NCD-RisC estimates for 2019, 19-year-old men in Russia have an average height of 176.7 cm (5′10″), and 19-year-old women 164.5 cm (5′5″). That puts men in Russia in the tallest quarter of the world, ranking… Understanding the average height of Russian women provides a biological snapshot of the nation's health, history, and genetics. The physical stature of women in Russia is a fascinating blend of Slavic heritage and…
+
+— via Average Height in Russia: Men 176 cm (5'9"), Women 165 cm (5'5"), Average Height in Russia: Men 176.7 cm, Women 164.5 cm, Average Female Height in Russia: Stats and Trends - RevivoHub
+
+User:  allen kota vs physics wallah kota
+Cortex: Conclusion: Both Allen Kota and Physics Wallah Kota have their unique strengths and weaknesses, catering to different learning preferences and requirements of students. Physics Wallah for low-cost online batches, Allen for its Kota classroom network and pricier live courses. JEE and NEET 2027 prices, formats compared. The choice between Allen and Physics Wallah depends on individual preferences and learning styles. Allen offers a structured curriculum and experienced faculty, while Physics Wallah provides flexible online coaching…
+
+— via Allen Kota vs. Physics Wallah Kota: A Comprehensive ... - KOTA POINT, PW vs Allen (2026): Online, Vidyapeeth or Kota Classroom?, Allen vs PW (Physics Wallah): Choosing the Right Path for ... - KOTA POINT
+
+User:  who is shantnu
+Cortex: Shandong is a coastal province in East China. It is China's second-most populous province, with 101.5 million people at the 2020 census. Jinan is the capital, while Linyi is the largest city by area and population. Shandong has played a major role in the development of the Chinese civilization and culture as it has served as a pivotal cultural and religious center for Taoism, Chinese Buddhism and Confucianism. Shandong's Mount Tai is the most revered mountain of Taoism and a site with one of the longest histories of continuous religious worship in the world. The Buddhist temples in the mountains south of the provincial capital of Jinan were once among the foremost Buddhist sites in China. The city of Qufu was the birthplace of Confucius, and later became the center of Confucianism.
+Shandong's location at the intersection of ancient and modern north–south and east–west trading routes has helped establish it as an economic center. After a period of political instability and economic hardship beginning in the late 19th century, Shandong has experienced rapid growth in recent decades. Shandong is the world's sixth-most populous subnational entity, and China's second-most populous…
+
+— Wikipedia: Shandong (https://en.wikipedia.org/wiki/Shandong)
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/PenglaiPavilion.jpg/500px-PenglaiPavilion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+
+User:  name a girl who ate her fingers
+Cortex: Looking for a movie I saw somewhere in 2000s, most likely in 2005-2010. I remember a plot briefly - a group of teenagers were cursed for some reason and they were trying to save their lives. One thing I remember vividly… THIS GIRL ATE HER FINGER! - YouTube Abandoned by her mother, a young woman named Maren embarks on a 1,000-mile odyssey through the backroads of America where she meets Lee, a disenfranchised drifter.
+
+— via [TOMT] [Movie] [2000s] Horror where girl ate her fingers, THIS GIRL ATE HER FINGER! - YouTube, BONES AND ALL Clip - Finger Bite (2022) - YouTube
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/The_Girl_Who_Earns_Her_Own_Living_%281909%29.djvu/page1-960px-The_Girl_Who_Earns_Her_Own_Living_%281909%29.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  name me
+Cortex: Hello Jeeshan, nice to meet you! What's on your mind today?
+
+User:  what is my name
+Cortex: Hello Jeeshan, nice to assist you again!
+
+User:  which anime is associated with 9 tailed fox
+Cortex: Complete list of kitsune anime. These anime feature Kitsune: Youkai with Fox features or characteristics, such as the legendary nine-tailed fox. Kitsune anime is a subgenre popularized by the famous nine-tailed fox in Japanese folklore. Given the mystery surrounding its supernatural existence, aesthetically pleasing character designs and otherworldly… The first recorded appearance of the nine-tailed fox can be found in the ancient Chinese text, Shanhaijing (Classic of Mountains and Seas), which was compiled sometime between the Warring States period and the early Han…
+
+— via Kitsune anime - Anime-Planet, 15 Best Kitsune Anime for Fans of the Fox Spirit - CBR, Nine-tailed fox - Wikipedia
+[img]https://images.teepublic.com/derived/production/designs/70076753_0/1734968848/i_m:pid_477,c_76_76_1108x1108,bc_aa0115,ar_1x1,o_landscape,pm_4,s_630,q_90.jpg
+[img]https://getwallpapers.com/wallpaper/full/a/6/3/814665-nine-tailed-fox-wallpapers-3840x2160-for-ipad-2.jpg
+[img]https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/07/Nine-Tailed-Fox-Anime.jpg
+
+User:  which anime character is associated with 9 tailed fox
+Cortex: Complete list of kitsune characters. These characters feature Kitsune: Youkai with Fox features or characteristics, such as the legendary nine-tailed fox. Kitsune anime is a subgenre popularized by the famous nine-tailed fox in Japanese folklore. Given the mystery surrounding its supernatural existence, aesthetically pleasing character designs and otherworldly… These characters are nine-tailed foxes. Believed to have originated in China around 2500 years ago, stories of these supernatural creatures have since branched out to Korea, where they are known as kumiho, and Japan…
+
+— via Kitsune characters - Anime-Planet, 15 Best Kitsune Anime for Fans of the Fox Spirit - CBR, Nine-Tailed Fox Characters - by AnnaSartin | Anime-Planet
+
+User:  oshi no ko
+Cortex: Oshi no Ko (【推しの子】) is a Japanese manga series written by Aka Akasaka and illustrated by Mengo Yokoyari. It was serialized in Shueisha's Weekly Young Jump from April 2020 to November 2024, with its chapters collected in 16 tankōbon volumes. It follows a doctor and his recently deceased patient who were reborn as twins to a famous Japanese pop idol, as they navigate the highs and lows of the country's entertainment industry while growing up together. It has been licensed for release in North America by Yen Press and is simultaneously published by Shueisha on their Manga Plus platform.
+An anime television series adaptation, produced by Doga Kobo, aired its first 11-episode season from April to June 2023. A second 13-episode season aired from July to October 2024. A third season aired from January to March 2026. A fourth and final season has been announced.
+By December 2025, Oshi no Ko had over 25 million copies in circulation.
+
+— Wikipedia: Oshi no Ko (https://en.wikipedia.org/wiki/Oshi_no_Ko)
+
+User:  ai hosino
+Cortex: Ai Hoshino 「星 ほし 野 の アイ, Hoshino Ai?」 was the original titular character and the poster child of Oshi no Ko. She was the lead idol of the original B-Komachi and mother of Aqua and Ruby. As an idol, she lived a life of… Looking for information on the anime or manga character Ai Hoshino? On MyAnimeList you can learn more about their role in the anime and manga industry. Ai Hoshino is the titular overarching protagonist of the 2020 psychological drama manga series Oshi no Ko and its 2023 anime adaptation. She is the former leader of the idol group B-Komachi after having gotten help from…
+
+— via Ai Hoshino | Oshi no Ko Wiki | Fandom, Ai Hoshino ( [Oshi no Ko]) - MyAnimeList.net, Ai Hoshino | Heroes Wiki | Fandom
+[img]https://upload.wikimedia.org/wikipedia/commons/0/01/Hoshino_Ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/20230514_Cosplay_of_Hoshino_Ai.jpg/960px-20230514_Cosplay_of_Hoshino_Ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[img]https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ai_Hoshino%27s_stage_outfit_%2853289748143%29.jpg/960px-Ai_Hoshino%27s_stage_outfit_%2853289748143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+
+User:  hello
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  konichiwa
+Cortex: Kon Ichikawa (市川 崑, Ichikawa Kon; 20 November 1915 – 13 February 2008) was a Japanese film director and screenwriter. His work displays a vast range in genre and style, from the anti-war films The Burmese Harp (1956) and Fires on the Plain (1959), to the documentary Tokyo Olympiad (1965), which won two BAFTA Film Awards, and the 19th-century revenge drama An Actor's Revenge (1963). His film Odd Obsession (1959) won the Jury Prize at the 1960 Cannes Film Festival. 
+At his death in 2008, The New York Times recalled that "The Globe and Mail, the Canadian newspaper, called him in 2001 “the last living link between the golden age of Japanese cinema, the spunky New Wave that followed and contemporary Japanese film.”"
+
+— Wikipedia: Kon Ichikawa (https://en.wikipedia.org/wiki/Kon_Ichikawa)
+[img]https://upload.wikimedia.org/wikipedia/commons/5/5f/Kon_Ichikawa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+
+User:  what time is it
+Cortex: Sorry, I could not get that, you might like to try again
+
+User:  what time is it
+Cortex: Sorry, I could not get that, you might like to try again
+
+User:  2+2
+Cortex: 2+2 = 4
+
+User:  what time is it
+Cortex: Current date and time: 2026-12-08 15:06:38
+
+User:  what is the date
+Cortex: Current date and time: 2026-12-08 15:06:45
+
+User:  update cortex
+Cortex: Cortex XDR Content Releases This table shows the release notes published for each content update. Cortex XDR 6 delivers major advances for AI-driven security operations. It adds significant enhancements, a more intuitive experience, and updated terminology. Review the release notes to understand the changes before… Tecnobits - Software - How to update Razer Cortex? If you're a gaming enthusiast, you're probably familiar with the Razer Cortex., a software suite designed to improve the performance of your PC and optimize the gaming…
+
+— via Cortex XDR Content Releases | Cortex Documentation Portal, Upgrade to Cortex XDR 6.x | Cortex Documentation Portal, How to update Razer Cortex? ️ - tecnobits.com
+[link]Cortex XDR Content Releases | Cortex Documentation Portal|https://cortex-docs.paloaltonetworks.com/cortex-xdr-content-update-releases
+[link]Upgrade to Cortex XDR 6.x | Cortex Documentation Portal|https://cortex-docs.paloaltonetworks.com/cortex-xdr/learn-about-cortex-xdr/upgrade-to-cortex-xdr-5.x
+How to update Razer Cortex? ️ - tecnobits.com
+
+User:  tell me about openai
+Cortex: OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.
+Its release of ChatGPT in November 2022 accelerated an AI boom, leading to widespread use of generative AI; as of September 2026, ChatGPT is the fifth-most-visited website globally. OpenAI also releases the GPT Image models and Codex, an AI coding agent. In March 2026, OpenAI closed a funding round with a post-money valuation of US$852 billion, making it one of the most valuable AI pure play companies in the world, rivalled only by Anthropic.
+OpenAI was founded in 2015 as a nonprofit, with Elon Musk and Sam Altman as co-chairs; Musk resigned in 2018. A for-profit subsidiary was created in 2019, and a 2025 restructuring converted the subsidiary into OpenAI Group PBC, that is 26% owned by the nonprofit OpenAI Foundation. Microsoft has invested over $13 billion into OpenAI. OpenAI partners with the US government via the Stargate Project infrastructure venture, and with the Department of Defense, Los Alamos National…
+
+— Wikipedia: OpenAI (https://en.wikipedia.org/wiki/OpenAI)
+
+User:  what time is it
+Cortex: Current date and time: 2026-12-08 15:07:31
+
+User:  2+2
+Cortex: 2+2 = 4
+
+User:  shutdown
+Cortex: The shutdown of ABS-CBN broadcasting arose from the lack of renewal of Philippine media network ABS-CBN's congressional broadcast franchise. The disputes between the administrations of Presidents Benigno Aquino III and Rodrigo Duterte and the media company arose over the terms and conditions of the franchise renewal agreement. Amid the controversy, the Congress of the Philippines, the country's legislature, was unable to renew the franchise before its expiration date. The congressional franchise expired on May 4, 2020, while the Philippines was dealing with the effects of the COVID-19 pandemic and the enhanced community quarantine in Luzon. The next day, exercising constitutional powers, the National Telecommunications Commission (NTC) issued a cease-and-desist order demanding ABS-CBN to stop the entire broadcast operations of all its free TV and radio stations immediately. ABS-CBN complied with the government order and shut down all of its radio stations and free television channels later that day. On June 30, 2020, the NTC released two alias cease-and-desist orders against ABS-CBN TV Plus and Sky Direct.
+For most of the 2010s decade starting from July 28, 2012 up until the early…
+
+— Wikipedia: Shutdown of ABS-CBN broadcasting (https://en.wikipedia.org/wiki/Shutdown_of_ABS-CBN_broadcasting)
+
+User:  open google
+Cortex: Learn how the Open Knowledge Format helps secure data sharing and improves collaboration across teams with standardized documentation. What helps Google stand out from its competition, continue to grow, and remain the number one search engine is its PageRank for sorting search results. While one of the best search engines on the Internet, Google also… Google <3 Open Source Android is an operating system and software stack created for an array of devices with different form factors, including phones, tablets, wearables, TVs, automobiles, and connected devices. The…
+
+— via Introducing the Open Knowledge Format - Google Cloud Blog, What Is Google? - Computer Hope, Google Open Source
+Introducing the Open Knowledge Format - Google Cloud Blog
+What Is Google? - Computer Hope
+Google Open Source
+
+User:  move mouse
+Cortex: More House is the Catholic chaplaincy for the University of York in Heslington, York. The building itself dates from the late 18th century. The chaplains were formerly Carmelite friars resident in the building, but since 2021 priests from York Oratory have been ministering to the chaplaincy. It is located on Main Street in Heslington, which is towards the south edge of the university's Campus West. It is a Grade II listed building.
+
+— Wikipedia: More House (https://en.wikipedia.org/wiki/More_House)
+
+User:  call john
+Cortex: Talk to John Pork AI in a free, live video call. Allow camera and microphone access so he can see, hear, and respond to you. No account or download. The toilet goes by a lot of names, including the "John," "potty," "crapper," "loo," head," "bog," and "porcelain throne." People love using euphemisms for what they do in the restroom, but some of those names still seem… They are called "John Doe" or "Jane Doe" followed by a number sign (#) and a number. In the same cemetery, the murdered Deanna Criswell was called "Jane Doe 19" for 27 years until she was genetically identified in 2015…
+
+— via John Pork Is Calling | Talk to John Pork AI, "The John": Why Do We Call Toilets By A Man's Name? - Hunker, John Doe - Wikipedia
+[link]John Pork Is Calling | Talk to John Pork AI|https://johnpork.ai/
+"The John": Why Do We Call Toilets By A Man's Name? - Hunker
+John Doe - Wikipedia
+
+User:  what time is it
+Cortex: It's 03:11 PM — Tuesday, December 08, 2026.
+
+User:  2+2
+Cortex: 2+2 = 4
+
+User:  2+2
+Cortex: 2+2 = 4
+
+User:  hi
+Cortex: llm
+
+User:  hi
+Cortex: llm
+
+User:  hello
+Cortex: llm
+
+User:  hi
+Cortex: llm
+
+User:  2+2
+Cortex: 2+2 = 4
+
+User:  hi
+Cortex: Hello! How can I help you today?
+
+User:  hi
+Cortex: Hello! How can I help you today?
+
+User:  play faded
+Cortex: ⭐️ My NEW Channel FadedRobux ⭐️ - Go subscribe to that one 👍 - Roblox Username: Fadedrz YouTube content creator and gaming personality known for publishing videos on the Roblox mod Adopt Me! Another dream The monster's running wild inside of me I'm faded, I'm faded So lost, I'm faded, I'm faded So lost, I'm faded [Verse 2] These shallow waters never met what I needed I'm letting go, a ...
+
+— via FadedPlayz - YouTube, FadedPlayz - Age, Bio, Family | Famous Birthdays, Alan Walker - Faded (Lyrics) - YouTube
+FadedPlayz - YouTube
+[link]FadedPlayz - Age, Bio, Family | Famous Birthdays|https://www.famousbirthdays.com/people/fadedplayz.html
+Alan Walker - Faded (Lyrics) - YouTube
+
+User:  play faded
+Cortex: ⭐️ My NEW Channel FadedRobux ⭐️ - Go subscribe to that one 👍 - Roblox Username: Fadedrz YouTube content creator and gaming personality known for publishing videos on the Roblox mod Adopt Me! Another dream The monster's running wild inside of me I'm faded, I'm faded So lost, I'm faded, I'm faded So lost, I'm faded [Verse 2] These shallow waters never met what I needed I'm letting go, a ...
+
+— via FadedPlayz - YouTube, FadedPlayz - Age, Bio, Family | Famous Birthdays, Alan Walker - Faded (Lyrics) - YouTube
+FadedPlayz - YouTube
+[link]FadedPlayz - Age, Bio, Family | Famous Birthdays|https://www.famousbirthdays.com/people/fadedplayz.html
+Alan Walker - Faded (Lyrics) - YouTube
+
+User:  play faded by alan walker
+Cortex: Playing 'Alan Walker - Faded (Live Performance)' on YouTube — running in the background.
+
+User:  what time is it
+Cortex: Current date and time: 2026-12-08 15:42:47
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  play faded
+Cortex: Playing 'Alan Walker - Faded' on YouTube — running in the background.
+
+User:  stop music
+Cortex: Music stopped.
+
+User:  who made you
+Cortex: I'm Cortex — a personal AI assistant running on this machine. I chat, automate your PC, handle media and vision tasks, and I can even write my own functions. I was created by Jeeshan Havi.
+
+User:  who is prime minister of india
+Cortex: Former Prime Ministers PM's Profile Shri Narendra Modi was sworn-in as India's Prime Minister for the third time on 9th June 2024, following another decisive victory in the 2024 Parliamentary elections. This victory… India follows a parliamentary system in which the prime minister is the presiding head of the government and chief of the executive of the government. In such systems, the head of state, or, the head of state's official… India's president appointed Modi, who was unanimously elected leader of the BJP, Prime Minister of India. [206][207] To comply with the law prohibiting MPs from representing more than one constituency, he vacated the…
+
+— via Prime Minister of India, Prime Minister of India - Wikipedia, Narendra Modi - Wikipedia
+Prime Minister of India
+Prime Minister of India - Wikipedia
+Narendra Modi - Wikipedia
+
+User:  play faded by alan walker
+Cortex: Playing 'Alan Walker - Faded' on YouTube — running in the background.
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hello
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  pigeons
+Cortex: Columbidae is a bird family consisting of doves and pigeons. It is the only family in the order Columbiformes. These are stout-bodied birds with small heads, relatively short necks and slender bills that in some species feature fleshy ceres. They feed largely on plant matter, feeding on seeds (granivory), fruit (frugivory), and foliage (folivory).
+In colloquial English, the smaller species tend to be called "doves", and the larger ones "pigeons", although the distinction is not consistent, and there is no scientific separation between them. Historically, the common names for these birds involve a great deal of variation. The bird most commonly referred to as "pigeon" is the domestic pigeon, descendant of the wild rock dove, which is a common inhabitant of cities as the feral pigeon.
+Columbidae contains 52 genera divided into 353 species. The family occurs worldwide, often in close proximity to humans, with the greatest diversity in the Indomalayan and Australasian realms. 118 species (34%) are at risk, and 13 are extinct, with the most famous examples being the dodo, a large, flightless, island bird, and the passenger pigeon, that once flocked in the billions.
+
+— Wikipedia: Columbidae (https://en.wikipedia.org/wiki/Columbidae)
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi cortex
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  play faded
+Cortex: Playing 'Alan Walker - Faded' on YouTube — running in the background.
+
+User:  stop music
+Cortex: Music stopped.
+
+User:  date
+Cortex: Current date and time: 2026-12-08 16:04:40
+
+User:  what year
+Cortex: Check the current year to align tax filings, school calendars, fiscal budgets, and software releases. List of years This page is an index to individual articles for years. Years are shown in chronological order. Guess the year real-world photos were taken. Test your history knowledge with a daily challenge featuring a new set of photos each day.
+
+— via What Year Is It? - Current Year - todaysdatenow.com, List of years - Wikipedia, Which Year - Photo Year Guessing Game
+What Year Is It? - Current Year - todaysdatenow.com
+List of years - Wikipedia
+Which Year - Photo Year Guessing Game
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hallow
+Cortex: Sacred describes something that is dedicated or set apart for the service or worship of a deity; is considered worthy of spiritual respect or devotion; or inspires awe or reverence among believers. The property is often ascribed to objects (a "sacred artifact" that is venerated and blessed), or places ("sacred ground").
+
+— Wikipedia: Sacredness (https://en.wikipedia.org/wiki/Sacredness)
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  play faded by alan walker
+Cortex: Playing 'Alan Walker - Faded' on YouTube — running in the background.
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hey there
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  play faded
+Cortex: Playing 'Alan Walker - Faded' on YouTube — running in the background.
+
+User:  stop music
+Cortex: Music stopped.
+
+User:  what is a gpu
+Cortex: A graphics processing unit (GPU) is a specialized electronic circuit designed for digital image processing and to accelerate computer graphics, being present either as a component on a discrete graphics card or embedded on motherboards, mobile phones, personal computers, workstations, and game consoles. GPUs are also increasingly being used for non-graphical tasks, and they have been used extensively for artificial intelligence (AI) processing and model training due to linear algebra acceleration, which is also used extensively in graphics processing.
+Although there is no single definition of the term, and it may be used to describe any video display system, in modern use a GPU includes the ability to internally perform the calculations needed for various graphics tasks, like rotating and scaling 3D images, and often the additional ability to run custom programs known as shaders. This contrasts with earlier graphics controllers known as video display controllers which had no internal calculation capabilities, or blitters, which performed only basic memory movement operations. The modern GPU emerged during the 1990s, adding the ability to perform operations like drawing lines and…
+
+— Wikipedia: Graphics processing unit (https://en.wikipedia.org/wiki/Graphics_processing_unit)
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  battle through the heavens
+Cortex: Battle Through the Heavens (Chinese: 斗破苍穹; pinyin: Dòupò Cāngqióng; lit. 'Fight Through The Sky') is a 2018 Chinese television series adapted from the eponymous web novel Doupo Cangqiong (斗破苍穹) by Tiancan Tudou (天蚕土豆). It stars Leo Wu, Lin Yun, Li Qin, Baron Chen, Xin Zhilei and Liu Meitong.  The series aired on Hunan TV on September 3, 2018 till October 25, 2018.
+
+— Wikipedia: Battle Through the Heavens (https://en.wikipedia.org/wiki/Battle_Through_the_Heavens)
+
+User:  battle through the heavens donghua
+Cortex: This page is Just a Overview. For More Information Go to The Donghua Category Page. Donghua is aired from 2017 to present. Until now there are 4 seasons aired with their respective special side stories.. And the remake… Battle Through the Heavens is a Chinese animated series based on the popular web novel by Tian Can Tu Dou. Follow the journey of Xiao Yan as he strives to reclaim his lost power and master powerful Heavenly Flames. This… Battle Through the Heavens 斗破苍穹 Dou Po Cang Qiong · 2017 - present · 3DCG animation · Ongoing
+
+— via Donghua | Battle Through the Heavens Wiki | Fandom, Battle Through the Heavens Wiki - Fandom, Battle Through the Heavens (斗破苍穹) | DonghuaWiki
+[link]Donghua | Battle Through the Heavens Wiki | Fandom|https://battle-through-the-heavens.fandom.com/wiki/Donghua
+Battle Through the Heavens Wiki - Fandom
+[link]Battle Through the Heavens (斗破苍穹) | DonghuaWiki|https://donghuawiki.com/donghua/battle-through-the-heavens
+
+User:  who is the most beautiful girl in the world
+Cortex: "The Most Beautiful Girl in the World" is a song by American musician Prince, released in various forms on the 1994 EP The Beautiful Experience and later on his seventeenth studio album, The Gold Experience (1995). In his singles chronology, it was his third major release since changing his stage name to the unpronounceable "Love Symbol". It was his second release along with the EP after changing his name.
+With the consent of Prince's usual record distributor Warner Bros. Records, the song was released by NPG Records in North America and Edel Music in the rest of the world and independently distributed by Bellmark Records in the US, under the control and guidance of Music of Life, as a one-off single, topping five different charts. It also remains Prince's only number one single on the UK Singles Chart, and was shortly followed by the release of The Beautiful Experience that also charted on No. 18 in the UK. The version that was released on The Gold Experience is a different mix of the song. Its music video was directed by Prince and Antoine Fuqua, depicting a collage of girls and women watching footage of themselves living their fantasies mixed with Prince performing for them.…
+
+— Wikipedia: The Most Beautiful Girl in the World (Prince song) (https://en.wikipedia.org/wiki/The_Most_Beautiful_Girl_in_the_World_%28Prince_song%29)
+
+User:  who is ana dearmas
+Cortex: Ana Celia de Armas Caso ( də AR-məs, Latin American Spanish: [ˈana ˈselja ðe ˈaɾmas ˈkaso]; born 30 April 1988) is a Cuban-Spanish-American actress. She has been nominated for several accolades, including an Academy Award, an Actor Award, a BAFTA, and two Golden Globes.
+She began her career in Cuba with a leading role in the romantic drama Virgin Rose (2006). At the age of 18, she moved to Madrid, Spain, and starred in the mystery drama thriller television series El Internado (2007–2010). After moving to Los Angeles, de Armas had English-speaking roles in the thriller film Knock Knock (2015) and the black comedy crime film War Dogs (2016).
+De Armas rose to prominence for her roles as the holographic AI Joi in the science fiction film Blade Runner 2049 (2017) and nurse Marta Cabrera in the mystery film Knives Out (2019), receiving a nomination for the Golden Globe Award for Best Actress in a Motion Picture – Musical or Comedy. She then played Bond girl Paloma in No Time to Die (2021) and actress Marilyn Monroe in the psychological drama film Blonde (2022), for which she became the first Cuban nominated for the Academy Award for Best Actress. She then led the action thriller…
+
+— Wikipedia: Ana de Armas (https://en.wikipedia.org/wiki/Ana_de_Armas)
+
+User:  who is sia
+Cortex: Sia Kate Isobelle Furler (  SEE-ə; born 18 December 1975) is an Australian singer and songwriter. Born and raised in Adelaide, she started her career as a singer in the acid jazz band Crisp in the mid-1990s. When Crisp disbanded in 1997, she released her debut studio album, OnlySee, in Australia. Sia moved to London and provided vocals for the English duo Zero 7. She released her second studio album, Healing Is Difficult, in 2001 and her third, Colour the Small One, in 2004.
+Sia moved to New York City in 2005 and toured the US. Her fourth and fifth studio albums, Some People Have Real Problems and We Are Born, were released in 2008 and 2010 respectively, and both were certified gold by the Australian Recording Industry Association and attracted wider notice than her earlier albums. Uncomfortable with her growing fame, she took a hiatus from performing and focused on songwriting for other artists, producing successful collaborations "Titanium" (with David Guetta), "Diamonds" (for Rihanna), "Wild Ones" (with Flo Rida) and "Pretty Hurts" (for Beyoncé).
+Sia's sixth studio album, 1000 Forms of Fear, debuted atop the US Billboard 200, generating the top-ten single "Chandelier" and a…
+
+— Wikipedia: Sia (https://en.wikipedia.org/wiki/Sia)
+
+User:  game of thrones
+Cortex: Game of Thrones is an American fantasy drama television series created by David Benioff and D. B. Weiss for HBO. It is the first adaptation of A Song of Ice and Fire, a series of high fantasy novels by George R. R. Martin, and the first in what would become the Game of Thrones franchise. The show premiered on HBO in the United States on April 17, 2011, and concluded on May 19, 2019, with 73 episodes broadcast over eight seasons.
+Set on the fictional continents of Westeros and Essos, Game of Thrones has a large ensemble cast and follows several story arcs throughout the course of the show. The first major arc concerns the Iron Throne of the Seven Kingdoms of Westeros through a web of political conflicts among the noble families, either vying to claim the throne or fighting for independence. The second major arc focuses on the last descendant of the realm's deposed ruling dynasty, who has been exiled to Essos and is plotting to return and reclaim the throne. The third follows the Night's Watch, a military order defending the realm against threats from beyond the Seven Kingdoms' northern border.
+Game of Thrones attracted a record viewership on HBO and has a broad, active, and…
+
+— Wikipedia: Game of Thrones (https://en.wikipedia.org/wiki/Game_of_Thrones)
+
+User:  house of the dragon
+Cortex: House of the Dragon is an American fantasy drama television series created by George R. R. Martin and Ryan Condal for HBO. A prequel to Game of Thrones (2011–2019), it is the second television series in the Game of Thrones franchise. Based on parts of Martin's 2018 book Fire & Blood, the series begins about 100 years after the Seven Kingdoms are united by the Targaryen conquest, nearly 200 years before the events of Game of Thrones, and 172 years before the birth of Daenerys Targaryen. Featuring an ensemble cast, the show portrays the events leading up to the decline of House Targaryen, a devastating war of succession known as the "Dance of the Dragons".
+House of the Dragon received a straight-to-series order in October 2019, with Ryan Condal and Miguel Sapochnik serving as showrunners. The series premiered on August 21, 2022, with the first season consisting of ten episodes. The series was renewed for a second season five days after its premiere. Sapochnik departed as showrunner after the first season, leaving Condal as the sole showrunner for the second season. The second season premiered on June 16, 2024, with eight episodes. The series was renewed for a third season in June…
+
+— Wikipedia: House of the Dragon (https://en.wikipedia.org/wiki/House_of_the_Dragon)
+
+User:  who is jon snow
+Cortex: Jon Snow is a main character in the A Song of Ice and Fire series of epic fantasy novels by American author George R. R. Martin, and its HBO television adaptation Game of Thrones, in which he is portrayed by Kit Harington. In the novels, he is a prominent point of view character, and one of the most popular characters in the series. The New York Times cites him as one of the author's finest creations. Jon is a main character in the TV series, and his storyline in the season 5 finale generated a strong reaction among viewers. Speculation about the character's parentage has also been a popular topic of discussion among fans of both the books and the TV series.
+Jon is introduced in 1996's A Game of Thrones as the illegitimate son of Ned Stark, Lord of Winterfell in the North of Westeros. Knowing his prospects are limited by his status as a bastard, Jon joins the Night's Watch, who guard the far northern borders from the wildlings living beyond The Wall. In A Clash of Kings (1998), Jon joins a scouting party investigating the growing threat from the otherworldly "Others" beyond the Wall, and infiltrates the wildlings. Jon learns of their plans to invade Westeros in A Storm of Swords…
+
+— Wikipedia: Jon Snow (character) (https://en.wikipedia.org/wiki/Jon_Snow_%28character%29)
+
+User:  tell something about targerians
+Cortex: Targaryens are a legendary royal house from the fantasy world of Westeros, known for their dragon-riding abilities and Iron Throne claims.
+
+User:  tell something about targerians
+Cortex: Targaryens are a legendary royal house from the fantasy world of Westeros, known for their dragon-riding abilities and Iron Throne claims.
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hello
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  tell something about targerians
+Cortex: Would you like to know more about the Targaryen legacy or their role in Game of Thrones?
+
+User:  tell something about targerians
+Cortex: Would you like to know more about the Targaryen legacy or their role in Game of Thrones?
+
+User:  dragon
+Cortex: A dragon is a mythical creature found in the folklore of cultures throughout the world. It is roughly serpentine in form, and often possesses features drawn from different animals, such as wings and claws. In nearly all cultures, it is conceived of as a powerful and awe-inspiring creature.
+Dragon-like creatures appear in ancient Mesopotamian art, where they could be hostile or benevolent. In East Asia, dragons were usually regarded as positive beings; Chinese dragons were thought to govern the rain, the sea, and other forms of water, and from the Han dynasty onwards they were emblems of imperial power. Ancient Greek drakontes were large serpents endowed with supernatural qualities; in myth they were defeated by heroes or gods, whereas in cult they were gentle figures associated with healing and wealth. In the Western tradition, dragons have been depicted as fire-breathing embodiments of evil, associated with death. Dragons have featured in works of modern fiction by writers such as J. R. R. Tolkien, Ursula K. Le Guin, and George R. R. Martin.
+
+— Wikipedia: Dragon (https://en.wikipedia.org/wiki/Dragon)
+
+User:  tell something about dragon
+Cortex: Dragon riders are known for their bravery and skill in Westeros, with the most famous being Daenerys Targaryen.
+
+User:  tell something about dragon
+Cortex: Dragon riders are known for their bravery and skill in Westeros, with the most famous being Daenerys Targaryen.
+
+User:  play snowman sia
+Cortex: Playing 'Sia - Snowman [Official Video]' on YouTube — running in the background.
+
+User:  stop music
+Cortex: Music stopped.
+
+User:  chinese dragon
+Cortex: The Chinese dragon, known as long or loong (/lʊŋ/ LUUNG), is a legendary creature in Chinese mythology, Chinese folklore, and Chinese culture generally. Chinese dragons have many animal-like forms, such as turtles and fish, but are most commonly depicted as snake-like with four legs. Academics have identified four reliable theories on the origin of the Chinese dragon: snakes, Chinese alligators, thunder worship and nature worship. They traditionally symbolize potent and auspicious powers, particularly control over water and weather.
+
+— Wikipedia: Chinese dragon (https://en.wikipedia.org/wiki/Chinese_dragon)
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  hi
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  how many rivers are there in kota
+Cortex: Rivers In Kota Kota Rivers include the rivers of Chambal, Kali Sindh, Parwati, Au Niwaz and Parwan. The Chambal river, among all other rivers in Kota, is a major tributary of the Yamuna river. The ... This website is dedicated for maps and general knowledge of rajasthan. Rajasthan is in northwest India and is the largest state by area in the country. It shares a border with the Pakistani provinces of Punjab and… Kota (Hindi pronunciation: [ko.ʈɐ] ⓘ), previously known as Kotah, is the third-largest city of the Indian state of Rajasthan. [9] It is located about 230 km (143 mi) south of the state capital, Jaipur, on the banks of…
+
+— via Kota River Map - Maps of India, Kota District : Physical Map with Rivers - MapsOfRajasthan, Kota, Rajasthan - Wikipedia
+Kota River Map - Maps of India
+Kota District : Physical Map with Rivers - MapsOfRajasthan
+Kota, Rajasthan - Wikipedia
+
+User:  how many alphabets are there russian
+Cortex: How many letters are in the Russian alphabet? There are 33 letters: 10 vowels, 21 consonants (including the semivowel Й) and 2 signs, Ъ and Ь, that have no sound of their own. Other articles where Russian alphabet is discussed: Cyrillic alphabet: The modern Cyrillic alphabets—Russian, Ukrainian, Bulgarian, and Serbian—have been modified somewhat from the original, generally by the loss of… The Russian alphabet[a] is the writing system used to write the Russian language. The modern Russian alphabet consists of 33 letters: twenty consonants ( б , в , г ...
+
+— via Russian Alphabet: All 33 Letters With Sound and English, Russian alphabet | Britannica, Russian alphabet - Wikipedia
+Russian Alphabet: All 33 Letters With Sound and English
+[link]Russian alphabet | Britannica|https://www.britannica.com/topic/Russian-alphabet
+Russian alphabet - Wikipedia
+
+User:  population of world right now
+Cortex: How many people are there in the world? World population has reached 8 billion on November 15, 2022 according to the United Nations. World population live counter with data sheets, graphs, maps, and census data… Live world population clock with births and deaths today for every country, the countries already shrinking, a map of growth and fertility, and UN projections to 2100, from the UN World Population Prospects. See the live world population at 8,330,728,630, with births, deaths, country rankings, regional shares, historical charts, and UN projections to 2100.
+
+— via World Population Clock: 8.3 Billion People (LIVE, 2026) - Worldometer, World Population Clock: Live Count for Every Country, Births and Deaths ..., World Population Clock | 8,330,728,630 People (Live 2026)
+World Population Clock: 8.3 Billion People (LIVE, 2026) - Worldometer
+World Population Clock: Live Count for Every Country, Births and Deaths ...
+[link]World Population Clock | 8,330,728,630 People (Live 2026)|https://worldstats.org/world-population
+
+User:  biggest news of today
+Cortex: Top stories on biggest news of today:
+• Big News Stories Overnight - Tuesday, December 8, 2026 - Go Local Prov
+• 2027 NFL Draft order entering Week 14: First overall pick in Chargers' hands after Titans win - NFL.com
+• Bitcoin (BTC) Survives Biggest Longs Wipeout in History - TradingView
+• Jensen Huang's Senate grilling may be just a preview for what big tech has coming - BBC
+• Quote of the day by Tim Cook: 'Life is fragile. We're not guaranteed a tomorrow, so…” - a reminder that l - The Times of India
+
+User:  how many girls are there on this planet right now
+Cortex: How many people are there in the world? World population has reached 8 billion on November 15, 2022 according to the United Nations. World population live counter with data sheets, graphs, maps, and census data… The World Population Dashboard showcases global population data, including fertility rate, gender parity in school enrolment, information on sexual and reproductive health, and much more. Together, these data shine a… Female Population by Age Group, Region, and Country: 2025 [Midyear population in thousands. Figures may not add to totals because of rounding]
+
+— via World Population Clock: 8.3 Billion People (LIVE, 2026) - Worldometer, WORLD Population 2025 - United Nations Population Fund, PDF Female Population by Age Group, Region, and Country: 2025
+World Population Clock: 8.3 Billion People (LIVE, 2026) - Worldometer
+WORLD Population 2025 - United Nations Population Fund
+PDF Female Population by Age Group, Region, and Country: 2025
+
+User:  how many women are there in the world
+Cortex: How many women are in the world in 2026, which countries have the most, and how the female population is projected to change through 2100. There are about 4.13 billion men and 4.09 billion women in the world (2025). Are there more men or women? Men outnumber women by 43.9 million. Trend since 1960, by continent and by country. See the UN's 2026 world male and female population, the ratio per 100 females, and separate totals for adult women, men, boys and girls.
+
+— via Global Female Population 2026 | Key Facts, Findings, & Trends, How Many Men and Women Are in the World? (2026), World Male and Female Population (2026) | HowManyRightNow
+[link]Global Female Population 2026 | Key Facts, Findings, & Trends|https://worldpopulationclock.net/global-female-population/
+How Many Men and Women Are in the World? (2026)
+[link]World Male and Female Population (2026) | HowManyRightNow|https://howmanyrightnow.com/population/men-and-women/
+
+User:  population of women on this planet right now
+Cortex: See the UN's 2026 world male and female population, the ratio per 100 females, and separate totals for adult women, men, boys and girls. How many women are in the world in 2026, which countries have the most, and how the female population is projected to change through 2100. Year wise male population, female population and gender ratio in World from 1950 to 2100 by United Nations. Sex ratio in World by Age Group. Data tables and charts.
+
+— via World Male and Female Population (2026) | HowManyRightNow, Global Female Population 2026 | Key Facts, Findings, & Trends, World sex ratio 2026 - StatisticsTimes.com
+[link]World Male and Female Population (2026) | HowManyRightNow|https://howmanyrightnow.com/population/men-and-women/
+[link]Global Female Population 2026 | Key Facts, Findings, & Trends|https://worldpopulationclock.net/global-female-population/
+World sex ratio 2026 - StatisticsTimes.com
+
+User:  population of women on this planet right now
+Cortex: See the UN's 2026 world male and female population, the ratio per 100 females, and separate totals for adult women, men, boys and girls. How many women are in the world in 2026, which countries have the most, and how the female population is projected to change through 2100. Year wise male population, female population and gender ratio in World from 1950 to 2100 by United Nations. Sex ratio in World by Age Group. Data tables and charts.
+
+— via World Male and Female Population (2026) | HowManyRightNow, Global Female Population 2026 | Key Facts, Findings, & Trends, World sex ratio 2026 - StatisticsTimes.com
+[link]World Male and Female Population (2026) | HowManyRightNow|https://howmanyrightnow.com/population/men-and-women/
+[link]Global Female Population 2026 | Key Facts, Findings, & Trends|https://worldpopulationclock.net/global-female-population/
+World sex ratio 2026 - StatisticsTimes.com
+
+User:  how many people named adarsh are there in india
+Cortex: There are ~611 people named Adarsh worldwide. See gender split, year trends, country breakdown, and famous bearers. People named ADARSH appear across 4 type s of official government records in iMeUsWe's database — from electoral rolls to agricultural records — showing how widely distributed this name is across Indian society. Where Does The Last Name Adarsh Come From? nationality or country of origin The surname Adarsh (Arabic: عدرش, Bengali: আদর্শ, Hindi: आदर्श, Marathi: आदशर्, Oriya: ଆଦଶର୍, Tibetan: ཨ་དརཤ་) is carried by more people in…
+
+— via How Many People Named Adarsh Are There? | How Many Of Me, ADARSH Name — #799 Most Common, 2.5 Lakh Records | iMeUsWe, Adarsh Surname Origin, Meaning & Last Name History - Forebears
+[link]How Many People Named Adarsh Are There? | How Many Of Me|https://howmanyofme.app/name/adarsh
+[link]ADARSH Name — #799 Most Common, 2.5 Lakh Records | iMeUsWe|https://www.imeuswe.in/name/ADARSH
+Adarsh Surname Origin, Meaning & Last Name History - Forebears
+
+User:  how many people named shantnu are there in the world
+Cortex: Home / First Names / S / Shantanu How Many People Are Named Shantanu? An estimated 68 people in the United States have the first name Shantanu. It is almost exclusively a male name. The average bearer is 22 years old… Check how many people share your first or last name worldwide. Free name statistics with 100+ years of data: gender split, popularity trends, country breakdown, and famous bearers. Only 68 people named Shantanu live in the US today, which is just 1 in 4,863,595 Americans. The majority, 86%, are under 30, showing its status as a modern name.
+
+— via How Many People Are Named Shantanu? (2026 Data) | How Many of Me, How Many of Me Are There? Name Statistics & Rarity Checker, How Many People Are Named Shantanu? Statistics, Meaning & Origin
+[link]How Many People Are Named Shantanu? (2026 Data) | How Many of Me|https://howmanyofme.org/first-names/shantanu/
+How Many of Me Are There? Name Statistics & Rarity Checker
+How Many People Are Named Shantanu? Statistics, Meaning & Origin
+
+User:  how many people named shantnu are there in india
+Cortex: There are an estimated 68 people named Shantanu in the U.S. today. Shantanu is very rare, ranking as about 1 in 5,040,505 Americans. Peak popularity: 2002. Average age: 22. Shantnu is a male given name written in the Latin script, most frequently recorded in India. See it on the map, or ask a question about it. There are 61 Shantanu locations in India as of August, 2026. Download latest business data with contact info, ratings & locations.
+
+— via How Many People Are Named Shantanu? (2026 Data) | How Many of Me, Shantnu: first name popularity & where it is used — Mondonomo, How many Shantanu are in India - poidata.io
+[link]How Many People Are Named Shantanu? (2026 Data) | How Many of Me|https://howmanyofme.org/first-names/shantanu/
+Shantnu: first name popularity & where it is used — Mondonomo
+How many Shantanu are in India - poidata.io
+
+User:  how to make time machine
+Cortex: Current date and time: 2026-12-08 18:22:04
+
+User:  how to make a time machine
+Cortex: Current date and time: 2026-12-08 18:22:43
+
+User:  time machine
+Cortex: Current date and time: 2026-12-08 18:22:54
+
+User:  tell me about time machine
+Cortex: Current date and time: 2026-12-08 18:23:07
+
+User:  how to reverse the time
+Cortex: Current date and time: 2026-12-08 18:24:03
+
+User:  who is jeeshan
+Cortex: Jeeshan is a masculine given name of Persian - Arabic origin, most commonly understood to derive from the Arabic / Persian compound jīshān/jishān or zī-shān elements meaning "of high status," "lofty," or "of great… Jeeshan First Name Meaning, Usage, Popularity & Related Names Jeeshan is an Urdu name meaning "pride", "glory", "splendor", or "magnificence". It is a rare name, overwhelmingly used for boys. Last Activity: 5 days ago Discover Jeeshan name meaning in Islam. Learn its origin, personality traits, popularity, and why it is a beautiful Muslim boy name.
+
+— via What Does The Name Jeeshan Mean?, Jeeshan — First Name Meaning, Usage, Popularity & Related Names, Jeeshan Name Meaning in Islam, Origin & Personality
+What Does The Name Jeeshan Mean?
+Jeeshan — First Name Meaning, Usage, Popularity & Related Names
+Jeeshan Name Meaning in Islam, Origin & Personality
+
+User:  naomi hughes
+Cortex: Learn everything about Naomi Hughes from net worth and career to age, lifestyle, education, relationships, and personal background. Naomi Hughes. Additional Crew: Transformers: The Last Knight. Naomi Hughes is known for Transformers: The Last Knight (2017), Apex (2026) and Clayface (2026). 06 December 2026... FamousFix profile for Naomi Hughes including biography information, wikipedia facts, photos, galleries, news, youtube videos, quotes, posters ...
+
+— via Naomi Hughes Net Worth, Wiki, Bio, Age & Height - Knownalytics, Naomi Hughes - Biography - IMDb, Naomi Hughes Photos, News and Videos, Trivia and Quotes - FamousFix
+Naomi Hughes Net Worth, Wiki, Bio, Age & Height - Knownalytics
+Naomi Hughes - Biography - IMDb
+Naomi Hughes Photos, News and Videos, Trivia and Quotes - FamousFix
+
+User:  hello
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  play wrap me in plastic
+Cortex: Playing 'CHROMANCE - Wrap Me In Plastic (Lyrics)' on YouTube — running in the background.
+
+User:  play music
+Cortex: Playing 'How to play random song from the USB Flash Drive in your car? (Shuffle)' on YouTube — running in the background.
+
+User:  stop
+Cortex: The meaning of STOP is to cease activity or operation. How to use stop in a sentence. Synonym Discussion of Stop. STOP definition: 1. to finish doing something that you were doing: 2. to stop doing, using, or having something…. Learn more. Define stop. stop synonyms, stop pronunciation, stop translation, English dictionary definition of stop. v. stopped , stop·ping , stops v. tr. 1. To close by covering, filling in, or plugging up: The tea leaves stopped…
+
+— via STOP Definition & Meaning - Merriam-Webster, STOP | English meaning - Cambridge Dictionary, Stop - definition of stop by The Free Dictionary
+STOP Definition & Meaning - Merriam-Webster
+[link]STOP | English meaning - Cambridge Dictionary|https://dictionary.cambridge.org/dictionary/english/stop
+Stop - definition of stop by The Free Dictionary
+
+User:  stop music
+Cortex: Music stopped.
+
+User:  play instant crush
+Cortex: Playing 'Daft Punk - Instant Crush (Official Video) ft. Julian Casablancas' on YouTube — running in the background.
+
+User:  what is the time
+Cortex: Current date and time: 2026-12-08 23:45:48
+
+User:  hello
+Cortex: Hello Jeeshan Havi! How can I help you today?
+
+User:  play faded
+Cortex: Playing 'Alan Walker - Faded' on YouTube — running in the background.
+
+User:  stop music
+Cortex: Music stopped.
+
+User:  elon musk
+Cortex: Elon Reeve Musk (  EE-lon; born June 28, 1971) is an industrialist. He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, briefly becoming the only trillionaire (in terms of US dollars) in June 2026; as of November 2026, Forbes estimates his net worth to be $849.7 billion.
+Born into the wealthy Musk family in Pretoria, South Africa, Musk emigrated to Canada in 1989; he has Canadian citizenship as his mother Maye was born there. He received bachelor's degrees in 1997 from the University of Pennsylvania before moving to California, United States, to pursue business ventures. In 1995, he co-founded Zip2, a web software company. Following its sale in 1999, he co-founded X.com, an e-commerce payment system that merged with Confinity in March 2000 to form PayPal. Musk also became an American citizen in 2002.
+In 2002, Musk founded and became CEO and chief engineer of SpaceX, a space technology company. Musk joined Tesla as an angel investor in 2004 and became its CEO and product architect in 2008. In 2015, Musk co-founded OpenAI to advance artificial intelligence (AI) research, but later left; his…
+
+— Wikipedia: Elon Musk (https://en.wikipedia.org/wiki/Elon_Musk)
+
+User:  jensen huang
+Cortex: Jen-Hsun "Jensen" Huang (born 17 February 1963) is a Taiwanese and American  electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$121.4 billion, making him the 13th-wealthiest person in the world.
+Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI).
+Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over…
+
+— Wikipedia: Jensen Huang (https://en.wikipedia.org/wiki/Jensen_Huang)
