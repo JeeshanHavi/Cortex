@@ -6,11 +6,14 @@
 """
 
 import sys
+from pathlib import Path
 
 if __name__ == "__main__":
     if "--tk" in sys.argv or "legacy" in sys.argv:
         import runpy
-        runpy.run_path("legacy/tkinter_app.py", run_name="__main__")
+        runpy.run_path(
+            str(Path(__file__).resolve().parent / "legacy" / "tkinter_app.py"),
+            run_name="__main__")
     else:
         from ui.app import run
         run()
