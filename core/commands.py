@@ -458,8 +458,7 @@ def meta_answer(user_input):
                  r"about\s+yourself)\b", q):
         return ("I'm Cortex — a personal AI assistant running on this "
                 "machine. I chat, automate your PC, handle media and "
-                "vision tasks, and I can even write my own functions. "
-                "I was created by Jeeshan Havi.")
+                "vision tasks, and I can even write my own functions.")
 
     if re.search(r"\b(?:what\s+can\s+you\s+do|help|what\s+do\s+you\s+do|"
                  r"your\s+(?:features|capabilities|commands)|"

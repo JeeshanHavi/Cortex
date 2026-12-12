@@ -31,9 +31,8 @@ def send_email(receiver, subject, message):
         server.send_message(email)
 
 
+# Users add their own contacts here (or via the app's contact book).
 email_list = {
-    "shivansh": "shiva_soap@proton.me",
-    "jeeshan": "jeeshanhavi@proton.me",
 }
 
 

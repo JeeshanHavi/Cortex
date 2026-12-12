@@ -45,8 +45,15 @@ def save_conversation(user_input, ai_response):
     """Append the current conversation to the text file.
 
     Strips UI markers ([img]url, [link]label|url) so the saved log stays
-    readable; link labels are kept as plain text.
+    readable; link labels are kept as plain text. Skipped entirely when
+    conversation retention is disabled in privacy settings.
     """
+    try:
+        from brain import privacy
+        if not privacy.load().get("keep_chat_log", True):
+            return
+    except Exception:
+        pass
     clean = re.sub(r"\[img\]\S+", "", str(ai_response))
     clean = re.sub(r"\[link\]([^|\n]+)\|\S+", r"\1", clean)
     clean = re.sub(r"[ \t]+\n", "\n", clean)
@@ -62,16 +69,48 @@ def save_conversation(user_input, ai_response):
         pass
 
 
-def conversation(user):
-    # Load previous conversations into context, plus the user's profile
+def conversation(user, task_kind="chat", on_chunk=None):
+    # Load previous conversations into context, plus the user's profile.
+    # The assembled context is cached by source-file signatures — profile
+    # edits and new chat-log appends invalidate automatically.
     from brain.user_profile import profile_context
-    context = profile_context() + "\n\n" + load_previous_conversations()
+    from core import cachehierarchy as ch
+
+    ctx_layer = ch.layer("prefix", max_entries=8, ttl=600)
+    try:
+        from brain import user_profile as up
+        psig = str(up.PROFILE_PATH.stat().st_mtime_ns) \
+            if up.PROFILE_PATH.exists() else "none"
+    except Exception:
+        psig = "?"
+    try:
+        csig = f"{conversation_file.stat().st_mtime_ns}:" \
+               f"{conversation_file.stat().st_size}"
+    except OSError:
+        csig = "none"
+    try:
+        from brain import llm as _llm
+        ssig = ch.key_hash(_llm.load_settings().get("model", ""),
+                           _llm.load_settings().get("temperature", ""))
+    except Exception:
+        ssig = "?"
+    ck = ch.prefix_key(psig, csig, "", ssig)
+    context = ctx_layer.get(ck)
+    if context is None:
+        context = profile_context() + "\n\n" + \
+            load_previous_conversations()
+        ctx_layer.set(ck, context)
     user_input = user
 
-    # Invoke the configured LLM (Ollama or OpenAI-compatible API)
-    from brain import llm
+    # Invoke the configured LLM via the policy-driven orchestrator
+    # (privacy boundary → rate limits → profile → network/memory/latency)
+    from brain import orchestrator
     prompt = template.format(context=context, question=user_input)
-    result = llm.invoke(prompt)
+    res = orchestrator.execute(prompt, task_kind=task_kind,
+                               on_chunk=on_chunk)
+    result = res.get("text") or ""
+    if not result and res.get("error"):
+        raise RuntimeError(res["error"])
 
     # Speak the response and print it
     print(f"Cortex: {speak(result)}")

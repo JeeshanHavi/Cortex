@@ -114,7 +114,17 @@ def profile_context(max_chars=1500):
     if customs:
         lines.append("- Custom commands: " + "; ".join(
             f'"{c.get("phrase", "")}" -> "{c.get("response", "")}"' for c in customs))
-    return "\n".join(lines)[:max_chars]
+    text = "\n".join(lines)
+    # Append explicit user memories when enabled (separate store from the
+    # static profile — see brain/memory.py).
+    try:
+        from brain import memory as _mem
+        block = _mem.context_block()
+        if block:
+            text += "\n\n" + block
+    except Exception:
+        pass
+    return text[:max_chars]
 
 
 def rewrite_memory():

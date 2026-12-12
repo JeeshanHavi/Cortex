@@ -1,0 +1,71 @@
+{
+  "dc85bb93d6ffe5fb|testmodel": {
+    "fingerprint": "dc85bb93d6ffe5fb|testmodel",
+    "model": "testmodel",
+    "tested": [
+      "num_ctx",
+      "cpu_threads",
+      "keep_alive"
+    ],
+    "results": [
+      {
+        "config": {
+          "model": "testmodel",
+          "knob": "num_ctx",
+          "values": [
+            2048,
+            4096,
+            8192
+          ],
+          "quality_affecting": false
+        },
+        "ok": true,
+        "ms": 0.0,
+        "free_mb_delta": 0.0
+      },
+      {
+        "config": {
+          "model": "testmodel",
+          "knob": "cpu_threads",
+          "values": [
+            0,
+            2,
+            4
+          ],
+          "quality_affecting": false
+        },
+        "ok": true,
+        "ms": 0.0,
+        "free_mb_delta": 0.0
+      },
+      {
+        "config": {
+          "model": "testmodel",
+          "knob": "keep_alive",
+          "values": [
+            "5m",
+            "30m"
+          ],
+          "quality_affecting": false
+        },
+        "ok": true,
+        "ms": 0.0,
+        "free_mb_delta": 0.0
+      }
+    ],
+    "best": {
+      "model": "testmodel",
+      "knob": "num_ctx",
+      "values": [
+        2048,
+        4096,
+        8192
+      ],
+      "quality_affecting": false
+    },
+    "aborted": null,
+    "complete": true,
+    "ts": 1797034296.8558931,
+    "note": "quality-affecting knobs excluded \u2014 see SEARCH_SPACE quality_affecting=True entries"
+  }
+}

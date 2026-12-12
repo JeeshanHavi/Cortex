@@ -21,6 +21,7 @@ Settings persist in ``DataBase/llm_settings.json``:
 """
 
 import json
+import time
 import urllib.error
 import urllib.request
 
@@ -106,7 +107,8 @@ def load_settings():
     """Return settings merged over defaults."""
     merged = dict(DEFAULTS)
     try:
-        data = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+        from core import jsoncache
+        data = jsoncache.load_json(SETTINGS_PATH)
         if isinstance(data, dict):
             merged.update({k: v for k, v in data.items() if k in DEFAULTS})
     except (OSError, json.JSONDecodeError):
@@ -134,6 +136,11 @@ def save_settings(settings):
         data["mode"] = "api_first"
     data["temperature"] = float(data["temperature"])
     SETTINGS_PATH.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    try:
+        from core import jsoncache
+        jsoncache.invalidate(SETTINGS_PATH)
+    except Exception:
+        pass
     return data
 
 
@@ -180,11 +187,90 @@ def _post_json(url, payload, headers=None, timeout=300):
         return json.loads(resp.read().decode("utf-8"))
 
 
-def _invoke_provider(key, prompt, settings):
+def _ollama_stream(base, payload, on_chunk=None):
+    """POST to /api/generate with stream:true; accumulate NDJSON lines.
+
+    Records ``_last_ttft`` (ms to first content token) and ``_last_tokens``
+    (eval_count from the final done:true line). Returns full response text.
+    Falls back to identical semantics as the non-streamed call.
+    """
+    global _last_tokens, _last_ttft
+    _last_tokens = None
+    _last_ttft = None
+    url = f"{base.rstrip('/')}/api/generate"
+    body = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        url, data=body,
+        headers={"Content-Type": "application/json"}, method="POST")
+    from core import datapath
+    acc = datapath.StreamAccumulator()
+    t0 = time.time()
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            for raw in resp:
+                line = raw.decode("utf-8", "replace").strip()
+                if not line:
+                    continue
+                try:
+                    obj = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                chunk = obj.get("response") or ""
+                if chunk:
+                    acc.append(chunk)
+                    if _last_ttft is None:
+                        _last_ttft = (time.time() - t0) * 1000
+                    if on_chunk is not None:
+                        try:
+                            on_chunk(chunk)
+                        except Exception:
+                            pass
+                if obj.get("done"):
+                    try:
+                        _last_tokens = int(obj.get("eval_count") or 0) \
+                            or None
+                    except (TypeError, ValueError):
+                        pass
+                    break
+    except urllib.error.HTTPError as e:
+        # surface Ollama's error body like _post_json does
+        detail = ""
+        try:
+            detail = e.read().decode("utf-8")[:300]
+        except Exception:
+            pass
+        # OOM → actionable advice instead of a bare HTTP error
+        try:
+            from brain import kvmanager
+            if kvmanager.is_oom_error(detail):
+                raise RuntimeError(
+                    "Ollama out of memory — "
+                    + kvmanager.oom_advice(
+                        payload.get("model", "?"),
+                        (payload.get("options") or {}).get("num_ctx"))
+                ) from e
+        except RuntimeError:
+            raise
+        except Exception:
+            pass
+        raise RuntimeError(f"Ollama HTTP {e.code}: {detail or e.reason}")
+    return acc.text().strip()
+
+
+def _invoke_provider(key, prompt, settings, on_chunk=None):
     """Run ``prompt`` against one provider; return reply text."""
     provider = PROVIDERS[key]
     model = (settings.get("model") or "").strip() or provider["model"]
     temperature = settings["temperature"]
+    # Per-model overrides (DataBase/model_prefs.json) win over globals —
+    # only knobs the runtime actually supports are applied below.
+    try:
+        from brain import model_prefs
+        _mp = model_prefs.for_model(model)
+        if _mp.get("temperature") is not None:
+            temperature = _mp["temperature"]
+    except Exception:
+        _mp = {}
     base = (settings.get("base_url") or "").strip() or provider["base_url"]
     # A saved base_url belongs to whichever provider was active when it was
     # entered — never let a cloud URL leak into a local provider (or vice
@@ -196,14 +282,51 @@ def _invoke_provider(key, prompt, settings):
         base = provider["base_url"]
 
     if key == "ollama":
+        options = {"temperature": temperature}
+        try:
+            if _mp.get("num_ctx"):
+                options["num_ctx"] = _mp["num_ctx"]
+        except Exception:
+            pass
+        # Context budget: clamp num_ctx to model max / memory cap via
+        # kvmanager — explicit, recorded, never silent.
+        try:
+            from brain import kvmanager
+            budget = kvmanager.effective_ctx(
+                model, options.get("num_ctx"),
+                prompt_tokens=kvmanager.estimate_prompt_tokens(prompt))
+            if budget.get("num_ctx"):
+                options["num_ctx"] = budget["num_ctx"]
+            if budget.get("warnings"):
+                try:
+                    from core import events
+                    events.warning("kv", "ctx_clamped",
+                                   "; ".join(budget["warnings"])[:300])
+                except Exception:
+                    pass
+        except Exception:
+            pass
         payload = {
             "model": model,
             "prompt": prompt,
-            "stream": False,
-            "options": {"temperature": temperature},
+            "stream": True,   # NDJSON stream → real TTFT + eval_count
+            "options": options,
         }
-        data = _post_json(f"{base.rstrip('/')}/api/generate", payload)
-        return (data.get("response") or "").strip()
+        try:
+            from brain import kvmanager as _kvm
+            ka = _kvm.load().get("keep_alive")
+            if ka:
+                payload["keep_alive"] = ka
+        except Exception:
+            pass
+        return _ollama_stream(base, payload, on_chunk=on_chunk)
+
+    # Non-Ollama providers don't report eval_count/TTFT — clear stale
+    # values so execution records never attribute Ollama metrics to them.
+    if key != "ollama":
+        global _last_tokens, _last_ttft
+        _last_tokens = None
+        _last_ttft = None
 
     # OpenAI-compatible chat completions (also covers LM Studio)
     base = base.rstrip("/")
@@ -223,18 +346,69 @@ def _invoke_provider(key, prompt, settings):
         raise RuntimeError(f"Unexpected API response: {data}") from e
 
 
-def invoke(prompt, settings=None):
+def invoke(prompt, settings=None, task_kind="chat", on_chunk=None,
+           chain=None):
     """Send ``prompt`` through the provider chain; return the reply text.
 
-    Raises the last provider's error if every candidate fails.
+    ``chain`` (optional) overrides the computed provider order — used by
+    ``brain.orchestrator`` to route by policy/resources. Raises the last
+    provider's error if every candidate fails.
     """
     s = settings or load_settings()
+    chain = list(chain) if chain else _provider_chain(s)
+    try:
+        from brain import privacy
+        if privacy.offline():
+            chain = [k for k in chain if PROVIDERS[k].get("local")]
+    except Exception:
+        pass
+    # Resolve the active quality profile — it can only *narrow* the chain
+    # (e.g. private profile removes cloud providers), never expand it.
+    profile = {}
+    try:
+        from brain import policies
+        profile = policies.profile_for(task_kind or "chat")
+        if profile.get("allow_cloud") is False:
+            chain = [k for k in chain if PROVIDERS[k].get("local")]
+        if profile.get("prefer_local"):
+            chain = sorted(chain, key=lambda k: 0 if PROVIDERS[k].get(
+                "local") else 1)
+    except Exception:
+        pass
+    # Governor: bound concurrent inferences per the profile.
+    try:
+        from core import governor
+        conc = int(profile.get("max_concurrency") or 2)
+        governor.configure(concurrency=conc)
+    except Exception:
+        pass
     errors = []
-    for key in _provider_chain(s):
+    t_start = time.time()
+    last_exc = None
+    for key in chain:
+        prov = PROVIDERS[key]
         try:
-            return _invoke_provider(key, prompt, s)
+            with _governor_slot(profile):
+                t0 = time.time()
+                resp = _invoke_provider(key, prompt, s,
+                                        on_chunk=on_chunk)
+            dt = (time.time() - t0) * 1000
+            _record_exec(key, prov, s, profile, dt, True)
+            return resp
         except Exception as e:
-            errors.append(f"{PROVIDERS[key]['label']}: {e}")
+            last_exc = e
+            errors.append(f"{prov['label']}: {e}")
+            try:
+                from core import events
+                events.error("llm", f"provider_failed:{key}", str(e)[:300])
+            except Exception:
+                pass
+            _record_exec(key, prov, s, profile, None, False, str(e)[:200])
+    try:
+        from core import events
+        events.error("llm", "all_providers_failed", " | ".join(errors)[:400])
+    except Exception:
+        pass
     raise RuntimeError("All LLM providers failed — " + " | ".join(errors))
 
 
@@ -259,3 +433,50 @@ def test_connection(settings=None):
         except Exception as e:
             errors.append(f"{PROVIDERS[key]['label']}: {e}")
     return False, " | ".join(errors)
+
+
+def _governor_slot(profile):
+    """Context manager: acquire a governor lane slot for inference."""
+    try:
+        from contextlib import contextmanager
+        from core import governor
+
+        @contextmanager
+        def _slot():
+            conc = int(profile.get("max_concurrency") or 2)
+            governor.set_concurrency("llm", conc)
+            with governor.acquire("llm", mem_mb=0, timeout=120) as ok:
+                yield ok
+        return _slot()
+    except Exception:
+        from contextlib import contextmanager
+
+        @contextmanager
+        def _noop():
+            yield True
+        return _noop()
+
+
+_last_tokens = None    # eval_count from the most recent Ollama call
+_last_ttft = None      # ms to first streamed token (Ollama only)
+
+
+def _record_exec(key, prov, s, profile, latency_ms, ok, error=""):
+    """Append a structured execution record; never raises."""
+    try:
+        from brain import execution
+        global _last_tokens, _last_ttft
+        execution.record(
+            task_kind="chat",
+            provider=prov.get("label", key),
+            model=s.get("model", "") or prov.get("model", ""),
+            policy=profile.get("name", ""),
+            reason="provider_chain",
+            latency_ms=latency_ms,
+            first_token_ms=_last_ttft,
+            tokens=_last_tokens,
+            ok=ok, error=error)
+        _last_tokens = None
+        _last_ttft = None
+    except Exception:
+        pass

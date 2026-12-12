@@ -1,0 +1,38 @@
+{"ts": 1797032774.6, "time": "2026-12-12 05:16:14", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797032794.723, "time": "2026-12-12 05:16:34", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797032794.726, "time": "2026-12-12 05:16:34", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797032794.732, "time": "2026-12-12 05:16:34", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797032982.224, "time": "2026-12-12 05:19:42", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797032996.292, "time": "2026-12-12 05:19:56", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797032996.294, "time": "2026-12-12 05:19:56", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797032996.297, "time": "2026-12-12 05:19:56", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797033322.022, "time": "2026-12-12 05:25:22", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797033357.309, "time": "2026-12-12 05:25:57", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797033357.318, "time": "2026-12-12 05:25:57", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797033357.34, "time": "2026-12-12 05:25:57", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797033358.821, "time": "2026-12-12 05:25:58", "severity": "error", "component": "llm", "event": "all_providers_failed", "detail": ""}
+{"ts": 1797033575.197, "time": "2026-12-12 05:29:35", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797033607.736, "time": "2026-12-12 05:30:07", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797033607.741, "time": "2026-12-12 05:30:07", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797033607.756, "time": "2026-12-12 05:30:07", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797033609.794, "time": "2026-12-12 05:30:09", "severity": "error", "component": "llm", "event": "all_providers_failed", "detail": ""}
+{"ts": 1797033965.988, "time": "2026-12-12 05:36:05", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797033982.08, "time": "2026-12-12 05:36:22", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797033982.081, "time": "2026-12-12 05:36:22", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797033982.085, "time": "2026-12-12 05:36:22", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797033982.757, "time": "2026-12-12 05:36:22", "severity": "error", "component": "llm", "event": "all_providers_failed", "detail": ""}
+{"ts": 1797034088.747, "time": "2026-12-12 05:38:08", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797034102.086, "time": "2026-12-12 05:38:22", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797034102.086, "time": "2026-12-12 05:38:22", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797034102.089, "time": "2026-12-12 05:38:22", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797034102.796, "time": "2026-12-12 05:38:22", "severity": "error", "component": "llm", "event": "all_providers_failed", "detail": ""}
+{"ts": 1797034200.949, "time": "2026-12-12 05:40:00", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797034213.854, "time": "2026-12-12 05:40:13", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797034213.855, "time": "2026-12-12 05:40:13", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797034213.857, "time": "2026-12-12 05:40:13", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797034214.506, "time": "2026-12-12 05:40:14", "severity": "error", "component": "llm", "event": "all_providers_failed", "detail": ""}
+{"ts": 1797034311.242, "time": "2026-12-12 05:41:51", "severity": "error", "component": "sched", "event": "job_failed", "detail": "ValueError: bad"}
+{"ts": 1797034324.314, "time": "2026-12-12 05:42:04", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "a: x"}
+{"ts": 1797034324.315, "time": "2026-12-12 05:42:04", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "b: x"}
+{"ts": 1797034324.317, "time": "2026-12-12 05:42:04", "severity": "warning", "component": "orchestrator", "event": "provider_failed", "detail": "bad: down"}
+{"ts": 1797034324.973, "time": "2026-12-12 05:42:04", "severity": "error", "component": "llm", "event": "all_providers_failed", "detail": ""}

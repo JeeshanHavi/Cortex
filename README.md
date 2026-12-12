@@ -48,3 +48,18 @@ AI Research & Development: A testbed for LLM integration, autonomous code genera
 
 Impact
 Cortex demonstrates next-level AI autonomy, bridging conversational intelligence, task automation, and self-programming. By autonomously generating new code functions, indexing them, and integrating them into its workflow, Cortex is a dynamic, self-extending AI system — a concept at the frontier of AI-driven productivity and intelligent systems.
+
+License
+MIT License
+
+Copyright (c) [2025] [Jeeshan Havi]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (Cortex), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
+
+Credit Requirement: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+Users must give credit to the original creator ([Jeeshan Havi]) in any use, distribution, or derivative works.
+
+The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the Software or the use or other dealings in the Software.
+
+Contact
+*Jeeshan Havi / jeeshanhavi@proton.me

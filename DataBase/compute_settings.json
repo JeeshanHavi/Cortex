@@ -1,0 +1,8 @@
+{
+  "mode": "auto",
+  "backend": "auto",
+  "device_id": "PCI\\VEN_8086&DEV_9A78&SUBSYS_0A251028&REV_01\\3&11583659&1&10",
+  "cpu_threads": 0,
+  "fallback_to_cpu": true,
+  "runtime": "auto"
+}

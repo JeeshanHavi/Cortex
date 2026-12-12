@@ -22,7 +22,7 @@ def _save(user_input, reply):
         pass
 
 
-def handle_command(user_input, ask=input, web=False):
+def handle_command(user_input, ask=input, web=False, on_chunk=None):
     """Dispatch a user command and return Cortex's reply text.
 
     ``ask`` is a callable ``ask(question) -> answer`` used by commands
@@ -74,4 +74,4 @@ def handle_command(user_input, ask=input, web=False):
             _save(user_input, reply)
             return reply
 
-    return conversation(user=user_input)
+    return conversation(user=user_input, on_chunk=on_chunk)

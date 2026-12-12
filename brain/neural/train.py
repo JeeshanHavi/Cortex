@@ -63,6 +63,9 @@ def preprocess_data(intents: Dict[str, Any]) -> Tuple[np.ndarray, np.ndarray, Li
 
     return np.array(x_train), np.array(y_train), all_words, tags
 
+CHECKPOINT_VERSION = 1
+
+
 def train_model(x_train: np.ndarray, y_train: np.ndarray, num_epochs: int, batch_size: int, learning_rate: float, input_size: int, hidden_size: int, output_size: int) -> nn.Module:
     dataset = ChatDataset(x_train, y_train)
     train_loader = DataLoader(dataset=dataset, batch_size=batch_size, shuffle=True, num_workers=0)
@@ -72,6 +75,7 @@ def train_model(x_train: np.ndarray, y_train: np.ndarray, num_epochs: int, batch
     criterion = nn.CrossEntropyLoss()
     optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
 
+    loss = None
     for epoch in range(num_epochs):
         for (words, labels) in train_loader:
             words = words.to(device)
@@ -83,13 +87,16 @@ def train_model(x_train: np.ndarray, y_train: np.ndarray, num_epochs: int, batch
             optimizer.step()
 
         if (epoch + 1) % 100 == 0:
-            logging.info(f'Epoch [{epoch + 1}/{num_epochs}], Loss: {loss.item():.4f}')
+            logging.info(f'Epoch [{epoch + 1}/{num_epochs}], Loss: {loss.item() if loss is not None else float("nan"):.4f}')
 
+    if loss is None:
+        raise ValueError("train_model got empty data — nothing trained")
     logging.info(f'Final Loss : {loss.item():.4f}')
     return model
 
 def save_model(model: nn.Module, input_size: int, hidden_size: int, output_size: int, all_words: List[str], tags: List[str], file_path: str) -> None:
     data = {
+        "version": CHECKPOINT_VERSION,
         "model_state": model.state_dict(),
         "input_size": input_size,
         "hidden_size": hidden_size,
@@ -102,6 +109,11 @@ def save_model(model: nn.Module, input_size: int, hidden_size: int, output_size:
 
 def load_model(file_path: str) -> Tuple[nn.Module, int, int, int, List[str], List[str]]:
     data = torch.load(file_path, weights_only=True)
+    ver = data.get("version", 0)   # 0 = pre-versioning checkpoint
+    if ver > CHECKPOINT_VERSION:
+        raise ValueError(
+            f"checkpoint version {ver} newer than supported "
+            f"{CHECKPOINT_VERSION} — update required")
     model = DeepNeuralNet(data["input_size"], data["hidden_size"], data["output_size"])
     model.load_state_dict(data["model_state"])
     return model, data["input_size"], data["hidden_size"], data["output_size"], data["all_words"], data["tags"]

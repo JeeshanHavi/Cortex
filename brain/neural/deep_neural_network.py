@@ -25,29 +25,29 @@ class DeepNeuralNet(nn.Module):
         nn.init.kaiming_normal_(self.l3.weight, nonlinearity='relu')
         nn.init.kaiming_normal_(self.l4.weight, nonlinearity='relu')
         # For the output layer
-        nn.init.xavier_normal_(self.l5.weight)  
+        nn.init.xavier_normal_(self.l5.weight)
 
     def forward(self, x):
         out = self.l1(x)
         out = self.bn1(out)
         out = self.relu(out)
         out = self.dropout(out)
-        
+
         out = self.l2(out)
         out = self.bn2(out)
         out = self.relu(out)
         out = self.dropout(out)
-        
+
         out = self.l3(out)
         out = self.bn3(out)
         out = self.relu(out)
         out = self.dropout(out)
-        
+
         out = self.l4(out)
         out = self.bn4(out)
         out = self.relu(out)
         out = self.dropout(out)
-        
+
         out = self.l5(out)
         return out  # Return raw logits
 
@@ -66,7 +66,7 @@ if __name__ == "__main__":
         transforms.ToTensor(),
         transforms.Normalize((0.5,), (0.5,))
     ])
-    
+
     train_dataset = datasets.MNIST(root='./data', train=True, transform=transform, download=True)
     train_loader = DataLoader(dataset=train_dataset, batch_size=batch_size, shuffle=True, num_workers=4, pin_memory=True)
 
