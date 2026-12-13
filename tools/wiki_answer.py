@@ -73,7 +73,64 @@ _TOPIC_GREETING = re.compile(
 _TOPIC_CHATWORD = re.compile(
     r"^(?:yes|yeah|yep|yup|no|nope|nah|ok(?:ay)?|sure|thanks|thank you|"
     r"please|maybe|perhaps|cool|nice|great|awesome|got it|"
-    r"i see|right|true|wow|lol|haha)\b[.! ]*$", re.I)
+    r"i see|right|true|wow|lol|haha|"
+    r"more|most|less|enough|same|different|other|another|next|"
+    r"last|first|second|third)\b[.! ]*$", re.I)
+
+# Interjections, reactions, and bare question words — conversational
+# noise, not encyclopedic topics. 'huh', 'really?', 'what' belong to
+# the LLM/chat path.
+_TOPIC_INTERJECTION = re.compile(
+    r"^(?:huh|hm+|hmm+|mm+|uh|um|er|ah|oh|eh|yo|sup|wow|whoa|yikes|"
+    r"oops|whoops|damn|dammit|geez|jeez|bruh|bro|dude|fam|sis|"
+    r"bestie|fr|ong|lmao|rofl|"
+    r"what|why|how|when|where|who|whom|whose|which|"
+    r"really|seriously|honestly|actually|literally|basically|"
+    r"no way|for real|you sure|you kidding|kidding|joking|"
+    r"never mind|nevermind|forget it|whatever|anyway|anyways|"
+    r"idk|dunno|dky)\b[.!? ]*$", re.I)
+
+# Anaphoric follow-ups — 'new one', 'another one', 'the other thing'
+# refer to conversation context the topic lookup can't see. These go
+# to the LLM, which has the history.
+_TOPIC_ANAPHORA = re.compile(
+    r"^(?:(?:new|another|other|next|last|first|same|different|more|"
+    r"that|this|the)\s+){0,2}(?:one|thing|stuff|joke|story|question|"
+    r"answer|example|version|song|poem|one on me)\b[.!? ]*$", re.I)
+
+# A lone very long token is almost always keyboard mash or a pasted
+# blob, not a topic. Real dictionary terms rarely exceed ~20 chars;
+# longer ones still reach the LLM which can discuss them anyway.
+_TOPIC_MAX_SINGLE_TOKEN = 20
+
+
+# Consonant runs this long essentially don't occur in English words —
+# keyboard rows ('asdfghjkl', 'qwertyuiop') and random mash trip it.
+_CONSONANT_RUN = re.compile(r"[bcdfghjklmnpqrstvwxzy]{7,}")
+
+# Literal keyboard rows/columns — never legitimate topics.
+_KEYBOARD_MASH = {
+    "qwertyuiop", "asdfghjkl", "zxcvbnm",
+    "qaz", "wsx", "edc", "rfv", "tgb", "yhn", "ujm",
+    "qazwsx", "wsxedc", "rfvtgb", "yhnujm",
+}
+
+
+def _looks_like_gibberish(q):
+    """Cheap structural check: lone overlong token, no vowels, or an
+    impossible consonant cluster."""
+    words = q.split()
+    if len(words) == 1:
+        w = words[0]
+        if len(w) > _TOPIC_MAX_SINGLE_TOKEN:
+            return True
+        if not re.search(r"[aeiouy]", w, re.I):
+            return True
+    if any(_CONSONANT_RUN.search(w) for w in words):
+        return True
+    if any(w.lower() in _KEYBOARD_MASH for w in words):
+        return True
+    return False
 
 
 def looks_like_topic(user_input):
@@ -86,7 +143,10 @@ def looks_like_topic(user_input):
     if not 1 <= len(words) <= 6:
         return None
     if (_TOPIC_CHAT.search(q) or _TOPIC_PERSONAL.search(q)
-            or _TOPIC_GREETING.search(q) or _TOPIC_CHATWORD.match(q)):
+            or _TOPIC_GREETING.search(q) or _TOPIC_CHATWORD.match(q)
+            or _TOPIC_INTERJECTION.match(q)
+            or _TOPIC_ANAPHORA.match(q)
+            or _looks_like_gibberish(q)):
         return None
     return q
 

@@ -1,9 +1,0 @@
-User profile:
-- Name: Jeeshan Havi
-- Email: jeeshanhavi@proton.me
-- Phone: 8391830054
-- Occupation: Student
-- City: Kota
-- About: I am your creator
-
-- Preferences: voice=True, language=English, response_style=short, theme=dark

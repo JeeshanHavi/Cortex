@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Cortex runtime data & personal files (kept on disk, never committed)
+# Only seed/config files needed by a fresh clone stay tracked:
+#   DataBase/intents.json
+DataBase/*
+!DataBase/intents.json
+
+# Build / release output
+dist/
+build/
+*.spec.bak
+
+# Secrets — never commit
+*.key
+*.pem
+secrets.json
+api.txt

@@ -109,6 +109,12 @@ def _search_query(user_input):
         return q or None
     if not (_QUESTION_START.match(q) or _FACTUAL.search(q)):
         return None
+    # A bare question word ("what?", "how?") carries no query content.
+    if re.fullmatch(
+            r"(?:what|who|whom|whose|which|when|where|why|how|"
+            r"is|are|was|were|do|does|did|can|could|should|would|"
+            r"will|shall)\b[?.! ]*", q, re.I):
+        return None
     return q
 
 

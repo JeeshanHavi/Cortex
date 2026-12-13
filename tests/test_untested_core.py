@@ -78,6 +78,40 @@ class TestRouter(unittest.TestCase):
         self.assertEqual(router._strip_prefix(once), once)
 
 
+class TestTopicRouting(unittest.TestCase):
+    """Conversational noise must not become encyclopedia lookups."""
+
+    def test_interjections_go_to_llm(self):
+        from core import router
+        for q in ("huh", "what?", "really?", "lol", "never mind",
+                  "whatever", "idk"):
+            self.assertEqual(router.classify(q), "llm", q)
+
+    def test_anaphora_goes_to_llm(self):
+        from core import router
+        for q in ("new one", "another one", "that one", "the other one",
+                  "more", "same one"):
+            self.assertEqual(router.classify(q), "llm", q)
+
+    def test_gibberish_goes_to_llm(self):
+        from core import router
+        for q in ("zdjytdckuflyuvljnvlyu", "xqzwvbnmasdfghjkl",
+                  "bcdfghjklmnpqrstvwxz"):
+            self.assertEqual(router.classify(q), "llm", q)
+
+    def test_real_topics_still_route(self):
+        from tools import wiki_answer
+        for q, expected in (("pangolin", "pangolin"),
+                            ("black hole", "black hole"),
+                            ("cannizaro reaction", "cannizaro reaction"),
+                            ("the roman empire", "roman empire")):
+            self.assertEqual(wiki_answer.looks_like_topic(q), expected, q)
+
+    def test_vowel_less_token_rejected(self):
+        from tools import wiki_answer
+        self.assertIsNone(wiki_answer.looks_like_topic("bcdfg"))
+
+
 class TestModelPrefs(unittest.TestCase):
     def setUp(self):
         from brain import model_prefs as mp

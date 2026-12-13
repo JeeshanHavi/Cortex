@@ -21,6 +21,7 @@ Settings persist in ``DataBase/llm_settings.json``:
 """
 
 import json
+import random
 import time
 import urllib.error
 import urllib.request
@@ -32,6 +33,13 @@ SETTINGS_PATH = paths.DATA_DIR / "llm_settings.json"
 LOCAL_PROVIDERS = ("ollama", "lmstudio")
 
 MODES = ("api_first", "api_only", "local_only")
+
+# Transient failures worth retrying on the same provider before failing
+# over. Auth/invalid-request/model errors are never retried — repeating
+# them can't succeed and may look like abuse.
+RETRYABLE_KINDS = ("timeout", "network", "server", "rate_limit")
+MAX_RETRIES = 2               # extra attempts per provider
+RETRY_BASE_DELAY = 0.5        # seconds; exponential backoff + jitter
 
 PROVIDERS = {
     "ollama": {
@@ -78,7 +86,7 @@ PROVIDERS = {
     },
     "gemini": {
         "label": "Google Gemini",
-        "model": "gemini-2.0-flash",
+        "model": "gemini-3.8-flash",
         "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
     },
     "together": {
@@ -177,16 +185,6 @@ def _provider_chain(settings):
     return chain
 
 
-def _post_json(url, payload, headers=None, timeout=300):
-    body = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(url, data=body, method="POST")
-    req.add_header("Content-Type", "application/json")
-    for k, v in (headers or {}).items():
-        req.add_header(k, v)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
-
-
 def _ollama_stream(base, payload, on_chunk=None):
     """POST to /api/generate with stream:true; accumulate NDJSON lines.
 
@@ -233,7 +231,7 @@ def _ollama_stream(base, payload, on_chunk=None):
                         pass
                     break
     except urllib.error.HTTPError as e:
-        # surface Ollama's error body like _post_json does
+        # surface Ollama's error body instead of a bare HTTP error
         detail = ""
         try:
             detail = e.read().decode("utf-8")[:300]
@@ -254,6 +252,62 @@ def _ollama_stream(base, payload, on_chunk=None):
         except Exception:
             pass
         raise RuntimeError(f"Ollama HTTP {e.code}: {detail or e.reason}")
+    return acc.text().strip()
+
+
+def _openai_stream(url, payload, headers=None, timeout=120,
+                   on_chunk=None):
+    """POST an OpenAI-compatible chat request with ``stream: true``.
+
+    Parses Server-Sent Events ``data:`` lines; each carries a JSON
+    chunk with ``choices[0].delta.content``. Accumulates text,
+    reports TTFT and provider-reported usage when present.
+    """
+    global _last_tokens, _last_ttft
+    _last_tokens = None
+    _last_ttft = None
+    body = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(url, data=body, method="POST")
+    req.add_header("Content-Type", "application/json")
+    for k, v in (headers or {}).items():
+        req.add_header(k, v)
+    from core import datapath
+    acc = datapath.StreamAccumulator()
+    t0 = time.time()
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        for raw in resp:
+            line = raw.decode("utf-8", "replace").strip()
+            if not line.startswith("data:"):
+                continue
+            data = line[5:].strip()
+            if data == "[DONE]":
+                break
+            try:
+                obj = json.loads(data)
+            except json.JSONDecodeError:
+                continue
+            choices = obj.get("choices") or []
+            if choices:
+                ch = choices[0]
+                delta = ch.get("delta") or ch.get("message") or {}
+                piece = delta.get("content") or ""
+                if piece:
+                    acc.append(piece)
+                    if _last_ttft is None:
+                        _last_ttft = (time.time() - t0) * 1000
+                    if on_chunk is not None:
+                        try:
+                            on_chunk(piece)
+                        except Exception:
+                            pass
+            usage = obj.get("usage")
+            if usage:
+                try:
+                    _last_tokens = int(usage.get("total_tokens")
+                                       or usage.get("completion_tokens")
+                                       or 0) or None
+                except (TypeError, ValueError):
+                    pass
     return acc.text().strip()
 
 
@@ -321,13 +375,6 @@ def _invoke_provider(key, prompt, settings, on_chunk=None):
             pass
         return _ollama_stream(base, payload, on_chunk=on_chunk)
 
-    # Non-Ollama providers don't report eval_count/TTFT — clear stale
-    # values so execution records never attribute Ollama metrics to them.
-    if key != "ollama":
-        global _last_tokens, _last_ttft
-        _last_tokens = None
-        _last_ttft = None
-
     # OpenAI-compatible chat completions (also covers LM Studio)
     base = base.rstrip("/")
     url = base if base.endswith("/chat/completions") else f"{base}/chat/completions"
@@ -338,12 +385,11 @@ def _invoke_provider(key, prompt, settings, on_chunk=None):
         "model": model,
         "temperature": temperature,
         "messages": [{"role": "user", "content": prompt}],
+        "stream": True,
+        "stream_options": {"include_usage": True},
     }
-    data = _post_json(url, payload, headers=headers, timeout=120)
-    try:
-        return data["choices"][0]["message"]["content"].strip()
-    except (KeyError, IndexError, TypeError) as e:
-        raise RuntimeError(f"Unexpected API response: {data}") from e
+    return _openai_stream(url, payload, headers=headers,
+                          timeout=120, on_chunk=on_chunk)
 
 
 def invoke(prompt, settings=None, task_kind="chat", on_chunk=None,
@@ -390,8 +436,7 @@ def invoke(prompt, settings=None, task_kind="chat", on_chunk=None,
         try:
             with _governor_slot(profile):
                 t0 = time.time()
-                resp = _invoke_provider(key, prompt, s,
-                                        on_chunk=on_chunk)
+                resp = _invoke_with_retry(key, prompt, s, on_chunk)
             dt = (time.time() - t0) * 1000
             _record_exec(key, prov, s, profile, dt, True)
             return resp
@@ -419,7 +464,7 @@ def test_connection(settings=None):
     errors = []
     for key in chain:
         try:
-            reply = _invoke_provider(key, "Reply with exactly: OK", s)
+            reply = _invoke_with_retry(key, "Reply with exactly: OK", s)
             return True, f"{PROVIDERS[key]['label']} replied: {reply[:60] or '(empty)'}"
         except urllib.error.HTTPError as e:
             detail = ""
@@ -433,6 +478,47 @@ def test_connection(settings=None):
         except Exception as e:
             errors.append(f"{PROVIDERS[key]['label']}: {e}")
     return False, " | ".join(errors)
+
+
+def _invoke_with_retry(key, prompt, settings, on_chunk=None):
+    """Call ``_invoke_provider`` with bounded retries on transient errors.
+
+    Retries only when the failure is classified retryable (timeout,
+    network, server, rate limit) AND no response chunk has been
+    delivered yet — replaying a partially streamed response would
+    duplicate text for the caller. Auth, malformed-request, and
+    unknown-model errors fail immediately.
+    """
+    from brain import provider_compat
+    emitted = {"chunk": False}
+
+    def guarded(chunk):
+        emitted["chunk"] = True
+        if on_chunk is not None:
+            on_chunk(chunk)
+
+    attempt = 0
+    while True:
+        try:
+            return _invoke_provider(key, prompt, settings,
+                                    on_chunk=guarded)
+        except Exception as e:
+            kind = provider_compat.map_error(e).kind
+            if (kind not in RETRYABLE_KINDS or emitted["chunk"]
+                    or attempt >= MAX_RETRIES):
+                raise
+            attempt += 1
+            delay = min(RETRY_BASE_DELAY * (2 ** (attempt - 1)), 8.0)
+            delay *= 0.5 + random.random()          # jitter
+            try:
+                from core import events
+                events.warning(
+                    "llm", f"retry:{key}",
+                    f"{kind} attempt {attempt}/{MAX_RETRIES} "
+                    f"in {delay:.2f}s — {str(e)[:160]}")
+            except Exception:
+                pass
+            time.sleep(delay)
 
 
 def _governor_slot(profile):
