@@ -1,6 +1,8 @@
 Cortex
 Self-improving personal AI assistant for Windows — conversation, automation, computer vision, and autonomous self-programming.
 
+![Cortex architecture diagram](docs/cortex-diagram.png)
+
 Overview
 Cortex is an advanced AI platform that combines autonomous decision-making with versatile automation capabilities. It pairs a local neural-network intent classifier with a large language model (LLM) served through Ollama, enabling both computational intelligence and natural language understanding. The system retains conversational context, learns from interactions, performs complex multi-step tasks, and expands its own capabilities autonomously.
 
