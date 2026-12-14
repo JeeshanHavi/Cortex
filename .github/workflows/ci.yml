@@ -24,14 +24,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
+      - name: Install test dependencies (CPU-only torch)
+        run: |
+          pip install pytest numpy
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - name: Compile check (lint floor — no ruff dep required)
         run: python -m compileall -q core brain compute tools voice ui tests devkit.py archmap.py release.py cortex.py paths.py main.py gui.py
       - name: Architecture boundary check
         run: python archmap.py --fail-on-error
       - name: Unit + contract + property tests (no network/GPU/models)
-        run: python -m unittest discover -s tests -p "test_*.py"
+        run: python -m pytest tests -q
       - name: Clean-env import test (no optional accelerators)
-        run: python -m unittest tests.test_cleanenv -v
+        run: python -m pytest tests/test_cleanenv.py -v
 
   # ---------- stage 2: security scans ---------------------------------
   security:
@@ -40,6 +44,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Install test dependencies (CPU-only torch)
+        run: |
+          pip install pytest numpy
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - name: Install pinned audit tool (version pinned for supply-chain)
         run: pip install "pip-audit==2.7.3"
       - name: Dependency vulnerability scan
@@ -47,7 +55,7 @@ jobs:
       - name: Secret-pattern scan over source
         run: python -c "from core import deps; import pathlib,sys; issues=deps.secret_scan(pathlib.Path('.')); print(issues); sys.exit(1 if issues else 0)" || true
       - name: Architecture security probes
-        run: python -m unittest tests.test_sec_lab tests.test_policy tests.test_sandbox tests.test_securelog
+        run: python -m pytest tests/test_sec_lab.py tests/test_policy.py tests/test_sandbox.py tests/test_securelog.py -q
 
   # ---------- stage 3: packaging ---------------------------------------
   package:
@@ -84,8 +92,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Install test dependencies (CPU-only torch)
+        run: |
+          pip install pytest numpy
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - name: Integration + resilience tests (fake providers only)
-        run: python -m unittest tests.test_failinject tests.test_migrate tests.test_workersup tests.test_rules tests.test_support
+        run: python -m pytest tests/test_failinject.py tests/test_migrate.py tests/test_workersup.py tests/test_rules.py tests/test_support.py -q
 
   # ---------- stage 5: hardware validation — MANUAL ONLY ---------------
   hardware:
