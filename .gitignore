@@ -31,6 +31,8 @@ secrets.json
 api.txt
 token.txt
 
-# Vendored binaries too large for GitHub (>100MB) — download libmpv separately
+# Vendored binaries — libmpv-2.dll is tracked via Git LFS (.gitattributes);
+# anything else dropped in tools/vendor/ stays local-only.
 # https://sourceforge.net/projects/mpv-player-windows/ (libmpv-2.dll)
-tools/vendor/
+tools/vendor/*
+!tools/vendor/libmpv-2.dll
