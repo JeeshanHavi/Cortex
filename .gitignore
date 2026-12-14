@@ -29,3 +29,8 @@ build/
 *.pem
 secrets.json
 api.txt
+token.txt
+
+# Vendored binaries too large for GitHub (>100MB) — download libmpv separately
+# https://sourceforge.net/projects/mpv-player-windows/ (libmpv-2.dll)
+tools/vendor/
