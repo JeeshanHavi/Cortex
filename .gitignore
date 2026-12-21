@@ -24,6 +24,12 @@ dist/
 build/
 *.spec.bak
 
+# Runtime artifacts & caches
+tunnel_url.txt
+_t.wav
+data/                        # MNIST etc. — auto-downloaded by brain.neural
+research/lane_det/output_videos/   # regenerable pipeline outputs
+
 # Secrets — never commit
 *.key
 *.pem
