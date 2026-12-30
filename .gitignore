@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Cortex runtime data & personal files (kept on disk, never committed)
+# Only seed/config files needed by a fresh clone stay tracked:
+#   DataBase/intents.json
+DataBase/*
+!DataBase/intents.json
+
+# Build / release output
+dist/
+build/
+*.spec.bak
+
+# IDE runner artifacts
+tempCodeRunnerFile.py
+
+# Runtime artifacts & caches
+tunnel_url.txt
+_t.wav
+data/                        # MNIST etc. — auto-downloaded by brain.neural
+research/lane_det/output_videos/   # regenerable pipeline outputs
+
+# Secrets — never commit
+*.key
+*.pem
+secrets.json
+api.txt
+token.txt
+
+# Vendored binaries — libmpv-2.dll is tracked via Git LFS (.gitattributes);
+# anything else dropped in tools/vendor/ stays local-only.
+# https://sourceforge.net/projects/mpv-player-windows/ (libmpv-2.dll)
+tools/vendor/*
+!tools/vendor/libmpv-2.dll
